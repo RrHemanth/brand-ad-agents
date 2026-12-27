@@ -40,12 +40,19 @@ def snapshot_page(page: Page, url: str, out_dir: Path) -> dict:
     page.wait_for_timeout(SETTLE_MS)
     dismissed = dismiss_cookie_banner(page)
     scroll_to_bottom(page)
+    text = extract_text(page)
+    images = save_images(page, out_dir)
 
     out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / "text.json").write_text(json.dumps(text, indent=2, ensure_ascii=False))
     (out_dir / "page.html").write_text(page.content(), encoding="utf-8")
     page.screenshot(path=out_dir / "screenshot.png", full_page=True)
 
-    meta = {"url": url, "final_url": page.url, "title": page.title(), "cookie_banner_dismissed": dismissed}
+    meta = {
+        "url": url, "final_url": page.url, "title": page.title(),
+        "cookie_banner_dismissed": dismissed,
+        "n_text_blocks": len(text), "n_images": len(images),
+    }
     (out_dir / "meta.json").write_text(json.dumps(meta, indent=2))
     return meta
 
@@ -95,3 +102,81 @@ def select_links(links: list[dict], base_url: str, k: int = 4) -> list[dict]:
             candidates.append((score, i, url, text))
     candidates.sort(key=lambda c: (-c[0], c[1]))
     return [{"url": url, "text": text, "score": score} for score, _, url, text in candidates[:k]]
+
+TEXT_JS = """
+() => {
+  const isBlock = el => !getComputedStyle(el).display.startsWith('inline');
+  const blocks = new Set();
+  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  while (walker.nextNode()) {
+    const node = walker.currentNode;
+    if (!node.textContent.trim()) continue;
+    let el = node.parentElement;
+    while (el && el !== document.body && !isBlock(el)) el = el.parentElement;
+    if (!el || el === document.body) continue;
+    if (el.closest('footer, nav, header, script, style, noscript, [aria-hidden="true"]')) continue;
+    if (!el.getClientRects().length) continue;
+    blocks.add(el);
+  }
+  return [...blocks]
+    .map(el => ({tag: el.tagName.toLowerCase(), text: el.innerText.trim().replace(/\\s+/g, ' ')}))
+    .filter(b => b.text.length >= 3);
+}
+"""
+
+IMAGES_JS = """
+() => [...document.images].map(img => {
+  const r = img.getBoundingClientRect();
+  return {
+    src: img.currentSrc || img.src,
+    alt: img.alt || '',
+    width: img.naturalWidth,
+    height: img.naturalHeight,
+    top: Math.round(r.top + window.scrollY),
+  };
+})
+"""
+
+MIN_IMAGE_SIDE = 200
+IMAGE_EXT = {"image/jpeg": ".jpg", "image/png": ".png", "image/webp": ".webp", "image/gif": ".gif", "image/avif": ".avif"}
+
+
+def extract_text(page: Page) -> list[dict]:
+    seen, blocks = set(), []
+    for b in page.evaluate(TEXT_JS):
+        if b["text"] not in seen:
+            seen.add(b["text"])
+            blocks.append(b)
+    return blocks
+
+
+def filter_images(images: list[dict]) -> list[dict]:
+    seen, keep = set(), []
+    for img in images:
+        src = img["src"]
+        if not src.startswith("http") or src in seen:
+            continue
+        if min(img["width"], img["height"]) < MIN_IMAGE_SIDE:
+            continue
+        seen.add(src)
+        keep.append(img)
+    return keep
+
+
+def save_images(page: Page, out_dir: Path) -> list[dict]:
+    img_dir = out_dir / "images"
+    img_dir.mkdir(parents=True, exist_ok=True)
+    saved = []
+    for img in filter_images(page.evaluate(IMAGES_JS)):
+        try:
+            resp = page.request.get(img["src"], timeout=15_000)
+        except Exception:
+            continue
+        ctype = resp.headers.get("content-type", "").split(";")[0]
+        if not resp.ok or ctype not in IMAGE_EXT:
+            continue
+        name = f"{len(saved) + 1:03d}{IMAGE_EXT[ctype]}"
+        (img_dir / name).write_bytes(resp.body())
+        saved.append({**img, "file": name})
+    (out_dir / "images.json").write_text(json.dumps(saved, indent=2))
+    return saved

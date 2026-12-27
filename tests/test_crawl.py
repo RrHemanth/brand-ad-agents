@@ -1,5 +1,5 @@
 from brandads.crawl import score_link, select_links
-
+from brandads.crawl import filter_images
 
 def test_bad_words_excluded():
     assert score_link("https://x.com/careers", "Careers") < 0
@@ -20,3 +20,12 @@ def test_select_links_filters_dedupes_and_ranks():
     ]
     chosen = select_links(links, "https://www.x.com/")
     assert [c["url"] for c in chosen] == ["https://www.x.com/menu", "https://www.x.com/about"]
+
+def test_filter_images_drops_small_dupes_and_inline():
+    imgs = [
+        {"src": "https://x.com/hero.jpg", "width": 1600, "height": 900},
+        {"src": "https://x.com/hero.jpg", "width": 1600, "height": 900},
+        {"src": "https://x.com/icon.png", "width": 32, "height": 32},
+        {"src": "data:image/png;base64,AAAA", "width": 800, "height": 800},
+    ]
+    assert [i["src"] for i in filter_images(imgs)] == ["https://x.com/hero.jpg"]
