@@ -1,0 +1,15 @@
+- {id: nike, name: Nike, url: "https://www.nike.com", category: products}
+- {id: apple, name: Apple, url: "https://www.apple.com", category: products}
+- {id: patagonia, name: Patagonia, url: "https://www.patagonia.com", category: products}
+- {id: ikea, name: IKEA, url: "https://www.ikea.com/us/en/", category: products}
+- {id: lego, name: LEGO, url: "https://www.lego.com/en-us", category: products}
+- {id: redbull, name: Red Bull, url: "https://www.redbull.com/us-en", category: products}
+- {id: cocacola, name: Coca-Cola, url: "https://www.coca-cola.com/us/en", category: products}
+- {id: levis, name: Levi's, url: "https://www.levi.com/US/en_US/", category: products}
+- {id: starbucks, name: Starbucks, url: "https://www.starbucks.com", category: food_services}
+- {id: dominos, name: Domino's, url: "https://www.dominos.com", category: food_services}
+- {id: chickfila, name: Chick-fil-A, url: "https://www.chick-fil-a.com", category: food_services}
+- {id: chipotle, name: Chipotle, url: "https://www.chipotle.com", category: food_services}
+- {id: panera, name: Panera Bread, url: "https://www.panerabread.com", category: food_services}
+- {id: krispykreme, name: Krispy Kreme, url: "https://www.krispykreme.com", category: food_services}
+- {id: wendys, name: Wendy's, url: "https://www.wendys.com", category: food_services}
