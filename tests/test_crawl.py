@@ -1,5 +1,6 @@
 from brandads.crawl import score_link, select_links
 from brandads.crawl import filter_images
+from brandads.crawl import looks_blocked
 
 def test_bad_words_excluded():
     assert score_link("https://x.com/careers", "Careers") < 0
@@ -29,3 +30,8 @@ def test_filter_images_drops_small_dupes_and_inline():
         {"src": "data:image/png;base64,AAAA", "width": 800, "height": 800},
     ]
     assert [i["src"] for i in filter_images(imgs)] == ["https://x.com/hero.jpg"]
+
+def test_looks_blocked():
+    assert looks_blocked([{"text": "Access Denied"}], 0)
+    assert looks_blocked([{"text": "hi"}], 0)
+    assert not looks_blocked([{"text": f"line {i}"} for i in range(20)], 12)

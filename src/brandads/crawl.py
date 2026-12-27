@@ -114,12 +114,12 @@ TEXT_JS = """
     let el = node.parentElement;
     while (el && el !== document.body && !isBlock(el)) el = el.parentElement;
     if (!el || el === document.body) continue;
-    if (el.closest('footer, nav, header, script, style, noscript, [aria-hidden="true"]')) continue;
+    if (el.closest('footer, nav, header, svg, script, style, noscript, [aria-hidden="true"]')) continue;
     if (!el.getClientRects().length) continue;
     blocks.add(el);
   }
   return [...blocks]
-    .map(el => ({tag: el.tagName.toLowerCase(), text: el.innerText.trim().replace(/\\s+/g, ' ')}))
+    .map(el => ({tag: el.tagName.toLowerCase(), text: (el.innerText || '').trim().replace(/\\s+/g, ' ')}))
     .filter(b => b.text.length >= 3);
 }
 """
@@ -180,3 +180,51 @@ def save_images(page: Page, out_dir: Path) -> list[dict]:
         saved.append({**img, "file": name})
     (out_dir / "images.json").write_text(json.dumps(saved, indent=2))
     return saved
+
+from playwright.sync_api import Browser, Page
+
+LINKS_JS = "els => els.map(e => ({href: e.href, text: (e.innerText || '').trim()}))"
+
+
+def crawl_brand(browser: Browser, brand: dict, out_dir: Path, max_pages: int = 4) -> dict:
+    out_dir.mkdir(parents=True, exist_ok=True)
+    summary = {"id": brand["id"], "pages": 0, "text_blocks": 0, "images": 0, "errors": []}
+
+    def record(meta: dict) -> None:
+        summary["pages"] += 1
+        summary["text_blocks"] += meta["n_text_blocks"]
+        summary["images"] += meta["n_images"]
+
+    context = browser.new_context(user_agent=USER_AGENT, viewport={"width": 1440, "height": 900})
+    page = context.new_page()
+    try:
+        home = snapshot_page(page, brand["url"], out_dir / "home")
+        record(home)
+        if looks_blocked(json.loads((out_dir / "home" / "text.json").read_text()), home["n_images"]):
+            summary["errors"].append("home: looks blocked (error/challenge page)")
+            return summary
+        links = page.eval_on_selector_all("a[href]", LINKS_JS)
+        chosen = select_links(links, home["final_url"], k=max_pages)
+        (out_dir / "links.json").write_text(json.dumps(chosen, indent=2))
+
+        for i, link in enumerate(chosen, 1):
+            try:
+                record(snapshot_page(page, link["url"], out_dir / f"page_{i}"))
+            except Exception as e:
+                summary["errors"].append(f"{link['url']}: {type(e).__name__}: {str(e)[:120]}")
+    except Exception as e:
+        summary["errors"].append(f"home: {type(e).__name__}: {str(e)[:120]}")
+    finally:
+        context.close()
+
+    (out_dir / "summary.json").write_text(json.dumps(summary, indent=2))
+    return summary
+
+BLOCK_PHRASES = ["access denied", "verify you are human", "are you a robot", "maintenance is in progress", "unusual traffic"]
+
+
+def looks_blocked(text_blocks: list[dict], n_images: int) -> bool:
+    joined = " ".join(b["text"] for b in text_blocks).lower()
+    if any(p in joined for p in BLOCK_PHRASES):
+        return True
+    return n_images == 0 and len(text_blocks) < 10

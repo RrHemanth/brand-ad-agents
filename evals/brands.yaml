@@ -1,11 +1,11 @@
 - {id: nike, name: Nike, url: "https://www.nike.com", category: products}
 - {id: apple, name: Apple, url: "https://www.apple.com", category: products}
-- {id: patagonia, name: Patagonia, url: "https://www.patagonia.com", category: products}
+- {id: crocs, name: Crocs, url: "https://www.crocs.com", category: products}
 - {id: ikea, name: IKEA, url: "https://www.ikea.com/us/en/", category: products}
 - {id: lego, name: LEGO, url: "https://www.lego.com/en-us", category: products}
 - {id: redbull, name: Red Bull, url: "https://www.redbull.com/us-en", category: products}
 - {id: cocacola, name: Coca-Cola, url: "https://www.coca-cola.com/us/en", category: products}
-- {id: levis, name: Levi's, url: "https://www.levi.com/US/en_US/", category: products}
+- {id: dyson, name: Dyson, url: "https://www.dyson.com/en", category: products}
 - {id: starbucks, name: Starbucks, url: "https://www.starbucks.com", category: food_services}
 - {id: dominos, name: Domino's, url: "https://www.dominos.com", category: food_services}
 - {id: chickfila, name: Chick-fil-A, url: "https://www.chick-fil-a.com", category: food_services}
