@@ -11,4 +11,4 @@ for variant in ["memory", "text", "full"]:
         label = yaml.safe_load(p.read_text())
         pred = json.loads((Path("results/extraction") / MODEL / variant / f"{p.stem}.json").read_text())["profile"]
         if (label["slogan"] or None) != (pred["slogan"] or None):
-            print(f"{p.stem:<12} label: {str(label['slogan']):<35} pred: {pred['slogan']}")
+            print(f"{p.stem:<12} label: {label['slogan']!s:<35} pred: {pred['slogan']}")

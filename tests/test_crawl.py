@@ -1,6 +1,5 @@
-from brandads.crawl import score_link, select_links
-from brandads.crawl import filter_images
-from brandads.crawl import looks_blocked
+from brandads.crawl import filter_images, looks_blocked, score_link, select_links
+
 
 def test_bad_words_excluded():
     assert score_link("https://x.com/careers", "Careers") < 0

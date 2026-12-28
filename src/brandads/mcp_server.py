@@ -1,4 +1,4 @@
-from functools import lru_cache
+from functools import cache
 from pathlib import Path
 
 import numpy as np
@@ -13,12 +13,12 @@ ROOT = Path(__file__).resolve().parents[2]  # project folder, so paths work from
 mcp = FastMCP("brand-knowledge")
 
 
-@lru_cache(maxsize=None)
+@cache
 def brands() -> dict:
     return {b["id"]: b for b in yaml.safe_load((ROOT / "evals/brands.yaml").read_text())}
 
 
-@lru_cache(maxsize=None)
+@cache
 def graph(brand_id: str):
     path = ROOT / "data/graphs" / f"{brand_id}.json"
     if not path.exists():
@@ -26,12 +26,12 @@ def graph(brand_id: str):
     return load_graph(path)
 
 
-@lru_cache(maxsize=None)
+@cache
 def passage_index(brand_id: str) -> PassageIndex:
     return PassageIndex.from_graph(graph(brand_id))
 
 
-@lru_cache(maxsize=None)
+@cache
 def image_index(brand_id: str):
     g = graph(brand_id)
     items = [(n, a) for n, a in g.nodes(data=True) if a["type"] == "image" and a.get("description")]

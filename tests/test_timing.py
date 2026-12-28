@@ -1,6 +1,7 @@
 import pytest
 
 from brandads.asr import wer
+from brandads.audio import word_overlap
 from brandads.timing import END_CARD_S, MAX_EXTRA_S, PAD_S, TOTAL_S, required_speed, scene_durations
 from brandads.voice import apply_lexicon
 
@@ -29,7 +30,6 @@ def test_lexicon_replaces_whole_words_only():
     assert apply_lexicon("Classic Jr. Frosty at IKEA") == "Classic Junior Frosty at eye KEE uh"
     assert apply_lexicon("BLTX") == "BLTX"
 
-from brandads.audio import word_overlap
 
 def test_cta_overlap():
     assert word_overlap("Shop Winter Running Picks today.", "Shop Winter Running Picks at Nike") > 0.5

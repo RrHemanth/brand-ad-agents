@@ -47,6 +47,7 @@ def make_pipeline(client: anthropic.Anthropic, checkpointer=None):
         if (SNAPSHOT_DIR / bid).exists():
             return {"brand_dir": str(SNAPSHOT_DIR / bid)}
         from playwright.sync_api import sync_playwright
+
         from brandads.crawl import crawl_brand
         out = Path("data/snapshots") / date.today().isoformat() / bid
         with sync_playwright() as p:

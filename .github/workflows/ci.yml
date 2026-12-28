@@ -1,0 +1,20 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Install (without the heavy ml group)
+        run: uv sync --locked --no-default-groups --group dev
+      - name: Lint
+        run: uv run --no-sync ruff check .
+      - name: Unit tests
+        run: uv run --no-sync pytest -q
+      - name: Quality gate
+        run: uv run --no-sync python scripts/quality_gate.py

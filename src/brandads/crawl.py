@@ -23,7 +23,7 @@ NEGATIVE = {
     "accessibility", "login", "signin", "sign", "account", "cart", "help", "support", "contact",
     "press", "sitemap", "locations", "locator", "faq", "policy",
 }
-SKIP_FILES = re.compile(r"\.(pdf|jpe?g|png|gif|zip)$", re.I)
+SKIP_FILES = re.compile(r"\.(pdf|jpe?g|png|gif|zip)$", re.IGNORECASE)
 
 BLOCK_PHRASES = ["access denied", "verify you are human", "are you a robot", "maintenance is in progress", "unusual traffic"]
 

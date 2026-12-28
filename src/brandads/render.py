@@ -2,12 +2,12 @@ import math
 import subprocess
 import wave
 from pathlib import Path
-from brandads.music import make_music
 
 import imageio_ffmpeg
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
+from brandads.music import make_music
 from brandads.timing import TOTAL_S
 
 W, H, FPS = 1920, 1080, 30

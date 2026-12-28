@@ -70,7 +70,10 @@ for path in sorted((Path("results/scripts") / SCRIPT_MODEL / "grounded").glob("*
         wins[winner] += 1
     print(f"{rec['id']:<12} {rec['mode']:<8} judged {len(items)} differing scenes")
 
-mean = lambda xs: sum(xs) / len(xs)
+def mean(xs):
+    return sum(xs) / len(xs)
+
+
 print(f"\nscenes with the same pick: {same}   skipped (a text-only scene on either side): {skipped}")
 print(f"fit (blind judge): writer {wins['writer']}  mmr {wins['mmr']}  tie {wins['tie']}")
 print(f"avg similarity between an ad's images (lower = more varied): "
