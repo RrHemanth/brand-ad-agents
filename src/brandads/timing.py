@@ -1,6 +1,7 @@
 TOTAL_S = 15.0
-END_CARD_S = 2.0   # silent closing card with the CTA
-PAD_S = 0.4        # breathing room after each line
+END_CARD_S = 2.0      # minimum length of the closing card with the CTA
+PAD_S = 0.35          # gap after each line
+MAX_EXTRA_S = 0.4     # most spare time added to any one scene; the rest goes to the end card
 MAX_SPEED = 1.25
 
 
@@ -16,5 +17,5 @@ def scene_durations(voice_secs: list[float], total: float = TOTAL_S, end_card: f
     need = sum(v + pad for v in voice_secs)
     if need > room + 1e-6:
         raise ValueError(f"voiceover needs {need:.1f}s but only {room:.1f}s available")
-    extra = (room - need) / len(voice_secs)
+    extra = min((room - need) / len(voice_secs), MAX_EXTRA_S)
     return [round(v + pad + extra, 2) for v in voice_secs]

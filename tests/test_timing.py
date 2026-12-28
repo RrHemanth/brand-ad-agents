@@ -1,15 +1,15 @@
 import pytest
 
 from brandads.asr import wer
-from brandads.timing import required_speed, scene_durations
+from brandads.timing import END_CARD_S, MAX_EXTRA_S, PAD_S, TOTAL_S, required_speed, scene_durations
 from brandads.voice import apply_lexicon
 
 
-def test_durations_fill_exactly_and_never_cut_voice():
-    voice = [2.9, 4.5, 1.0, 1.4]
+def test_durations_fit_never_cut_voice_and_keep_gaps_short():
+    voice = [1.5, 4.5, 1.0, 1.4]
     d = scene_durations(voice)
-    assert abs(sum(d) + 2.0 - 15.0) < 0.05
-    assert all(s >= v for s, v in zip(d, voice))
+    assert sum(d) <= TOTAL_S - END_CARD_S + 1e-6
+    assert all(v <= s <= v + PAD_S + MAX_EXTRA_S + 1e-6 for s, v in zip(d, voice))
 
 
 def test_too_long_needs_speedup():
