@@ -1,0 +1,52 @@
+{
+  "id": "chipotle",
+  "system": "graph",
+  "mode": "brief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 5569,
+  "output_tokens": 450,
+  "claims": [
+    {
+      "claim": "Chipotle Rewards: free food keeps adding up / orders add up to free food",
+      "verdict": "supported",
+      "evidence": "WHERE FREE CHIPOTLE KEEPS ADDING UP",
+      "quote_found": true
+    },
+    {
+      "claim": "You can sign up for Chipotle Rewards in the app or online",
+      "verdict": "supported",
+      "evidence": "simply sign up for the Chipotle rewards program through the app or website",
+      "quote_found": true
+    },
+    {
+      "claim": "Earn 10 points per dollar spent",
+      "verdict": "supported",
+      "evidence": "10 points per $1 spent",
+      "quote_found": true
+    },
+    {
+      "claim": "Get free chips and guac at sign up",
+      "verdict": "supported",
+      "evidence": "get a Free Chips & Guac at sign up*",
+      "quote_found": true
+    },
+    {
+      "claim": "Purchase is required for the free chips and guac",
+      "verdict": "supported",
+      "evidence": "Get in on Chipotle Rewards and enjoy free Chips & Guac (purchase required).",
+      "quote_found": true
+    },
+    {
+      "claim": "Points can be redeemed for free entrées",
+      "verdict": "supported",
+      "evidence": "redeem those points for free food like a Chipotle free entrée",
+      "quote_found": true
+    },
+    {
+      "claim": "Points can be redeemed for free burritos",
+      "verdict": "supported",
+      "evidence": "or even a Chipotle free burrito",
+      "quote_found": true
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "nike",
+  "system": "graph",
+  "mode": "nobrief",
+  "query": "Winter Running Picks: a hero banner promoting running gear for cold weather (\"Everything you need for every mile\") with a Shop button.",
+  "passages": [
+    [
+      "passage:nike/home/0",
+      "WINTER RUNNING PICKS Everything you need for every mile. WINTER RUNNING PICKS Everything you need for every mile. Shop"
+    ],
+    [
+      "passage:nike/home/1",
+      "Shop Nike Running Shoes TeeTee Terry, Sprinter Clothing Accessories Follow through on your resolutions this year with training footwear and apparel for every workout. Training Shoes Women's Training Men's Training"
+    ],
+    [
+      "passage:nike/home/6",
+      "TRENDING Classic silhouettes and cutting-edge innovation to build your game from the ground up. Air Jordan 1 Dunk Air Force 1 Graphic Tees Air Max Jordan Retro Ja 4 Vomero 5 24.7 Collection Pegasus Vomero Plus Sweats & Sweatshirts Fan Gear Tatum 5 ACG Metcon"
+    ],
+    [
+      "passage:nike/home/5",
+      "ACG MISERY RIDGE GORE-TEX 3-layer waterproofing, pit zips, and pockets. Armor for outdoor amusement. ACG MISERY RIDGE GORE-TEX 3-layer waterproofing, pit zips, and pockets. Armor for outdoor amusement. Shop Accessories & Equipment Warm Layers Trail-Ready Footwear"
+    ],
+    [
+      "passage:nike/home/4",
+      "’TIS THE SEASON FOR TAKING Leave your opponent in the dust with the Nike Vapor Edge Kobe 6, built to handle sudden strikes and slithery movements. ’TIS THE SEASON FOR TAKING Leave your opponent in the dust with the Nike Vapor Edge Kobe 6, built to handle sudden strikes and slithery movements. Shop Kobe Watch"
+    ],
+    [
+      "passage:nike/page_2/10",
+      "Women's Storm-FIT Running Jacket $160 Recycled Materials Nike Swift Women's High-Waisted 7/8 Running Leggings with Pockets $95 Women's High-Waisted 7/8 Running Leggings with Pockets Recycled Materials Nike Universa Women's Medium-Support Padded Sport Bra Women's Medium-Support Padded Sport Bra Women's Full-Zip Hoodie $90.97 Women's Mesh Short-Sleeve Top Recycled Materials Nike Swift Women's Dri-FIT Mid-Rise 2.5\" Brief-Lined Running Shorts $65"
+    ],
+    [
+      "passage:nike/page_3/9",
+      "Best Seller Nike AeroSwift Women's Dri-FIT ADV Mid-Rise 3\" Brief-Lined Running Shorts $63.97 $85 24% off Women's Dri-FIT ADV Mid-Rise 3\" Brief-Lined Running Shorts $63.97 Recycled Materials Nike Swift Women's High-Waisted 4\" Tight Running Shorts with Pockets $60 Women's High-Waisted 4\" Tight Running Shorts with Pockets Recycled Materials Nike Swift Women's Repel Packable Running Jacket $97.97 $130 24% off Women's Repel Packable Running Jacket $97.97 Nike Vaporfly 4 Women's Road Racing Shoes"
+    ],
+    [
+      "passage:nike/page_4/11",
+      "Recycled Materials Nike Swift Women's High-Waisted 7/8 Running Leggings with Pockets $95 Women's High-Waisted 7/8 Running Leggings with Pockets Nike Indy Strappy Women's Light-Support Sports Bra Women's High-Waisted 7/8 Leggings Recycled Materials Nike AeroSwift Women's Dri-FIT ADV Cropped Running Tank Top $63.97 $85 24% off Women's Dri-FIT ADV Cropped Running Tank Top $63.97 Best Seller Nike AeroSwift Women's Dri-FIT ADV Mid-Rise 3\" Brief-Lined Running Shorts $63.97 $85 24% off"
+    ]
+  ],
+  "errors": [],
+  "attempts": 2,
+  "revisions": 1,
+  "unresolved_feedback": [],
+  "input_tokens": 33245,
+  "output_tokens": 4206,
+  "history": [
+    {
+      "step": "write",
+      "revision": false,
+      "rule_errors": [],
+      "input_tokens": 10097,
+      "output_tokens": 2096,
+      "attempts": 2
+    },
+    {
+      "step": "critique",
+      "words": 17,
+      "unsupported": [],
+      "missing": [],
+      "feedback": [
+        "The voiceover is only 17 words. Use 22-30 words so the ad doesn't feel empty."
+      ],
+      "input_tokens": 9172,
+      "output_tokens": 289
+    },
+    {
+      "step": "write",
+      "revision": true,
+      "rule_errors": [],
+      "input_tokens": 4787,
+      "output_tokens": 1537,
+      "attempts": 1
+    },
+    {
+      "step": "critique",
+      "words": 27,
+      "unsupported": [],
+      "missing": [],
+      "feedback": [],
+      "input_tokens": 9189,
+      "output_tokens": 284
+    }
+  ],
+  "script": {
+    "focus": "Nike Winter Running Picks, the homepage hero banner promoting running gear for cold weather",
+    "scenes": [
+      {
+        "seconds": 5,
+        "image_id": "image:nike/page_2/108.jpg",
+        "on_screen_text": "Winter Running Picks",
+        "voiceover": "Winter running is here. Nike Winter Running Picks are ready for your next run.",
+        "claims": [
+          {
+            "text": "Winter Running Picks is a Nike homepage feature.",
+            "source": "passage:nike/home/0"
+          }
+        ]
+      },
+      {
+        "seconds": 5,
+        "image_id": "image:nike/page_3/070.jpg",
+        "on_screen_text": "Everything you need for every mile",
+        "voiceover": "Everything you need for every mile.",
+        "claims": [
+          {
+            "text": "Nike offers everything you need for every mile.",
+            "source": "passage:nike/home/0"
+          }
+        ]
+      },
+      {
+        "seconds": 5,
+        "image_id": null,
+        "on_screen_text": "Shop Winter Running Picks today",
+        "voiceover": "Lace up, gear up, and shop today.",
+        "claims": [
+          {
+            "text": "A Shop button is available for Winter Running Picks.",
+            "source": "passage:nike/home/0"
+          }
+        ]
+      }
+    ],
+    "cta": "Shop Winter Running Picks today."
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "dominos",
+  "system": "graph",
+  "mode": "brief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 4332,
+  "output_tokens": 674,
+  "claims": [
+    {
+      "claim": "Weeklong carryout deal: items are $7.99 each",
+      "verdict": "supported",
+      "evidence": "WEEKLONG CARRYOUT\nCARRY OUT FOR JUST $7.99 EACH.",
+      "quote_found": true
+    },
+    {
+      "claim": "Weeklong carryout includes a Large 1-topping pizza",
+      "verdict": "supported",
+      "evidence": "carry out a Large 1-topping pizza on any of our 6 delicious crusts",
+      "quote_found": true
+    },
+    {
+      "claim": "Weeklong carryout includes 8-piece wings",
+      "verdict": "supported",
+      "evidence": "8-piece wings or boneless chicken",
+      "quote_found": true
+    },
+    {
+      "claim": "Weeklong carryout includes the New Domino with 3 toppings",
+      "verdict": "supported",
+      "evidence": "or the NEW Domino™ with 3 toppings.",
+      "quote_found": true
+    },
+    {
+      "claim": "Large 1-topping pizza is available on 6 crusts",
+      "verdict": "supported",
+      "evidence": "on any of our 6 delicious crusts",
+      "quote_found": true
+    },
+    {
+      "claim": "The Perfect Combo is $19.99",
+      "verdict": "supported",
+      "evidence": "GET ALL OF THIS FOR JUST $19.99.",
+      "quote_found": true
+    },
+    {
+      "claim": "The Perfect Combo includes two pizzas (medium 1-topping or New Domino) plus two bread bites orders",
+      "verdict": "supported",
+      "evidence": "Get two medium 1-topping pizzas or two of the NEW 1-topping Dominos. Then, throw in two orders of 16-piece bread bites",
+      "quote_found": true
+    },
+    {
+      "claim": "Prices are higher at some locations",
+      "verdict": "supported",
+      "evidence": "PRICES HIGHER FOR SOME LOCATIONS.",
+      "quote_found": true
+    },
+    {
+      "claim": "Carryout orders can be placed with Domino's",
+      "verdict": "supported",
+      "evidence": "CARRYOUT",
+      "quote_found": true
+    },
+    {
+      "claim": "The New Domino is a new product",
+      "verdict": "supported",
+      "evidence": "INTRODUCING THE DOMINO™",
+      "quote_found": true
+    }
+  ]
+}

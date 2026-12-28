@@ -1,0 +1,127 @@
+{
+  "id": "panera",
+  "system": "graph",
+  "mode": "nobrief",
+  "query": "A hero banner titled \"FROM ZZZ TO mmm\" promoting the Wake-Up BLT Asiago Everything Bagel Stack, with a \"Start an Order\" button.",
+  "passages": [
+    [
+      "passage:panera/home/0",
+      "Panera Bread Rapid Pick-Up Delivery Skip the snooze button and make plans with our Wake-Up BLT Asiago Everything Bagel Stack. Skip the snooze button and make plans with our Wake-Up BLT Asiago Everything Bagel Stack. Start an Order FLAVOR STARTS HERE POWER UP YOUR AM Cooler days coming in? Turn up the heat with a Chipotle Chicken Egg & Avo. Add an Island Mango Energy Refresher to really start the day. Start an Order WHITE MOCHA DREAMIN’"
+    ],
+    [
+      "passage:panera/page_4/0",
+      "MENU BREAKFAST Egg Sandwiches Soufflés Parfaits, Fruit Cups, & Oatmeal Family Feast Value Meals Coffee & Hot Tea Bagels Spreads Pastries & Sweets for One Pastries & Sweets for a Group Scones Muffins & Muffies Espresso Bar Customize to choose your bread. Wake-Up BLT Asiago Everything Bagel Stack 570 Cal Add Customize Farmhouse Duo Asiago Bagel Stack 730 Cal Sausage & Egg Asiago Bagel Stack 810 Cal Ham Croissant Benny 430 Cal Bacon Double Take 550 Cal Steak & Wake 520 Cal"
+    ],
+    [
+      "passage:panera/home/2",
+      "BROWSE OUR MENU Explore Menu Trending You Pick Two® Choose any two entrees. Bakery Breakfast MYPANERA REWARDS Every bite brings you closer to FREE Join Now Or, Sign In Earn 10 points for every $1 you spend Redeem for FREE Panera faves. First Treat is on Us! Get 500 bonus points with your first purchase. Offer valid for 14 days. Better Benefits Enjoy members-only perks, offers, savings,and surprises. Home Our Menu Locations Gift Cards Catering About Panera Panera at Home Panera Merchandise"
+    ],
+    [
+      "passage:panera/home/3",
+      "Beliefs Panera News Careers Panera Canada Panera Bread Foundation Community Giving Fundraising Nights Guest Care Popular Links Accessibility Franchise Information Become a member and start earning rewards today. Join MyPanera Stay In Touch © 2026 Panera Bread. All rights reserved. Terms of Use Your Privacy (Updated September 2026) California Privacy Notice Do Not Sell or Share My Personal Information California Supply Chain Act Gift Card Terms & Conditions NYC Sanitation Code Look Up"
+    ],
+    [
+      "passage:panera/page_4/3",
+      "Signature Hot Chocolate 340 Cal per 16 fl oz Cafe Blend Iced Coffee - Half Gallon 20 Cal per per container Hazelnut Coffee Tote 35 Cal per Tote Cafe Blend Light Roast Coffee Tote Cafe Blend Dark Roast Coffee Tote Decaf Coffee Tote 15 Cal per Tote Hot Tea Tote 0 Cal per Tote Signature Hot Chocolate Tote 3530 Cal per Tote Customize to slice or toast your bagel. Chocolate Chip Bagel Asiago Everything Bagel 370 Cal Cinnamon Crunch Bagel Asiago Bagel Everything Bagel 300 Cal Plain Bagel 280 Cal"
+    ],
+    [
+      "passage:panera/page_3/1",
+      "© 2026 Panera Bread. All rights reserved. Terms of Use Your Privacy (Updated September 2026) California Privacy Notice Do Not Sell or Share My Personal Information California Supply Chain Act Gift Card Terms & Conditions NYC Sanitation Code Look Up"
+    ],
+    [
+      "passage:panera/page_4/8",
+      "2,000 Calories a day is used for general nutrition advice, but calorie needs may vary. Additional nutritional information available upon request. Customization of your order may impact the accuracy and/or completeness of the available nutritional information. Allergen and Nutrition Information Menu items may contain pits, shells or other fragments inherent to ingredients. Items shown may not be available or may vary by café. Back to Top Home Our Menu Locations Gift CardsBuy $50, Get $10!"
+    ],
+    [
+      "passage:panera/page_3/0",
+      "Home Our Menu Locations Gift CardsBuy $50, Get $10! Catering About Panera Panera at Home Panera Merchandise Beliefs Panera News Careers Panera Canada Panera Bread Foundation Community Giving Fundraising Nights Guest Care Popular Links Accessibility Franchise Information Become a member and start earning rewards today. Join MyPanera Stay In Touch"
+    ]
+  ],
+  "errors": [],
+  "attempts": 2,
+  "revisions": 1,
+  "unresolved_feedback": [],
+  "input_tokens": 40510,
+  "output_tokens": 6330,
+  "history": [
+    {
+      "step": "write",
+      "revision": false,
+      "rule_errors": [
+        "scene 2: image_id panera/home/001 is not in the usable image list"
+      ],
+      "input_tokens": 13635,
+      "output_tokens": 2469,
+      "attempts": 3
+    },
+    {
+      "step": "critique",
+      "words": 29,
+      "unsupported": [],
+      "missing": [],
+      "feedback": [
+        "The last scene repeats the CTA, which is spoken separately on the end card. Make the last scene say something else."
+      ],
+      "input_tokens": 5472,
+      "output_tokens": 342
+    },
+    {
+      "step": "write",
+      "revision": true,
+      "rule_errors": [],
+      "input_tokens": 15917,
+      "output_tokens": 3083,
+      "attempts": 3
+    },
+    {
+      "step": "critique",
+      "words": 30,
+      "unsupported": [],
+      "missing": [],
+      "feedback": [],
+      "input_tokens": 5486,
+      "output_tokens": 436
+    }
+  ],
+  "script": {
+    "focus": "Wake-Up BLT Asiago Everything Bagel Stack, promoted in the Panera homepage hero banner",
+    "scenes": [
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "Skip the snooze button",
+        "voiceover": "Skip the snooze button with Panera.",
+        "claims": []
+      },
+      {
+        "seconds": 6,
+        "image_id": null,
+        "on_screen_text": "FROM ZZZ TO mmm",
+        "voiceover": "Meet the Wake-Up BLT Asiago Everything Bagel Stack. Go from zzz to mmm.",
+        "claims": [
+          {
+            "text": "The Wake-Up BLT Asiago Everything Bagel Stack is a Panera menu item promoted on the homepage.",
+            "source": "passage:panera/home/0"
+          }
+        ]
+      },
+      {
+        "seconds": 5,
+        "image_id": null,
+        "on_screen_text": "500 bonus points on your first purchase",
+        "voiceover": "New to MyPanera? Get 500 bonus points with your first purchase.",
+        "claims": [
+          {
+            "text": "New MyPanera members get 500 bonus points with their first purchase.",
+            "source": "passage:panera/home/2"
+          },
+          {
+            "text": "The first-purchase bonus offer is valid for 14 days.",
+            "source": "passage:panera/home/2"
+          }
+        ]
+      }
+    ],
+    "cta": "Start an Order at Panera Bread"
+  }
+}

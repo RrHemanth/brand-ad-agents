@@ -1,0 +1,162 @@
+{
+  "id": "chickfila",
+  "system": "graph",
+  "mode": "brief",
+  "query": "promote the limited-time peppermint drinks and treats",
+  "passages": [
+    [
+      "passage:chickfila/page_1/9",
+      "So minty ways to holiday ’Tis the season for all things peppermint. Our peppermint treats and sips are back. Enjoy them for a limited time at participating restaurants while supplies last."
+    ],
+    [
+      "passage:chickfila/page_1/10",
+      "The Peppermint seasonal beverages are available at participating U.S. restaurants from November 16, 2026, through January 2, 2027, while supplies last. What are the Peppermint beverages and treats? The Peppermint Chip Milkshake is made with Chick-fil-A® Icedream® dessert and features chips of peppermint bark and is topped off with whipped cream and a cherry, except when served via delivery. The Peppermint Cream Cold Brew is made with a custom blend of cold-brewed coffee with our sweet cream blend and peppermint syrup and served over ice. The Peppermint Iced Coffee is made with a custom blend of cold-brewed coffee and 2% milk, sweetened with pure cane syrup and peppermint syrup and served over ice. The Peppermint Chip Frosted Coffee is a hand-spun treat that combines a custom blend of cold-brewed coffee, peppermint syrup, and our signature Icedream® dessert with peppermint bark chips. How can I try the Peppermint Chip Milkshake and holiday seasonal beverages and treats? The Peppermint Chip Milkshake, Peppermint Cream Cold Brew, Peppermint Iced Coffee and the Peppermint Chip Frosted Coffee will be available for dine-in, pickup and delivery on the Chick-fil-A® App or online. Unfortunately, these items cannot be catered. So minty ways to holiday ’Tis the season for all things peppermint. Our peppermint treats and sips are back. Enjoy them for a limited time at participating restaurants while supplies last. Order now Visit FAQ"
+    ],
+    [
+      "passage:chickfila/page_1/5",
+      "Frequently asked questions When and where are the Peppermint Chip Milkshake and holiday seasonal beverages and treats available? The Peppermint seasonal beverages are available at participating U.S. restaurants from November 16, 2026, through January 2, 2027, while supplies last."
+    ],
+    [
+      "passage:chickfila/home/2",
+      "Peppermint sips Minty season is so back, and it brought a cool new brew. Sip on a Peppermint Cream Cold Brew, Peppermint Chip Milkshake, Peppermint Iced Coffee and Peppermint Chip Frosted Coffee for a limited time. View products Making tables bright"
+    ],
+    [
+      "passage:chickfila/page_1/8",
+      "How can I try the Peppermint Chip Milkshake and holiday seasonal beverages and treats? The Peppermint Chip Milkshake, Peppermint Cream Cold Brew, Peppermint Iced Coffee and the Peppermint Chip Frosted Coffee will be available for dine-in, pickup and delivery on the Chick-fil-A® App or online. Unfortunately, these items cannot be catered."
+    ],
+    [
+      "passage:chickfila/page_1/2",
+      "Peppermint Cream Cold Brew Try this brew way to peppermint: Custom cold-brewed coffee, a sweet cream blend, seasonal peppermint syrup and served over ice. Merry and minty for a limited time."
+    ],
+    [
+      "passage:chickfila/page_1/1",
+      "Peppermint Chip Milkshake The most festive milkshake of the season is here. Made with real peppermint bark and topped with a cherry. Here for a limited time. Order now"
+    ],
+    [
+      "passage:chickfila/page_1/4",
+      "Peppermint Iced Coffee Craving cold-brewed coffee with a minty, merry twist? Order a Peppermint Iced Coffee, available for a limited time. Delivery when you need it Start a delivery order Pick up what you want, when you want Start a pickup order Restaurant locator Find a restaurant"
+    ]
+  ],
+  "errors": [],
+  "attempts": 2,
+  "revisions": 1,
+  "unresolved_feedback": [],
+  "input_tokens": 30236,
+  "output_tokens": 8500,
+  "history": [
+    {
+      "step": "write",
+      "revision": false,
+      "rule_errors": [],
+      "input_tokens": 12333,
+      "output_tokens": 4289,
+      "attempts": 2
+    },
+    {
+      "step": "critique",
+      "words": 28,
+      "unsupported": [],
+      "missing": [
+        "Peppermint Iced Coffee is not mentioned",
+        "Peppermint Chip Frosted Coffee is not mentioned"
+      ],
+      "feedback": [
+        "The brief calls for this, but the ad leaves it out: Peppermint Iced Coffee is not mentioned",
+        "The brief calls for this, but the ad leaves it out: Peppermint Chip Frosted Coffee is not mentioned"
+      ],
+      "input_tokens": 6268,
+      "output_tokens": 614
+    },
+    {
+      "step": "write",
+      "revision": true,
+      "rule_errors": [],
+      "input_tokens": 5265,
+      "output_tokens": 3012,
+      "attempts": 1
+    },
+    {
+      "step": "critique",
+      "words": 29,
+      "unsupported": [],
+      "missing": [],
+      "feedback": [],
+      "input_tokens": 6370,
+      "output_tokens": 585
+    }
+  ],
+  "script": {
+    "focus": "Limited-time peppermint drinks and treats at Chick-fil-A, including Peppermint Iced Coffee and Peppermint Chip Frosted Coffee",
+    "scenes": [
+      {
+        "seconds": 3,
+        "image_id": "image:chickfila/page_1/006.jpg",
+        "on_screen_text": "Peppermint treats and sips are back",
+        "voiceover": "Peppermint treats and sips are back.",
+        "claims": [
+          {
+            "text": "Peppermint treats and sips are back for a limited time at participating restaurants while supplies last.",
+            "source": "passage:chickfila/page_1/9"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": "image:chickfila/page_1/002.png",
+        "on_screen_text": "Peppermint Chip Milkshake",
+        "voiceover": "Try the Peppermint Chip Milkshake.",
+        "claims": [
+          {
+            "text": "The Peppermint Chip Milkshake is made with real peppermint bark and topped with a cherry.",
+            "source": "passage:chickfila/page_1/1"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": "image:chickfila/page_1/005.png",
+        "on_screen_text": "Peppermint Iced Coffee and Cream Cold Brew",
+        "voiceover": "Sip Peppermint Iced Coffee or Cream Cold Brew.",
+        "claims": [
+          {
+            "text": "The Peppermint Iced Coffee is made with a custom blend of cold-brewed coffee and 2% milk, sweetened with pure cane syrup and peppermint syrup, and served over ice.",
+            "source": "passage:chickfila/page_1/10"
+          },
+          {
+            "text": "The Peppermint Cream Cold Brew is made with custom cold-brewed coffee, a sweet cream blend, and peppermint syrup, served over ice.",
+            "source": "passage:chickfila/page_1/2"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": "image:chickfila/page_1/004.png",
+        "on_screen_text": "Peppermint Chip Frosted Coffee",
+        "voiceover": "Or the Peppermint Chip Frosted Coffee.",
+        "claims": [
+          {
+            "text": "The Peppermint Chip Frosted Coffee is a hand-spun treat with cold-brewed coffee, peppermint syrup, and Icedream dessert with peppermint bark chips.",
+            "source": "passage:chickfila/page_1/10"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": null,
+        "on_screen_text": "Nov 16, 2026 to Jan 2, 2027",
+        "voiceover": "Limited time. Order now.",
+        "claims": [
+          {
+            "text": "Available at participating U.S. restaurants from November 16, 2026, through January 2, 2027, while supplies last.",
+            "source": "passage:chickfila/page_1/10"
+          },
+          {
+            "text": "Available for dine-in, pickup, and delivery on the Chick-fil-A App or online.",
+            "source": "passage:chickfila/page_1/8"
+          }
+        ]
+      }
+    ],
+    "cta": "Order now on the Chick-fil-A App"
+  }
+}

@@ -100,13 +100,13 @@ def check_script(script: AdScript, ctx: dict) -> list[str]:
 
 
 def anthropic_call(client: anthropic.Anthropic, messages: list[dict]):
-    msg = client.messages.create(model=SCRIPT_MODEL, max_tokens=8000, tools=[TOOL], messages=messages)
+    msg = client.messages.create(model=SCRIPT_MODEL, max_tokens=16000, tools=[TOOL], messages=messages)
     if msg.stop_reason == "max_tokens":
-        raise ValueError("output hit max_tokens (truncated)")
+        raise ValueError("script writer: output hit max_tokens (truncated)")
     return msg
 
 
-def write_script(client: anthropic.Anthropic, name: str, ctx: dict, max_attempts: int = 3):
+def write_script(client: anthropic.Anthropic, name: str, ctx: dict, max_attempts: int = 3, revision_note: str = ""):
     b = ctx["brand"]
     focus = f"the brief: {ctx['brief']}" if ctx["brief"] else f"what the homepage promotes: {b['homepage_feature']}"
     prompt = PROMPT.format(
@@ -116,6 +116,7 @@ def write_script(client: anthropic.Anthropic, name: str, ctx: dict, max_attempts
         passages="\n".join(f"[{pid}] {text}" for pid, text in ctx["passages"]) or "none provided",
         images="\n".join(f"[{iid}] {desc}" for iid, desc in ctx["images"]) or "none (use text-only scenes)",
     )
+    prompt += revision_note
     messages = [{"role": "user", "content": prompt}]
     usage = {"input_tokens": 0, "output_tokens": 0, "attempts": 0}
 

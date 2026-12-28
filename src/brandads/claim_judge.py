@@ -67,7 +67,7 @@ def _call(client: anthropic.Anthropic, prompt: str, tool: dict):
     msg = client.messages.create(model=CLAIM_JUDGE_MODEL, max_tokens=4000, tools=[tool],
                                  messages=[{"role": "user", "content": prompt}])
     if msg.stop_reason == "max_tokens":
-        raise ValueError("output hit max_tokens (truncated)")
+        raise ValueError(f"judge {tool['name']}: output hit max_tokens (truncated)")
     call = next((b for b in msg.content if b.type == "tool_use"), None)
     if call is None:
         raise ValueError(f"judge replied without calling {tool['name']}")
@@ -83,3 +83,31 @@ def check_coverage(client: anthropic.Anthropic, script: dict, items: list[str]):
     prompt = COVERAGE_PROMPT.format(ad=ad_text(script), items="\n".join(f"- {i}" for i in items))
     data, usage = _call(client, prompt, COVERAGE_TOOL)
     return Coverage.model_validate(data), usage
+
+class BriefGaps(BaseModel):
+    missing: list[str] = Field(
+        description="Specific products, offers or details from the passages that the brief clearly asks for "
+                    "but the ad leaves out. Empty if the ad covers the brief.")
+
+
+BRIEF_PROMPT = """An ad was written for this brief: {brief}
+
+Below are the website passages the writer had, and the ad.
+List the specific products, offers or details from the passages that the brief clearly asks for but the ad leaves out.
+Only list things a reader of the brief would expect in a 15-second ad. Return an empty list if the ad covers the brief.
+
+PASSAGES
+{passages}
+
+AD
+{ad}
+
+Call the save_gaps tool."""
+
+BRIEF_TOOL = {"name": "save_gaps", "description": "Save the gaps.", "input_schema": BriefGaps.model_json_schema()}
+
+
+def check_brief(client: anthropic.Anthropic, brief: str, passages: list, script: dict):
+    text = "\n".join(f"- {t}" for _, t in passages)
+    data, usage = _call(client, BRIEF_PROMPT.format(brief=brief, passages=text, ad=ad_text(script)), BRIEF_TOOL)
+    return BriefGaps.model_validate(data), usage

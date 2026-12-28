@@ -1,0 +1,133 @@
+{
+  "id": "crocs",
+  "system": "graph",
+  "mode": "nobrief",
+  "query": "A \"New Year. New Trends.\" hero promoting metallic and sparkle styles with a \"Shop the Trends\" button, under the \"Comfort Reigns\" banner.",
+  "passages": [
+    [
+      "passage:crocs/home/1",
+      "New Year. New Trends. Metallics, sparkle, and personality are in. Playing it safe? So last year. Shop the Trends Slide 1 of 1 Shop Womens Shop Men's Shop Accessories"
+    ],
+    [
+      "passage:crocs/home/0",
+      "You left something in your cart Go to Cart Shop Winter Favorites: Get $30 Off $100. Shop Now Discount Applied in Cart. Comfort Reigns New Doctor Doom Collection"
+    ],
+    [
+      "passage:crocs/page_2/0",
+      "You left something in your cart Go to Cart Shop Winter Favorites: Get $30 Off $100. Shop Now Discount Applied in Cart. Comfort Reigns New Doctor Doom Collection"
+    ],
+    [
+      "passage:crocs/page_3/0",
+      "You left something in your cart Go to Cart Shop Winter Favorites: Get $30 Off $100. Shop Now Discount Applied in Cart. Comfort Reigns New Doctor Doom Collection"
+    ],
+    [
+      "passage:crocs/page_4/0",
+      "You left something in your cart Go to Cart Shop Winter Favorites: Get $30 Off $100. Shop Now Discount Applied in Cart. Comfort Reigns New Doctor Doom Collection"
+    ],
+    [
+      "passage:crocs/page_1/0",
+      "You left something in your cart Go to Cart Shop Winter Favorites: Get $30 Off $100. Shop Now Discount Applied in Cart. Comfort Reigns New Doctor Doom Collection Style Size Color Filter & Sort N/A Spider-Man Neo Classic Clog $74.99 Spider-Man Classic Clog $69.99 Fantastic 4 Classic Clog Sale price: Sale price: $54.99 (31%) Original price: Original price: $79.99 $30 Off $100 Kids' Spider-Man Classic Clog $54.99 Spider-Man™ $4.99 Quick Add Spider-Man Hanging Elevated $6.99"
+    ],
+    [
+      "passage:crocs/page_1/2",
+      "Looking for a different character-inspired shoe? From Paw Patrol to Disney, shop Crocs' Character Collections and elevate your shoe game with our unique charms. Edit"
+    ],
+    [
+      "passage:crocs/page_2/5",
+      "The Crocs Crocband™ Collection blends iconic sporty heritage with advanced ergonomic design. Fully molded with proprietary Croslite™ closed-cell foam resin, Crocband™ clogs, slides, and sandals offer lightweight cushioning, non-marking soles, and exceptional durability. Featuring a distinctive midsole stripe for an athletic look, the Crocband™ lineup includes contoured footbeds engineered with built-in arch support and deep heel cups to distribute body weight evenly, minimize foot fatigue, and provide reliable traction across wet and dry surfaces. Built to be water-friendly, quick-drying, and easy to clean with soap and water, Crocband™ footwear provides a secure, comfortable fit for all-day wear."
+    ]
+  ],
+  "errors": [],
+  "attempts": 2,
+  "revisions": 1,
+  "unresolved_feedback": [],
+  "input_tokens": 26649,
+  "output_tokens": 5103,
+  "history": [
+    {
+      "step": "write",
+      "revision": false,
+      "rule_errors": [],
+      "input_tokens": 10420,
+      "output_tokens": 2796,
+      "attempts": 2
+    },
+    {
+      "step": "critique",
+      "words": 23,
+      "unsupported": [],
+      "missing": [],
+      "feedback": [
+        "The last scene repeats the CTA, which is spoken separately on the end card. Make the last scene say something else."
+      ],
+      "input_tokens": 5753,
+      "output_tokens": 419
+    },
+    {
+      "step": "write",
+      "revision": true,
+      "rule_errors": [],
+      "input_tokens": 4731,
+      "output_tokens": 1446,
+      "attempts": 1
+    },
+    {
+      "step": "critique",
+      "words": 23,
+      "unsupported": [],
+      "missing": [],
+      "feedback": [],
+      "input_tokens": 5745,
+      "output_tokens": 442
+    }
+  ],
+  "script": {
+    "focus": "Crocs homepage hero: \"New Year. New Trends.\" metallic and sparkle styles, with a \"Shop the Trends\" button under the \"Comfort Reigns\" banner",
+    "scenes": [
+      {
+        "seconds": 3,
+        "image_id": "image:crocs/page_1/002.jpg",
+        "on_screen_text": "New Year. New Trends.",
+        "voiceover": "New year. New trends.",
+        "claims": [
+          {
+            "text": "New Year. New Trends. is the homepage hero headline.",
+            "source": "passage:crocs/home/1"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:crocs/page_1/003.jpg",
+        "on_screen_text": "Metallic and sparkle styles are in",
+        "voiceover": "Metallics, sparkle, and personality are in.",
+        "claims": [
+          {
+            "text": "Metallics, sparkle, and personality are in.",
+            "source": "passage:crocs/home/1"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:crocs/home/011.jpg",
+        "on_screen_text": "Bold charms. Bold personality.",
+        "voiceover": "Playing it safe? So last year.",
+        "claims": []
+      },
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "Comfort Reigns",
+        "voiceover": "Comfort reigns, and the trends are yours.",
+        "claims": [
+          {
+            "text": "Comfort Reigns is the homepage banner.",
+            "source": "passage:crocs/home/0"
+          }
+        ]
+      }
+    ],
+    "cta": "Shop the Trends at Crocs"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "nike",
+  "system": "graph",
+  "mode": "brief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 9247,
+  "output_tokens": 604,
+  "claims": [
+    {
+      "claim": "Nike/Jordan has a \"Top Picks from Jordan\" collection",
+      "verdict": "supported",
+      "evidence": "Top Picks from Jordan",
+      "quote_found": true
+    },
+    {
+      "claim": "Air Jordan 4 Pink Thunder is among the Jordan top picks",
+      "verdict": "supported",
+      "evidence": "Air Jordan 4 “Pink Thunder”",
+      "quote_found": true
+    },
+    {
+      "claim": "Air Jordan 10 Sacramento is among the top picks",
+      "verdict": "supported",
+      "evidence": "Air Jordan 10 Retro “Sacramento”",
+      "quote_found": true
+    },
+    {
+      "claim": "Air Jordan 1 Metal is among the top picks",
+      "verdict": "supported",
+      "evidence": "Air Jordan 1 Retro High OG “Metal”",
+      "quote_found": true
+    },
+    {
+      "claim": "Air Jordan 1 Low SE is among the top picks",
+      "verdict": "supported",
+      "evidence": "Air Jordan 1 Low SE",
+      "quote_found": true
+    },
+    {
+      "claim": "Air Jordan 41 Amethyst is among the top picks",
+      "verdict": "supported",
+      "evidence": "Air Jordan 41 \"Amethyst\"",
+      "quote_found": true
+    },
+    {
+      "claim": "Tatum 5 Snow Fight is among the top picks",
+      "verdict": "supported",
+      "evidence": "Tatum 5 \"Snow Fight\"",
+      "quote_found": true
+    },
+    {
+      "claim": "There are six Jordan picks in the collection",
+      "verdict": "supported",
+      "evidence": "Air Jordan 4 “Pink Thunder” Air Jordan 10 Retro “Sacramento” Air Jordan 1 Retro High OG “Metal” Air Jordan 1 Low SE Tatum 5 \"Snow Fight\" Air Jordan 41 \"Amethyst\"",
+      "quote_found": true
+    }
+  ]
+}

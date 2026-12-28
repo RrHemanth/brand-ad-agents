@@ -1,0 +1,52 @@
+{
+  "id": "crocs",
+  "system": "graph",
+  "mode": "brief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 5819,
+  "output_tokens": 449,
+  "claims": [
+    {
+      "claim": "Crocs offers an Unfurgettable collection of styles",
+      "verdict": "supported",
+      "evidence": "Unfurgettable - Crocs",
+      "quote_found": false
+    },
+    {
+      "claim": "Crocs offers cozy lined winter styles",
+      "verdict": "supported",
+      "evidence": "Women's Fuzz & Fleece-Lined Shoes",
+      "quote_found": true
+    },
+    {
+      "claim": "There is an Unfurgettable Cozy Clog",
+      "verdict": "supported",
+      "evidence": "Unfurgettable Cozy Clog",
+      "quote_found": true
+    },
+    {
+      "claim": "Unfurgettable Cozy Clog starts at $39.99",
+      "verdict": "supported",
+      "evidence": "Unfurgettable Cozy Clog\n$39.99\nto $59.99",
+      "quote_found": true
+    },
+    {
+      "claim": "Unfurgettable Quilted Clog costs $69.99",
+      "verdict": "supported",
+      "evidence": "Unfurgettable Quilted Clog\n$69.99",
+      "quote_found": true
+    },
+    {
+      "claim": "Winter Favorites offer: $30 off $100",
+      "verdict": "supported",
+      "evidence": "Shop Winter Favorites: Get $30 Off $100.",
+      "quote_found": true
+    },
+    {
+      "claim": "The Unfurgettable collection is available to shop now/today",
+      "verdict": "supported",
+      "evidence": "Shop Now",
+      "quote_found": true
+    }
+  ]
+}

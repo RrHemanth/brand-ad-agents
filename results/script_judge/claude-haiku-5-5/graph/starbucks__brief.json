@@ -1,0 +1,52 @@
+{
+  "id": "starbucks",
+  "system": "graph",
+  "mode": "brief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 4254,
+  "output_tokens": 515,
+  "claims": [
+    {
+      "claim": "Holiday bakery treats are back",
+      "verdict": "supported",
+      "evidence": "Our beloved holiday treats return",
+      "quote_found": true
+    },
+    {
+      "claim": "The Sugar Plum Cheese Danish is available",
+      "verdict": "supported",
+      "evidence": "The Sugar Plum Cheese Danish, Snowman Cookie and Cranberry Bliss Bar® are back to sweeten the season.",
+      "quote_found": true
+    },
+    {
+      "claim": "The Snowman Cookie is available",
+      "verdict": "supported",
+      "evidence": "The Sugar Plum Cheese Danish, Snowman Cookie and Cranberry Bliss Bar® are back to sweeten the season.",
+      "quote_found": true
+    },
+    {
+      "claim": "The Cranberry Bliss Bar is available",
+      "verdict": "supported",
+      "evidence": "The Sugar Plum Cheese Danish, Snowman Cookie and Cranberry Bliss Bar® are back to sweeten the season.",
+      "quote_found": true
+    },
+    {
+      "claim": "Holiday flavors include peppermint",
+      "verdict": "supported",
+      "evidence": "Treat yourself to classic flavors like peppermint, caramel brulée and sugar cookie",
+      "quote_found": true
+    },
+    {
+      "claim": "Holiday flavors include sugar cookie",
+      "verdict": "supported",
+      "evidence": "Treat yourself to classic flavors like peppermint, caramel brulée and sugar cookie",
+      "quote_found": true
+    },
+    {
+      "claim": "A holiday menu is available to view",
+      "verdict": "supported",
+      "evidence": "See the holiday menu",
+      "quote_found": true
+    }
+  ]
+}

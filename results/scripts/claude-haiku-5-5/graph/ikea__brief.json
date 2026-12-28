@@ -1,0 +1,173 @@
+{
+  "id": "ikea",
+  "system": "graph",
+  "mode": "brief",
+  "query": "promote the IKEA Family member savings on iconic furniture picks through 1/10",
+  "passages": [
+    [
+      "passage:ikea/page_1/1",
+      "IKEA Family members save an extra 10% on sale items in-store"
+    ],
+    [
+      "passage:ikea/page_3/2",
+      "Save an extra 10% on Winter Sale by joining IKEA Family! IKEA Family members save an extra 10% on Winter Sale items and select clearance products thru 1/19/27. Terms and conditions apply."
+    ],
+    [
+      "passage:ikea/page_3/3",
+      "Save on iconic IKEA finds in-store and online thru 1/10 Save $14 on white BILLY bookcase (31½×11×79½\") thru 1/10* IKEA Family price Save $50 on STORKLINTA white dresser 55 1/8x18 7/8x29 1/2\" Save $20 on white LACK wall shelf (11¾×74¾\") thru 1/10* Save $70 on KURA reversible twin bed thru 1/10*"
+    ],
+    [
+      "passage:ikea/home/7",
+      "IKEA Family members save an additional 10% on sale items in-store only* Skip listing"
+    ],
+    [
+      "passage:ikea/page_1/23",
+      "Earn rewards faster as an IKEA Family member Every purchase brings you closer to exclusive perks. Join IKEA Family today and start earning rewards on your Winter sale favorites. Learn more"
+    ],
+    [
+      "passage:ikea/home/8",
+      "Want more savings? Join IKEA Family for free! Up to 40% off select storage cabinets* Up to 50% off select home decor & accessories* Up to 40% off select dining tables & chairs* Up to 20% off select bathroom furniture* Up to 20% off select beds* Up to 25% off select kitchen & appliances* Up to 30% off select outdoor furniture*"
+    ],
+    [
+      "passage:ikea/page_1/5",
+      "Save up to 40% on Winter Sale clearance items! IKEA Family members save an additional 10% on clearance items, in-store only, while supplies last. Join IKEA Family for free! Shop clearance items"
+    ],
+    [
+      "passage:ikea/home/11",
+      "Save $70 on KURA reversible twin bed thru 1/10* Regular price $299, now only $229. IKEA Family and Business Network member offer valid online and in-store thru 1/10/27."
+    ]
+  ],
+  "errors": [],
+  "attempts": 2,
+  "revisions": 2,
+  "unresolved_feedback": [],
+  "input_tokens": 56210,
+  "output_tokens": 16187,
+  "history": [
+    {
+      "step": "write",
+      "revision": false,
+      "rule_errors": [],
+      "input_tokens": 11420,
+      "output_tokens": 4787,
+      "attempts": 2
+    },
+    {
+      "step": "critique",
+      "words": 30,
+      "unsupported": [],
+      "missing": [],
+      "feedback": [
+        "The last scene repeats the CTA, which is spoken separately on the end card. Make the last scene say something else."
+      ],
+      "input_tokens": 9556,
+      "output_tokens": 728
+    },
+    {
+      "step": "write",
+      "revision": true,
+      "rule_errors": [],
+      "input_tokens": 11677,
+      "output_tokens": 4015,
+      "attempts": 2
+    },
+    {
+      "step": "critique",
+      "words": 30,
+      "unsupported": [],
+      "missing": [
+        "Save $50 on STORKLINTA white dresser",
+        "Save $20 on LACK white wall shelf"
+      ],
+      "feedback": [
+        "The brief calls for this, but the ad leaves it out: Save $50 on STORKLINTA white dresser",
+        "The brief calls for this, but the ad leaves it out: Save $20 on LACK white wall shelf"
+      ],
+      "input_tokens": 9566,
+      "output_tokens": 546
+    },
+    {
+      "step": "write",
+      "revision": true,
+      "rule_errors": [],
+      "input_tokens": 4415,
+      "output_tokens": 5557,
+      "attempts": 1
+    },
+    {
+      "step": "critique",
+      "words": 30,
+      "unsupported": [],
+      "missing": [],
+      "feedback": [],
+      "input_tokens": 9576,
+      "output_tokens": 554
+    }
+  ],
+  "script": {
+    "focus": "IKEA Family member savings on iconic furniture picks through January 10",
+    "scenes": [
+      {
+        "seconds": 3,
+        "image_id": "image:ikea/home/070.jpg",
+        "on_screen_text": "Iconic IKEA favorites on sale",
+        "voiceover": "Iconic favorites, savings through January 10.",
+        "claims": [
+          {
+            "text": "Iconic IKEA favorites are on sale through January 10",
+            "source": "passage:ikea/page_3/3"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:ikea/page_3/021.jpg",
+        "on_screen_text": "Save $14 on BILLY, $70 on KURA",
+        "voiceover": "Save 14 dollars on BILLY, 70 on KURA.",
+        "claims": [
+          {
+            "text": "Save $14 on white BILLY bookcase through January 10",
+            "source": "passage:ikea/page_3/3"
+          },
+          {
+            "text": "Save $70 on KURA reversible twin bed through January 10",
+            "source": "passage:ikea/page_3/3"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "Save $50 on STORKLINTA, $20 on LACK",
+        "voiceover": "Save 50 dollars on STORKLINTA, 20 on LACK.",
+        "claims": [
+          {
+            "text": "Save $50 on STORKLINTA white dresser through January 10",
+            "source": "passage:ikea/page_3/3"
+          },
+          {
+            "text": "Save $20 on white LACK wall shelf through January 10",
+            "source": "passage:ikea/page_3/3"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:ikea/home/068.jpg",
+        "on_screen_text": "Join IKEA Family for free",
+        "voiceover": "Family members save an extra 10 percent in-store.",
+        "claims": [
+          {
+            "text": "IKEA Family members save an extra 10 percent on sale items in-store",
+            "source": "passage:ikea/page_1/1"
+          },
+          {
+            "text": "Joining IKEA Family is free",
+            "source": "passage:ikea/home/8"
+          }
+        ]
+      }
+    ],
+    "cta": "Join IKEA Family for free today."
+  }
+}

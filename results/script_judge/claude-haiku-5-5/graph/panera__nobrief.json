@@ -1,0 +1,40 @@
+{
+  "id": "panera",
+  "system": "graph",
+  "mode": "nobrief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 5486,
+  "output_tokens": 389,
+  "claims": [
+    {
+      "claim": "Panera offers the Wake-Up BLT Asiago Everything Bagel Stack",
+      "verdict": "supported",
+      "evidence": "Wake-Up BLT Asiago Everything Bagel Stack",
+      "quote_found": true
+    },
+    {
+      "claim": "The ad's \"Skip the snooze button\" tie-in with the Wake-Up BLT Asiago Everything Bagel Stack (breakfast item)",
+      "verdict": "supported",
+      "evidence": "Skip the snooze button and make plans with our Wake-Up BLT Asiago Everything Bagel Stack.",
+      "quote_found": true
+    },
+    {
+      "claim": "New MyPanera members get 500 bonus points with their first purchase",
+      "verdict": "supported",
+      "evidence": "Get 500 bonus points with your first purchase.",
+      "quote_found": true
+    },
+    {
+      "claim": "The 500 bonus points offer is for people new to MyPanera",
+      "verdict": "supported",
+      "evidence": "First Treat is on Us!",
+      "quote_found": true
+    },
+    {
+      "claim": "You can start an order at Panera Bread (online ordering)",
+      "verdict": "supported",
+      "evidence": "Start an Order",
+      "quote_found": true
+    }
+  ]
+}

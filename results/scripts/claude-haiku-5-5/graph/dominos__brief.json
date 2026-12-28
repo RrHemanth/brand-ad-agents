@@ -1,0 +1,189 @@
+{
+  "id": "dominos",
+  "system": "graph",
+  "mode": "brief",
+  "query": "promote the weeklong carryout and combo deals",
+  "passages": [
+    [
+      "passage:dominos/page_3/0",
+      "FIND YOUR LOCAL STORE'S COUPONS SEE LOCAL DEALS TRY THE NEW DOMINO™ MIX AND MATCH CHOOSE ANY TWO FOR $6.99 EACH. ADD DEAL OFFER DETAILS PRICES HIGHER FOR SOME LOCATIONS. Choose any 2 or more items, including the NEW Domino™: our personal pizza with a Detroit Style Parmesan crust. SPECIALTY PIZZAS FOR $9.99 EACH. PRICES HIGHER FOR SOME LOCATIONS. Try the NEW Sweet Heat Smokehouse when you Mix & Match medium Specialty Pizzas for $9.99 each. WEEKLONG CARRYOUT CARRY OUT FOR JUST $7.99 EACH."
+    ],
+    [
+      "passage:dominos/page_2/0",
+      "START YOUR ORDER DELIVERY CARRYOUT BUILD YOUR PIZZA NEW! BUILD YOUR OWN DOMINO™ SPECIALTY PIZZAS BREADS CHICKEN DESSERTS OVEN-BAKED PASTAS OVEN-BAKED SANDWICHES SALADS DRINKS EXTRAS"
+    ],
+    [
+      "passage:dominos/page_4/5",
+      "We’re all about pizza, as well as harnessing the power of technology to make your ordering experience even better. So we identified key ways our customers would benefit from online tools. Pizza Builder, an innovation in online food ordering, enables customers to make their favorite selections and see their pizza come to life on a computer screen. Domino’s Tracker® is an innovation in food delivery that enables customers to follow the progress of their order from the time it’s placed until it arrives at the door. We also added the Pizza Profile to the website, as well as Domino’s AnyWare™ ordering technologies, which enable customers to leverage technology to place their order via text, smartphone, tweet, and more. Finally, because we’re all about savings, we also added coupons and promos to the website."
+    ],
+    [
+      "passage:dominos/page_3/1",
+      "PRICES HIGHER FOR SOME LOCATIONS. Spend less dough when you carry out a Large 1-topping pizza on any of our 6 delicious crusts, 8-piece wings or boneless chicken, or the NEW Domino™ with 3 toppings. THE PERFECT COMBO GET ALL OF THIS FOR JUST $19.99. PRICES HIGHER FOR SOME LOCATIONS. Get two medium 1-topping pizzas or two of the NEW 1-topping Dominos. Then, throw in two orders of 16-piece bread bites—choose from savory flavors like Parmesan or Garlic or indulge with sweet Cinnamon. NEW"
+    ],
+    [
+      "passage:dominos/page_4/4",
+      "Beyond Pizza Delivery Want to know more about pizza? Domino’s launched online pizza ordering in 2007, and in 2008, we revolutionized the online delivery experience by introducing the Pizza Builder and Domino’s Tracker® tools."
+    ],
+    [
+      "passage:dominos/page_4/3",
+      "Domino’s pioneered patented insulating bags to keep pizzas oven-hot during normal delivery. Domino’s created the sturdy corrugated pizza box, which keeps moisture from weakening the box and cheese from sticking to the top. Domino’s invented the 3D car-top sign, which is currently used by a variety of industries, including taxis and driving schools. We’re all about delivery ideas that make it easier and more convenient for our customers. When you think about pizza places that have delivered hot and fresh from the oven to your door, think Domino’s, because we’re constantly updating our menu to include more entrees, sides, and desserts created just for you."
+    ],
+    [
+      "passage:dominos/page_4/6",
+      "Domino’s innovations help us better deliver on our promise to bring customers great pizzas, pasta, sandwiches, desserts, and drinks as efficiently as possible."
+    ],
+    [
+      "passage:dominos/page_2/2",
+      "FEATURED DEAL TRY THE NEW DOMINO™ MIX AND MATCH CHOOSE ANY TWO FOR $6.99 EACH. ADD DEAL OFFER DETAILS PRICES HIGHER FOR SOME LOCATIONS. Choose any 2 or more items, including the NEW Domino™: our personal pizza with a Detroit Style Parmesan crust."
+    ]
+  ],
+  "errors": [],
+  "attempts": 2,
+  "revisions": 2,
+  "unresolved_feedback": [
+    "The brief calls for this, but the ad leaves it out: Combo details: the two pizzas are medium 1-topping pizzas (or two NEW 1-topping Dominos), and the bread bites are 16-piece with Parmesan, Garlic or Cinnamon flavors",
+    "The brief calls for this, but the ad leaves it out: Carryout choices were left incomplete: boneless chicken was omitted as an alternative to the 8-piece wings, and the ad doesn't say the Large 1-topping pizza comes on any of 6 crusts"
+  ],
+  "input_tokens": 38442,
+  "output_tokens": 11766,
+  "history": [
+    {
+      "step": "write",
+      "revision": false,
+      "rule_errors": [],
+      "input_tokens": 9709,
+      "output_tokens": 3072,
+      "attempts": 2
+    },
+    {
+      "step": "critique",
+      "words": 24,
+      "unsupported": [],
+      "missing": [
+        "What the Perfect Combo includes: two medium 1-topping pizzas (or two new 1-topping Dominos) plus two orders of 16-piece bread bites (Parmesan, Garlic or Cinnamon)",
+        "What the $7.99 weeklong carryout covers: a Large 1-topping pizza on any of 6 crusts, 8-piece wings or boneless chicken, or the new Domino™ with 3 toppings"
+      ],
+      "feedback": [
+        "The brief calls for this, but the ad leaves it out: What the Perfect Combo includes: two medium 1-topping pizzas (or two new 1-topping Dominos) plus two orders of 16-piece bread bites (Parmesan, Garlic or Cinnamon)",
+        "The brief calls for this, but the ad leaves it out: What the $7.99 weeklong carryout covers: a Large 1-topping pizza on any of 6 crusts, 8-piece wings or boneless chicken, or the new Domino™ with 3 toppings"
+      ],
+      "input_tokens": 6476,
+      "output_tokens": 578
+    },
+    {
+      "step": "write",
+      "revision": true,
+      "rule_errors": [],
+      "input_tokens": 4460,
+      "output_tokens": 3854,
+      "attempts": 1
+    },
+    {
+      "step": "critique",
+      "words": 30,
+      "unsupported": [
+        "The weeklong carryout offer is available now (\"is here\", \"today\")"
+      ],
+      "missing": [],
+      "feedback": [
+        "The last scene repeats the CTA, which is spoken separately on the end card. Make the last scene say something else.",
+        "Not supported by the website, so remove it or change it to what the site says: The weeklong carryout offer is available now (\"is here\", \"today\")"
+      ],
+      "input_tokens": 6546,
+      "output_tokens": 790
+    },
+    {
+      "step": "write",
+      "revision": true,
+      "rule_errors": [],
+      "input_tokens": 4699,
+      "output_tokens": 2656,
+      "attempts": 1
+    },
+    {
+      "step": "critique",
+      "words": 29,
+      "unsupported": [],
+      "missing": [
+        "Combo details: the two pizzas are medium 1-topping pizzas (or two NEW 1-topping Dominos), and the bread bites are 16-piece with Parmesan, Garlic or Cinnamon flavors",
+        "Carryout choices were left incomplete: boneless chicken was omitted as an alternative to the 8-piece wings, and the ad doesn't say the Large 1-topping pizza comes on any of 6 crusts"
+      ],
+      "feedback": [
+        "The brief calls for this, but the ad leaves it out: Combo details: the two pizzas are medium 1-topping pizzas (or two NEW 1-topping Dominos), and the bread bites are 16-piece with Parmesan, Garlic or Cinnamon flavors",
+        "The brief calls for this, but the ad leaves it out: Carryout choices were left incomplete: boneless chicken was omitted as an alternative to the 8-piece wings, and the ad doesn't say the Large 1-topping pizza comes on any of 6 crusts"
+      ],
+      "input_tokens": 6552,
+      "output_tokens": 816
+    }
+  ],
+  "script": {
+    "focus": "Domino's weeklong carryout deal ($7.99 each) and the Perfect Combo ($19.99)",
+    "scenes": [
+      {
+        "seconds": 3,
+        "image_id": "image:dominos/home/001.jpg",
+        "on_screen_text": "Weeklong carryout: 7.99 dollars each",
+        "voiceover": "Weeklong carryout: 7 dollars and 99 cents each.",
+        "claims": [
+          {
+            "text": "Weeklong carryout is available.",
+            "source": "passage:dominos/page_3/0"
+          },
+          {
+            "text": "Carryout is 7 dollars and 99 cents each during the weeklong deal.",
+            "source": "passage:dominos/page_3/0"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:dominos/home/004.jpg",
+        "on_screen_text": "New Domino with 3 toppings, 6 crusts",
+        "voiceover": "Grab a Large 1-topping pizza or 8-piece wings.",
+        "claims": [
+          {
+            "text": "The weeklong carryout deal covers a Large 1-topping pizza on any of 6 crusts.",
+            "source": "passage:dominos/page_3/1"
+          },
+          {
+            "text": "The weeklong carryout deal covers 8-piece wings or boneless chicken.",
+            "source": "passage:dominos/page_3/1"
+          }
+        ]
+      },
+      {
+        "seconds": 5,
+        "image_id": "image:dominos/page_3/002.jpg",
+        "on_screen_text": "Two pizzas plus two bread bites orders",
+        "voiceover": "The Perfect Combo: 19 dollars and 99 cents.",
+        "claims": [
+          {
+            "text": "The Perfect Combo is 19 dollars and 99 cents.",
+            "source": "passage:dominos/page_3/1"
+          },
+          {
+            "text": "The Perfect Combo includes two medium 1-topping pizzas or two new 1-topping Dominos.",
+            "source": "passage:dominos/page_3/1"
+          },
+          {
+            "text": "The Perfect Combo includes two orders of 16-piece bread bites in Parmesan, Garlic, or Cinnamon.",
+            "source": "passage:dominos/page_3/1"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": null,
+        "on_screen_text": "Carryout deals worth grabbing",
+        "voiceover": "Prices higher at some locations.",
+        "claims": [
+          {
+            "text": "Prices are higher for some locations.",
+            "source": "passage:dominos/page_3/1"
+          }
+        ]
+      }
+    ],
+    "cta": "Order carryout at Domino's."
+  }
+}

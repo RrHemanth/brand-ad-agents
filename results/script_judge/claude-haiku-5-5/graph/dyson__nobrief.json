@@ -1,0 +1,46 @@
+{
+  "id": "dyson",
+  "system": "graph",
+  "mode": "nobrief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 2882,
+  "output_tokens": 403,
+  "claims": [
+    {
+      "claim": "Save up to $150 across the hair care range",
+      "verdict": "supported",
+      "evidence": "Save up to $150 across the hair care range",
+      "quote_found": true
+    },
+    {
+      "claim": "There is a Plum and copper collection",
+      "verdict": "supported",
+      "evidence": "The Plum and copper collection with exclusive, complimentary accessories.",
+      "quote_found": true
+    },
+    {
+      "claim": "The Plum and copper collection comes with complimentary accessories",
+      "verdict": "supported",
+      "evidence": "The Plum and copper collection with exclusive, complimentary accessories.",
+      "quote_found": true
+    },
+    {
+      "claim": "Dyson Airwrap i.d. is available in Plum/Copper",
+      "verdict": "supported",
+      "evidence": "Dyson Airwrap i.d.™ multi-styler and dryer Straight+Wavy (Plum/Copper)",
+      "quote_found": true
+    },
+    {
+      "claim": "Airwrap i.d. Plum/Copper is priced at $499.99",
+      "verdict": "supported",
+      "evidence": "$499.99",
+      "quote_found": true
+    },
+    {
+      "claim": "The $499.99 price is a current/reduced (now) price",
+      "verdict": "supported",
+      "evidence": "$499.99 Was $649.99",
+      "quote_found": true
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "id": "chipotle",
+  "system": "graph",
+  "mode": "brief",
+  "query": "promote Chipotle Rewards and the free food members can earn",
+  "passages": [
+    [
+      "passage:chipotle/page_3/6",
+      "To use Chipotle Rewards, simply sign up for the Chipotle rewards program through the app or website. Once enrolled, you’ll earn reward points on every order—10 points per $1 spent. You can then redeem those points for free food like a Chipotle free entrée or even a Chipotle free burrito. Members also unlock rewards like free chips and guac, exclusive Chipotle promo codes, and access to surprise drops, making it one of the best free rewards programs available. College students also have access to Chipotle U Rewards."
+    ],
+    [
+      "passage:chipotle/page_2/9",
+      "How to get free Chipotle? There are several ways to get free Chipotle. The easiest is to join the Chipotle rewards program and earn points toward rewards like a Chipotle free burrito or Chipotle free entrée. New members may also receive a sign up get free food offer like free chips and guac. Additional opportunities include Chipotle promo codes, surprise drops, and limited-time offers, making it one of the top options for first order free food and ongoing rewards."
+    ],
+    [
+      "passage:chipotle/page_3/9",
+      "How to get free Chipotle? There are several ways to get free Chipotle. The easiest is to join the Chipotle rewards program and earn points toward rewards like a Chipotle free burrito or Chipotle free entrée. New members may also receive a sign up get free food offer like free chips and guac. Additional opportunities include Chipotle promo codes, surprise drops, and limited-time offers, making it one of the top options for first order free food and ongoing rewards."
+    ],
+    [
+      "passage:chipotle/page_2/6",
+      "To use Chipotle Rewards, simply sign up for the Chipotle rewards program through the app or website. Once enrolled, you’ll earn reward points on every order—10 points per $1 spent. You can then redeem those points for free food like a Chipotle free entrée or even a Chipotle free burrito. Members also unlock rewards like free chips and guac, exclusive Chipotle promo codes, and access to surprise drops, making it one of the best free rewards programs available. College students also have access to Chipotle U Rewards."
+    ],
+    [
+      "passage:chipotle/page_3/8",
+      "Yes! Chipotle offers Chipotle birthday rewards as part of its Chipotle Rewards program. Members can choose one birthday reward during their birthday month—pick from chips, guac, queso, or a drink. It’s one of the many rewards that puts Chipotle among the places that give birthday freebies and offer free birthday food. Can you use multiple rewards at Chipotle? Chipotle typically allows only one reward per order, meaning rewards, Chipotle coupons, and Chipotle promo codes cannot be combined."
+    ],
+    [
+      "passage:chipotle/page_2/8",
+      "Yes! Chipotle offers Chipotle birthday rewards as part of its Chipotle Rewards program. Members can choose one birthday reward during their birthday month—pick from chips, guac, queso, or a drink. It’s one of the many rewards that puts Chipotle among the places that give birthday freebies and offer free birthday food. Can you use multiple rewards at Chipotle? Chipotle typically allows only one reward per order, meaning rewards, Chipotle coupons, and Chipotle promo codes cannot be combined."
+    ],
+    [
+      "passage:chipotle/page_3/10",
+      "Does Chipotle give Military Discounts? Chipotle does not offer a traditional, always-on military discount, but they do occasionally run special promotions or appreciation events for military members. In addition, joining Chipotle Rewards ensures access to ongoing value through reward points, free Chipotle offers, and exclusive rewards that are available to all members."
+    ],
+    [
+      "passage:chipotle/page_3/0",
+      "ENABLE ACCESSIBILITY REWARDS ON REPEAT Join Chipotle Rewards and get a Free Chips & Guac at sign up*, plus Free Chipotle drops every month. JOIN NOW *5 min purchase required. Chipotle Rewards Program Terms WHERE FREE CHIPOTLE KEEPS ADDING UP Every dollar spent on your real food faves gets you 10 points closer to your next reward. FREE CHIPS & GUAC Get in on Chipotle Rewards and enjoy free Chips & Guac (purchase required). MONTHLY FREE BONUS REWARD DROPS"
+    ]
+  ],
+  "errors": [],
+  "attempts": 2,
+  "revisions": 1,
+  "unresolved_feedback": [],
+  "input_tokens": 48483,
+  "output_tokens": 10155,
+  "history": [
+    {
+      "step": "write",
+      "revision": false,
+      "rule_errors": [],
+      "input_tokens": 19337,
+      "output_tokens": 4240,
+      "attempts": 3
+    },
+    {
+      "step": "critique",
+      "words": 30,
+      "unsupported": [],
+      "missing": [
+        "Free chips & guac offered at sign-up (with purchase required)"
+      ],
+      "feedback": [
+        "The last scene repeats the CTA, which is spoken separately on the end card. Make the last scene say something else.",
+        "The brief calls for this, but the ad leaves it out: Free chips & guac offered at sign-up (with purchase required)"
+      ],
+      "input_tokens": 7685,
+      "output_tokens": 497
+    },
+    {
+      "step": "write",
+      "revision": true,
+      "rule_errors": [],
+      "input_tokens": 13770,
+      "output_tokens": 4926,
+      "attempts": 2
+    },
+    {
+      "step": "critique",
+      "words": 30,
+      "unsupported": [],
+      "missing": [],
+      "feedback": [],
+      "input_tokens": 7691,
+      "output_tokens": 492
+    }
+  ],
+  "script": {
+    "focus": "Chipotle Rewards and the free food members can earn",
+    "scenes": [
+      {
+        "seconds": 3,
+        "image_id": "image:chipotle/home/003.png",
+        "on_screen_text": "Chipotle Rewards: free food keeps adding up",
+        "voiceover": "Orders add up to free food.",
+        "claims": [
+          {
+            "text": "Chipotle Rewards members earn points toward free food on every order.",
+            "source": "passage:chipotle/page_3/6"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:chipotle/home/001.png",
+        "on_screen_text": "Sign up in the app or online",
+        "voiceover": "Join in the app. Earn 10 points per dollar.",
+        "claims": [
+          {
+            "text": "Sign up for Chipotle Rewards through the app or website.",
+            "source": "passage:chipotle/page_3/6"
+          },
+          {
+            "text": "Members earn 10 points per $1 spent on every order.",
+            "source": "passage:chipotle/page_3/6"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:chipotle/home/009.png",
+        "on_screen_text": "Free chips and guac at sign up",
+        "voiceover": "Sign up, get free chips and guac. Purchase required.",
+        "claims": [
+          {
+            "text": "New Chipotle Rewards members get free chips and guac at sign up.",
+            "source": "passage:chipotle/page_3/0"
+          },
+          {
+            "text": "The sign-up free chips and guac offer requires a purchase.",
+            "source": "passage:chipotle/page_3/0"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:chipotle/home/002.png",
+        "on_screen_text": "Points turn into free Chipotle favorites",
+        "voiceover": "Redeem for free entrées and burritos.",
+        "claims": [
+          {
+            "text": "Points can be redeemed for a free Chipotle entrée or a free Chipotle burrito.",
+            "source": "passage:chipotle/page_3/6"
+          }
+        ]
+      }
+    ],
+    "cta": "Join Chipotle Rewards today"
+  }
+}

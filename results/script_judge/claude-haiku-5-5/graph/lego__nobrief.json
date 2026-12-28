@@ -1,0 +1,40 @@
+{
+  "id": "lego",
+  "system": "graph",
+  "mode": "nobrief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 7154,
+  "output_tokens": 301,
+  "claims": [
+    {
+      "claim": "The LEGO sale is now on",
+      "verdict": "supported",
+      "evidence": "Our sale is now on!",
+      "quote_found": true
+    },
+    {
+      "claim": "Creative LEGO sets are on sale",
+      "verdict": "supported",
+      "evidence": "Explore creative LEGO® sets on sale that make great gifts for every age and interest.",
+      "quote_found": true
+    },
+    {
+      "claim": "The sets make great gifts for every age",
+      "verdict": "supported",
+      "evidence": "make great gifts for every age and interest",
+      "quote_found": true
+    },
+    {
+      "claim": "Gifts are available for toddlers, kids, teens, and adults",
+      "verdict": "supported",
+      "evidence": "Find the perfect gift for toddlers, kids, teens, and adults",
+      "quote_found": true
+    },
+    {
+      "claim": "Offers include double loyalty points",
+      "verdict": "supported",
+      "evidence": "Double loyalty points",
+      "quote_found": true
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "redbull",
+  "system": "graph",
+  "mode": "brief",
+  "query": "promote the new seasonal Winter Edition flavor, Pistachio & Berries, with and without sugar",
+  "passages": [
+    [
+      "passage:redbull/page_2/0",
+      "The Winter Edition Sugarfree NEW SEASONAL FLAVOR Also available with sugar Pistachio & Berries The Red Bull Winter Edition Sugarfree with the subtle taste of pistachio and hints of caramel, followed by a bright blend of berries and a smooth finish.* *Artificially flavored. Does not contain nuts. Red Bull gives you wiiings BENEFITS Stay alert The Red Bull Winter Edition Sugarfree contains caffeine that helps to improve concentration and increase alertness. Reduce fatigue"
+    ],
+    [
+      "passage:redbull/page_1/0",
+      "The Winter Edition NEW SEASONAL FLAVOR Also available without sugar Pistachio & Berries The Red Bull Winter Edition with the subtle taste of pistachio and hints of caramel, followed by a bright blend of berries and a smooth finish.* *Artificially flavored. Does not contain nuts. Red Bull gives you wiiings BENEFITS Stay alert The Red Bull Winter Edition contains caffeine that helps to improve concentration and increase alertness. Reduce fatigue"
+    ],
+    [
+      "passage:redbull/page_1/8",
+      "The Winter Edition The Winter Edition The Winter Edition The Winter Edition The Winter Edition The Winter Edition The Winter Edition The Winter Edition The Winter Edition The Winter Edition Related questions Will Red Bull Winter Edition Pistachio & Berries be available in the United States? When will the Red Bull Advent Calendar be available? What flavor is the new Red Bull Winter Edition? What are the nutrition facts of Red Bull Energy Drink? When can I drink a Red Bull Energy Drink?"
+    ],
+    [
+      "passage:redbull/page_1/9",
+      "The Red Bull Winter Edition Pistachio & Berries is now available with and without sugar at retailers nationwide. View full answer Read more questions Enter the world of Red Bull The best plays and highlights from Red Bull Home Ground 2026 Esports Lil Yachty pulls out all the stops to make Red Bull Setlist unforgettable Music How Jeremiah Smith is changing college football Football The Zebulon Mixtape: 10 Years of Zeb Powell snowboarding in one video Snowboarding"
+    ],
+    [
+      "passage:redbull/page_1/1",
+      "The Red Bull Winter Edition contains B-group vitamins (niacin, pantothenic acid, B6, B12), which contribute to the reduction of tiredness and fatigue. Fuel your day The Red Bull Winter Edition contains sugar, a fast-absorbing form of carbohydrate involved in a wide range of biological processes and an energy source for the brain and muscles. The formula that gives you wiiings INGREDIENTS The formula of Red Bull Winter Edition contains a unique combination of high-quality ingredients."
+    ],
+    [
+      "passage:redbull/page_1/12",
+      "The Winter Edition Sugarfree"
+    ],
+    [
+      "passage:redbull/page_2/1",
+      "The Red Bull Winter Edition Sugarfree contains B-group vitamins (niacin, pantothenic acid, B6, B12), which contribute to the reduction of tiredness and fatigue. Balance your body The Red Bull Winter Edition Sugarfree contains taurine, an amino acid that occurs naturally in the human body and is involved in a range of processes including regulation of water/electrolyte balance at the cellular level. The formula that gives you wiiings INGREDIENTS"
+    ],
+    [
+      "passage:redbull/page_2/8",
+      "WIIINGS WITHOUT SUGAR Sugarfree Energy Drinks See product Select your flavor The Summer Edition Sugarfree The Iced Edition Sugarfree The Peach Edition Sugarfree The Pink Edition Sugarfree The Sea Blue Edition Sugarfree The Original Red Bull RED BULL ENERGY DRINK The Original Red Bull The Original Red Bull The Original Red Bull The Original Red Bull The Original Red Bull The Original Red Bull The Original Red Bull The Original Red Bull The Original Red Bull The Original Red Bull Related questions"
+    ]
+  ],
+  "errors": [],
+  "attempts": 2,
+  "revisions": 1,
+  "unresolved_feedback": [],
+  "input_tokens": 32858,
+  "output_tokens": 7000,
+  "history": [
+    {
+      "step": "write",
+      "revision": false,
+      "rule_errors": [],
+      "input_tokens": 11280,
+      "output_tokens": 3492,
+      "attempts": 2
+    },
+    {
+      "step": "critique",
+      "words": 30,
+      "unsupported": [
+        "Now available at retailers nationwide"
+      ],
+      "missing": [],
+      "feedback": [
+        "Not supported by the website, so remove it or change it to what the site says: Now available at retailers nationwide"
+      ],
+      "input_tokens": 8237,
+      "output_tokens": 506
+    },
+    {
+      "step": "write",
+      "revision": true,
+      "rule_errors": [],
+      "input_tokens": 5122,
+      "output_tokens": 2537,
+      "attempts": 1
+    },
+    {
+      "step": "critique",
+      "words": 27,
+      "unsupported": [],
+      "missing": [],
+      "feedback": [],
+      "input_tokens": 8219,
+      "output_tokens": 465
+    }
+  ],
+  "script": {
+    "focus": "New seasonal Red Bull Winter Edition Pistachio and Berries, with and without sugar",
+    "scenes": [
+      {
+        "seconds": 4,
+        "image_id": "image:redbull/page_1/031.jpg",
+        "on_screen_text": "New Winter Edition: Pistachio and Berries",
+        "voiceover": "Meet Winter Edition Pistachio and Berries.",
+        "claims": [
+          {
+            "text": "Red Bull Winter Edition Pistachio and Berries is a new seasonal flavor.",
+            "source": "passage:redbull/page_1/0"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": "image:redbull/page_1/035.jpg",
+        "on_screen_text": "Pistachio, caramel hints, bright berries",
+        "voiceover": "Subtle pistachio, caramel hints, bright berries.",
+        "claims": [
+          {
+            "text": "The flavor has the subtle taste of pistachio and hints of caramel, followed by a bright blend of berries.",
+            "source": "passage:redbull/page_1/0"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": "image:redbull/page_1/015.jpg",
+        "on_screen_text": "Stay alert. With or without sugar.",
+        "voiceover": "Stay alert with caffeine.",
+        "claims": [
+          {
+            "text": "Red Bull Winter Edition contains caffeine that helps improve concentration and increase alertness.",
+            "source": "passage:redbull/page_1/0"
+          }
+        ]
+      },
+      {
+        "seconds": 5,
+        "image_id": null,
+        "on_screen_text": "Now available with and without sugar",
+        "voiceover": "Now available with and without sugar. Red Bull gives you wiiings.",
+        "claims": [
+          {
+            "text": "Red Bull Winter Edition Pistachio and Berries is now available with and without sugar at retailers nationwide.",
+            "source": "passage:redbull/page_1/9"
+          }
+        ]
+      }
+    ],
+    "cta": "Red Bull gives you wiiings."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "krispykreme",
+  "system": "graph",
+  "mode": "nobrief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 5258,
+  "output_tokens": 600,
+  "claims": [
+    {
+      "claim": "Krispy Kreme offers holiday doughnuts",
+      "verdict": "supported",
+      "evidence": "Explore our Holiday Doughnuts",
+      "quote_found": true
+    },
+    {
+      "claim": "Original Glazed is part of the holiday doughnuts lineup",
+      "verdict": "supported",
+      "evidence": "ORIGINAL GLAZED DOUGHNUT",
+      "quote_found": true
+    },
+    {
+      "claim": "Caramel Toffee Cheesecake doughnut is offered",
+      "verdict": "supported",
+      "evidence": "CARAMEL TOFFEE CHEESECAKE DOUGHNUT",
+      "quote_found": true
+    },
+    {
+      "claim": "Sugar Cookie doughnut is offered",
+      "verdict": "supported",
+      "evidence": "SUGAR COOKIE DOUGHNUT",
+      "quote_found": true
+    },
+    {
+      "claim": "Hot Cocoa doughnut is offered",
+      "verdict": "supported",
+      "evidence": "HOT COCOA DOUGHNUT",
+      "quote_found": true
+    },
+    {
+      "claim": "There are four festive doughnuts in the holiday lineup",
+      "verdict": "supported",
+      "evidence": "ORIGINAL GLAZED DOUGHNUT\nCARAMEL TOFFEE CHEESECAKE DOUGHNUT\nSUGAR COOKIE DOUGHNUT\nHOT COCOA DOUGHNUT",
+      "quote_found": true
+    },
+    {
+      "claim": "Holiday doughnuts are available November 3, 2026 through January 4, 2027",
+      "verdict": "supported",
+      "evidence": "Available November 3, 2026 through January 4, 2027 at participating shops.",
+      "quote_found": true
+    },
+    {
+      "claim": "Doughnuts can be shared by the dozen",
+      "verdict": "supported",
+      "evidence": "Share a dozen and make every celebration a little merrier!",
+      "quote_found": true
+    }
+  ]
+}

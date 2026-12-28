@@ -1,0 +1,127 @@
+{
+  "id": "dyson",
+  "system": "graph",
+  "mode": "brief",
+  "query": "promote the Dyson.com buying benefits, including flexible financing, free shipping and returns",
+  "passages": [
+    [
+      "passage:dyson/home/3",
+      "Dyson V9 Motorbar™ vacuum Lightweight and cordless with fade-free power and auto de-tangling. Shop now →"
+    ],
+    [
+      "passage:dyson/home/13",
+      "Celebrate now. Pay later. With PayPal and buy now, pay later options, festive shopping just got simpler. Learn more → WARNING: Avoid counterfeit products, websites and phishing emails. Protect yourself from fraudsters by only shopping direct from Dyson.com and authorized third party retailers. Learn more about scams and counterfeit machines."
+    ],
+    [
+      "passage:dyson/home/14",
+      "Dyson carefully monitors laws and regulations related to warranties and routinely updates its warranty terms and conditions. We endeavor to ensure that warranty terms included with products are updated as quickly as possible, but to ensure you are viewing the current warranty terms and conditions, please visit: The Dyson Limited Warranty Terms & Conditions. ^vs. original Dyson Airwrap™ multi-styler and dryer"
+    ],
+    [
+      "passage:dyson/page_2/1",
+      "You are unable to access dyson.com"
+    ],
+    [
+      "passage:dyson/home/4",
+      "Dyson Purifier Big+Quiet Formaldehyde BP03 Our quietest, most powerful air purifier. Buy from Dyson.com Buy Now, Pay Later Financing from 0% APR Free shipping All Dyson.com orders Price match promise Best price guaranteed Money-back guarantee Extended holiday returns"
+    ],
+    [
+      "passage:dyson/page_3/1",
+      "You are unable to access dyson.com"
+    ],
+    [
+      "passage:dyson/page_4/1",
+      "You are unable to access dyson.com"
+    ],
+    [
+      "passage:dyson/page_1/1",
+      "You are unable to access dyson.com"
+    ]
+  ],
+  "errors": [],
+  "attempts": 1,
+  "revisions": 0,
+  "unresolved_feedback": [],
+  "input_tokens": 13196,
+  "output_tokens": 3680,
+  "history": [
+    {
+      "step": "write",
+      "revision": false,
+      "rule_errors": [],
+      "input_tokens": 8992,
+      "output_tokens": 3262,
+      "attempts": 2
+    },
+    {
+      "step": "critique",
+      "words": 30,
+      "unsupported": [],
+      "missing": [],
+      "feedback": [],
+      "input_tokens": 4204,
+      "output_tokens": 418
+    }
+  ],
+  "script": {
+    "focus": "Buying benefits on Dyson.com: buy now, pay later financing, free shipping and returns, money-back guarantee",
+    "scenes": [
+      {
+        "seconds": 3,
+        "image_id": "image:dyson/home/010.webp",
+        "on_screen_text": "Shop direct from Dyson.com",
+        "voiceover": "Shop direct on Dyson dot com.",
+        "claims": [
+          {
+            "text": "Shop direct from Dyson.com",
+            "source": "passage:dyson/home/13"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:dyson/home/026.webp",
+        "on_screen_text": "Buy now, pay later financing",
+        "voiceover": "Buy now, pay later, from zero percent APR.",
+        "claims": [
+          {
+            "text": "Buy Now, Pay Later financing from 0% APR",
+            "source": "passage:dyson/home/4"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:dyson/home/021.jpg",
+        "on_screen_text": "Free shipping on all Dyson.com orders",
+        "voiceover": "Free shipping on all orders, plus extended holiday returns.",
+        "claims": [
+          {
+            "text": "Free shipping on all Dyson.com orders",
+            "source": "passage:dyson/home/4"
+          },
+          {
+            "text": "Extended holiday returns",
+            "source": "passage:dyson/home/4"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "Money-back guarantee. Best price guaranteed.",
+        "voiceover": "A money-back guarantee, and best price guaranteed.",
+        "claims": [
+          {
+            "text": "Money-back guarantee",
+            "source": "passage:dyson/home/4"
+          },
+          {
+            "text": "Best price guaranteed",
+            "source": "passage:dyson/home/4"
+          }
+        ]
+      }
+    ],
+    "cta": "Shop Dyson.com today"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": "wendys",
+  "system": "graph",
+  "mode": "nobrief",
+  "query": "A $7.99 Dave’s Single combo deal (Dave’s Single, a small Fry and a small Soft Drink), shown in a video and a headline promoting the value bundle.",
+  "passages": [
+    [
+      "passage:wendys/home/0",
+      "$7.99 FOR ALL THIS? YUP, THAT’S THE DEAL. Score this classic combo for just $7.99, no offer needed — get a Dave’s Single®, a small Fry and a small Soft Drink, all for a price that’s way too good to overthink. Order Now"
+    ],
+    [
+      "passage:wendys/home/22",
+      "This $9.99 combo deal deserves a double take Two fresh, never frozen beef patties? Check. Small Fries and a Small Soft Drink? Also check. Get a Dave's Double® Small Combo for just $9.99. Go ahead, read that again and get yours. Limited time only. Not valid with any other offer or discount. No substitutions. Prices may be higher for delivery. Fresh beef available in the contiguous U.S., Alaska and Canada."
+    ],
+    [
+      "passage:wendys/home/27",
+      "Make these holidays a Biggie deal All we want for the holidays? Biggie savings, obviously. Get $2 off every Biggie Bag® delivery order placed in the Wendy’s app, now through Jan 3rd — for once, the best bag isn’t under a tree. Order Delivery"
+    ],
+    [
+      "passage:wendys/page_1/2",
+      "Chill out with the 2027 Frosty® Key Tag Every day? Oh, absolutely — buy a $3 Frosty® Key Tag to score a daily FREE Classic Jr. Frosty® with purchase from 11/11/26 through 12/31/27 and help support the Dave Thomas Foundation for Adoption®."
+    ],
+    [
+      "passage:wendys/home/23",
+      "Holiday gifts, Peppermint treats, and Frosty® freebies Gifting season starts here — purchase holiday merch at the NEW Wendy’s Shop, try our NEW Peppermint Frosty® lineup, and snag a 2027 $3 Frosty® Key Tag for a daily FREE Classic Jr. Frosty® with purchase. Learn More Shop Merch"
+    ],
+    [
+      "passage:wendys/home/28",
+      "Nutrition Information Allergens. Calories. Ingredients. Let’s find something that checks all your boxes. View Nutrition Info Limited time only. U.S. price and participation may vary. Not valid with any other offer or discount. No substitutions. Prices may be higher for delivery. Limited time only participating U.S. Wendy’s®. 90% of every Frosty Key Tag sold from 11/16/2026 to 1/31/2027 will benefit the Dave Thomas Foundation for Adoption®. Key tags valid through 12/31/2027."
+    ],
+    [
+      "passage:wendys/page_1/6",
+      "Available at participating U.S. Wendy’s® while supplies last. 90% of every Frosty Key Tag sold will benefit the Dave Thomas Foundation for Adoption®. One (1) free Jr. Classic Frosty per transaction per visit per physical key tag with any in-restaurant purchase. Or, redeem digital Frosty Key Tag with any in-restaurant or mobile purchase. Not valid for Frosty with mix-ins, swirls or toppings. Key tags valid through 12/31/2027. © 2026 Quality Is Our Recipe, LLC"
+    ],
+    [
+      "passage:wendys/page_2/6",
+      "Available for a limited time only at participating U.S. Wendy's while supplies last. Kids' meal toy may vary. Honest Kids is a registered trademark of Honest Tea, Inc. Pure Life is a registered trademark of Société Des Produits Nestlé S.A., Vevey, Switzerland. ©2026 CRAYOLA OFFICIAL LICENSED PRODUCT"
+    ]
+  ],
+  "errors": [],
+  "attempts": 1,
+  "revisions": 0,
+  "unresolved_feedback": [],
+  "input_tokens": 12132,
+  "output_tokens": 2680,
+  "history": [
+    {
+      "step": "write",
+      "revision": false,
+      "rule_errors": [],
+      "input_tokens": 7862,
+      "output_tokens": 2305,
+      "attempts": 2
+    },
+    {
+      "step": "critique",
+      "words": 24,
+      "unsupported": [],
+      "missing": [],
+      "feedback": [],
+      "input_tokens": 4270,
+      "output_tokens": 375
+    }
+  ],
+  "script": {
+    "focus": "Dave's Single combo deal: Dave's Single, a small Fry and a small Soft Drink for $7.99",
+    "scenes": [
+      {
+        "seconds": 4,
+        "image_id": "image:wendys/home/023.webp",
+        "on_screen_text": "$7.99 Dave's Single Combo",
+        "voiceover": "Seven ninety-nine for all this? Yup, that's the deal.",
+        "claims": [
+          {
+            "text": "The classic combo costs $7.99.",
+            "source": "passage:wendys/home/0"
+          },
+          {
+            "text": "The combo includes a Dave's Single, a small Fry and a small Soft Drink.",
+            "source": "passage:wendys/home/0"
+          }
+        ]
+      },
+      {
+        "seconds": 6,
+        "image_id": "image:wendys/home/030.webp",
+        "on_screen_text": "Dave's Single, small Fry, small Soft Drink",
+        "voiceover": "Grab a Dave's Single, small Fry, and small Soft Drink.",
+        "claims": [
+          {
+            "text": "The combo includes a Dave's Single, a small Fry and a small Soft Drink.",
+            "source": "passage:wendys/home/0"
+          },
+          {
+            "text": "The combo costs $7.99.",
+            "source": "passage:wendys/home/0"
+          }
+        ]
+      },
+      {
+        "seconds": 5,
+        "image_id": null,
+        "on_screen_text": "Score the classic combo today",
+        "voiceover": "Way too good to overthink.",
+        "claims": []
+      }
+    ],
+    "cta": "Order Now at Wendy's"
+  }
+}

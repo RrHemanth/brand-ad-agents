@@ -1,0 +1,144 @@
+{
+  "id": "dominos",
+  "system": "graph",
+  "mode": "nobrief",
+  "query": "A \"Start Your Order\" banner with an ORDER ONLINE button, followed by the Mix and Match deal: choose any two items for $6.99 each, including the new Domino™ personal pizza.",
+  "passages": [
+    [
+      "passage:dominos/page_2/2",
+      "FEATURED DEAL TRY THE NEW DOMINO™ MIX AND MATCH CHOOSE ANY TWO FOR $6.99 EACH. ADD DEAL OFFER DETAILS PRICES HIGHER FOR SOME LOCATIONS. Choose any 2 or more items, including the NEW Domino™: our personal pizza with a Detroit Style Parmesan crust."
+    ],
+    [
+      "passage:dominos/page_3/0",
+      "FIND YOUR LOCAL STORE'S COUPONS SEE LOCAL DEALS TRY THE NEW DOMINO™ MIX AND MATCH CHOOSE ANY TWO FOR $6.99 EACH. ADD DEAL OFFER DETAILS PRICES HIGHER FOR SOME LOCATIONS. Choose any 2 or more items, including the NEW Domino™: our personal pizza with a Detroit Style Parmesan crust. SPECIALTY PIZZAS FOR $9.99 EACH. PRICES HIGHER FOR SOME LOCATIONS. Try the NEW Sweet Heat Smokehouse when you Mix & Match medium Specialty Pizzas for $9.99 each. WEEKLONG CARRYOUT CARRY OUT FOR JUST $7.99 EACH."
+    ],
+    [
+      "passage:dominos/page_3/1",
+      "PRICES HIGHER FOR SOME LOCATIONS. Spend less dough when you carry out a Large 1-topping pizza on any of our 6 delicious crusts, 8-piece wings or boneless chicken, or the NEW Domino™ with 3 toppings. THE PERFECT COMBO GET ALL OF THIS FOR JUST $19.99. PRICES HIGHER FOR SOME LOCATIONS. Get two medium 1-topping pizzas or two of the NEW 1-topping Dominos. Then, throw in two orders of 16-piece bread bites—choose from savory flavors like Parmesan or Garlic or indulge with sweet Cinnamon. NEW"
+    ],
+    [
+      "passage:dominos/page_3/2",
+      "INTRODUCING THE DOMINO™ TRY ONE FOR $5.99 EACH. Our personal pizza with a Detroit Style Parmesan crust. Grab one with your favorite topping for just $5.99 each. PRICES HIGHER FOR SOME LOCATIONS. You must ask for this limited time offer. Prices, participation, delivery area, and charges may vary by store."
+    ],
+    [
+      "passage:dominos/page_2/0",
+      "START YOUR ORDER DELIVERY CARRYOUT BUILD YOUR PIZZA NEW! BUILD YOUR OWN DOMINO™ SPECIALTY PIZZAS BREADS CHICKEN DESSERTS OVEN-BAKED PASTAS OVEN-BAKED SANDWICHES SALADS DRINKS EXTRAS"
+    ],
+    [
+      "passage:dominos/home/1",
+      "START YOUR ORDER VIEW MENU"
+    ],
+    [
+      "passage:dominos/page_4/5",
+      "We’re all about pizza, as well as harnessing the power of technology to make your ordering experience even better. So we identified key ways our customers would benefit from online tools. Pizza Builder, an innovation in online food ordering, enables customers to make their favorite selections and see their pizza come to life on a computer screen. Domino’s Tracker® is an innovation in food delivery that enables customers to follow the progress of their order from the time it’s placed until it arrives at the door. We also added the Pizza Profile to the website, as well as Domino’s AnyWare™ ordering technologies, which enable customers to leverage technology to place their order via text, smartphone, tweet, and more. Finally, because we’re all about savings, we also added coupons and promos to the website."
+    ],
+    [
+      "passage:dominos/page_4/4",
+      "Beyond Pizza Delivery Want to know more about pizza? Domino’s launched online pizza ordering in 2007, and in 2008, we revolutionized the online delivery experience by introducing the Pizza Builder and Domino’s Tracker® tools."
+    ]
+  ],
+  "errors": [],
+  "attempts": 2,
+  "revisions": 1,
+  "unresolved_feedback": [],
+  "input_tokens": 38450,
+  "output_tokens": 8553,
+  "history": [
+    {
+      "step": "write",
+      "revision": false,
+      "rule_errors": [
+        "scene 2: on-screen text has 9 words; at most 8"
+      ],
+      "input_tokens": 19368,
+      "output_tokens": 5360,
+      "attempts": 3
+    },
+    {
+      "step": "critique",
+      "words": 26,
+      "unsupported": [],
+      "missing": [],
+      "feedback": [
+        "The last scene repeats the CTA, which is spoken separately on the end card. Make the last scene say something else."
+      ],
+      "input_tokens": 4305,
+      "output_tokens": 356
+    },
+    {
+      "step": "write",
+      "revision": true,
+      "rule_errors": [],
+      "input_tokens": 10471,
+      "output_tokens": 2418,
+      "attempts": 2
+    },
+    {
+      "step": "critique",
+      "words": 29,
+      "unsupported": [],
+      "missing": [],
+      "feedback": [],
+      "input_tokens": 4306,
+      "output_tokens": 419
+    }
+  ],
+  "script": {
+    "focus": "Domino's homepage: Start Your Order banner and the Mix and Match deal, any two items for $6.99 each, including the new Domino personal pizza",
+    "scenes": [
+      {
+        "seconds": 3,
+        "image_id": "image:dominos/home/001.jpg",
+        "on_screen_text": "Hungry? Start your order now",
+        "voiceover": "Hungry? Start your order.",
+        "claims": [
+          {
+            "text": "Homepage shows a Start Your Order banner.",
+            "source": "passage:dominos/home/1"
+          }
+        ]
+      },
+      {
+        "seconds": 5,
+        "image_id": "image:dominos/page_2/013.jpg",
+        "on_screen_text": "Mix and Match: any two, $6.99 each",
+        "voiceover": "Mix and match. Any two items, six dollars and ninety-nine cents each.",
+        "claims": [
+          {
+            "text": "Mix and Match deal: choose any two items for $6.99 each.",
+            "source": "passage:dominos/page_2/2"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:dominos/page_3/002.jpg",
+        "on_screen_text": "New Domino: Detroit Style Parmesan crust",
+        "voiceover": "Including the new Domino personal pizza.",
+        "claims": [
+          {
+            "text": "The Mix and Match deal includes the NEW Domino personal pizza.",
+            "source": "passage:dominos/page_2/2"
+          },
+          {
+            "text": "The new Domino is a personal pizza with a Detroit Style Parmesan crust.",
+            "source": "passage:dominos/page_2/2"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": "image:dominos/home/005.jpg",
+        "on_screen_text": "Choose any 2 or more items",
+        "voiceover": "Prices may run higher in some locations.",
+        "claims": [
+          {
+            "text": "Prices are higher for some locations.",
+            "source": "passage:dominos/page_2/2"
+          }
+        ]
+      }
+    ],
+    "cta": "Start your order at Domino's today."
+  }
+}

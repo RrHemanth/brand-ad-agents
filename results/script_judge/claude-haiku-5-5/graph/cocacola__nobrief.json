@@ -1,0 +1,52 @@
+{
+  "id": "cocacola",
+  "system": "graph",
+  "mode": "nobrief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 4270,
+  "output_tokens": 439,
+  "claims": [
+    {
+      "claim": "There is an event/program called the Coca-Cola Holiday Caravan.",
+      "verdict": "supported",
+      "evidence": "The Coca‑Cola Holiday Caravan",
+      "quote_found": true
+    },
+    {
+      "claim": "The Holiday Caravan has traveled for decades.",
+      "verdict": "supported",
+      "evidence": "For decades, the Coca‑Cola Holiday Caravan has traveled across North America",
+      "quote_found": true
+    },
+    {
+      "claim": "The Caravan travels across North America.",
+      "verdict": "supported",
+      "evidence": "has traveled across North America",
+      "quote_found": true
+    },
+    {
+      "claim": "The Caravan spreads festive joy.",
+      "verdict": "supported",
+      "evidence": "bringing festive joy and the spirit of the season to communities everywhere",
+      "quote_found": true
+    },
+    {
+      "claim": "The Caravan is where holiday traditions come to life.",
+      "verdict": "supported",
+      "evidence": "the Caravan is where holiday traditions come to life",
+      "quote_found": true
+    },
+    {
+      "claim": "The Caravan is for fans both old and new.",
+      "verdict": "supported",
+      "evidence": "Whether you're a lifelong fan or experiencing the magic for the first time",
+      "quote_found": true
+    },
+    {
+      "claim": "Tapping Learn More lets viewers explore the Caravan.",
+      "verdict": "supported",
+      "evidence": "Learn More",
+      "quote_found": true
+    }
+  ]
+}

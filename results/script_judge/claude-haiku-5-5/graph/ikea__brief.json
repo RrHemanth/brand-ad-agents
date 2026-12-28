@@ -1,0 +1,58 @@
+{
+  "id": "ikea",
+  "system": "graph",
+  "mode": "brief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 8141,
+  "output_tokens": 539,
+  "claims": [
+    {
+      "claim": "Iconic IKEA favorites are on sale",
+      "verdict": "supported",
+      "evidence": "Save on iconic IKEA finds in-store and online thru 1/10",
+      "quote_found": true
+    },
+    {
+      "claim": "The savings run through January 10",
+      "verdict": "supported",
+      "evidence": "Save $14 on white BILLY bookcase (31½×11×79½\") thru 1/10*",
+      "quote_found": true
+    },
+    {
+      "claim": "Save $14 on BILLY",
+      "verdict": "supported",
+      "evidence": "Save $14 on white BILLY bookcase (31½×11×79½\") thru 1/10*",
+      "quote_found": true
+    },
+    {
+      "claim": "Save $70 on KURA",
+      "verdict": "supported",
+      "evidence": "Save $70 on KURA reversible twin bed thru 1/10*",
+      "quote_found": true
+    },
+    {
+      "claim": "Save $50 on STORKLINTA",
+      "verdict": "supported",
+      "evidence": "Save $50 on STORKLINTA white dresser 55 1/8x18 7/8x29 1/2\"",
+      "quote_found": true
+    },
+    {
+      "claim": "Save $20 on LACK",
+      "verdict": "supported",
+      "evidence": "Save $20 on white LACK wall shelf (11¾×74¾\") thru 1/10*",
+      "quote_found": true
+    },
+    {
+      "claim": "IKEA Family membership is free to join",
+      "verdict": "supported",
+      "evidence": "Want more savings? Join IKEA Family for free!",
+      "quote_found": true
+    },
+    {
+      "claim": "IKEA Family members save an extra 10 percent in-store",
+      "verdict": "supported",
+      "evidence": "IKEA Family members save an additional 10% on sale items in-store only*",
+      "quote_found": true
+    }
+  ]
+}

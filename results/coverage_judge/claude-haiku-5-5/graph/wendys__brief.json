@@ -1,0 +1,20 @@
+{
+  "id": "wendys",
+  "system": "graph",
+  "input_tokens": 921,
+  "output_tokens": 128,
+  "items": [
+    {
+      "item": "Peppermint Frosty Swirl®",
+      "covered": true
+    },
+    {
+      "item": "Peppermint Brownie Frosty Fusion®",
+      "covered": false
+    },
+    {
+      "item": "$3 Frosty® Key Tag",
+      "covered": true
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "nike",
+  "system": "graph",
+  "mode": "nobrief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 9189,
+  "output_tokens": 314,
+  "claims": [
+    {
+      "claim": "Nike offers a \"Winter Running Picks\" collection/promotion",
+      "verdict": "supported",
+      "evidence": "WINTER RUNNING PICKS",
+      "quote_found": true
+    },
+    {
+      "claim": "Winter Running Picks offer everything you need for every mile",
+      "verdict": "supported",
+      "evidence": "Everything you need for every mile.",
+      "quote_found": true
+    },
+    {
+      "claim": "Winter Running Picks can be shopped now/today on Nike's site",
+      "verdict": "supported",
+      "evidence": "WINTER RUNNING PICKS Everything you need for every mile. Shop",
+      "quote_found": true
+    },
+    {
+      "claim": "Nike sells running gear (shoes, clothing, accessories) for runs",
+      "verdict": "supported",
+      "evidence": "Shop Nike Running\nShoes\nTeeTee Terry, Sprinter\nClothing\nAccessories",
+      "quote_found": true
+    }
+  ]
+}

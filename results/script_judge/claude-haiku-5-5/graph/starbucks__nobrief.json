@@ -1,0 +1,34 @@
+{
+  "id": "starbucks",
+  "system": "graph",
+  "mode": "nobrief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 4241,
+  "output_tokens": 265,
+  "claims": [
+    {
+      "claim": "Starbucks gift cards are available",
+      "verdict": "supported",
+      "evidence": "Starbucks gift cards are always a welcome surprise.",
+      "quote_found": true
+    },
+    {
+      "claim": "You can send a Starbucks eGift (digital gift card)",
+      "verdict": "supported",
+      "evidence": "No need to wait. Send an eGift today.",
+      "quote_found": true
+    },
+    {
+      "claim": "eGifts can be sent today / immediately, with no waiting",
+      "verdict": "supported",
+      "evidence": "No need to wait. Send an eGift today.",
+      "quote_found": true
+    },
+    {
+      "claim": "Gift cards are suitable as stocking gifts / perfect for every stocking",
+      "verdict": "supported",
+      "evidence": "Perfect for every stocking",
+      "quote_found": true
+    }
+  ]
+}

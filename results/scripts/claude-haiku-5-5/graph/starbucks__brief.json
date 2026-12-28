@@ -1,0 +1,115 @@
+{
+  "id": "starbucks",
+  "system": "graph",
+  "mode": "brief",
+  "query": "promote the holiday bakery treats",
+  "passages": [
+    [
+      "passage:starbucks/page_3/25",
+      "Bakery"
+    ],
+    [
+      "passage:starbucks/page_3/26",
+      "Treats"
+    ],
+    [
+      "passage:starbucks/home/4",
+      "Our beloved holiday treats return The Sugar Plum Cheese Danish, Snowman Cookie and Cranberry Bliss Bar® are back to sweeten the season."
+    ],
+    [
+      "passage:starbucks/home/2",
+      "Holiday flavors are in town! Treat yourself to classic flavors like peppermint, caramel brulée and sugar cookie, and savor the season of joy. See the holiday menu"
+    ],
+    [
+      "passage:starbucks/page_1/0",
+      "A taste of holiday magic"
+    ],
+    [
+      "passage:starbucks/page_4/4",
+      "Enjoy free treats Redeem your Stars for free food, drinks and more. Look forward to a birthday treat on us every year."
+    ],
+    [
+      "passage:starbucks/page_3/3",
+      "Holiday Classics"
+    ],
+    [
+      "passage:starbucks/page_1/12",
+      "Iced Sugar Cookie Latte A holiday tradition on ice. Our signature espresso and creamy milk with sugar cookie syrup and red and green sprinkles."
+    ]
+  ],
+  "errors": [],
+  "attempts": 1,
+  "revisions": 0,
+  "unresolved_feedback": [],
+  "input_tokens": 14260,
+  "output_tokens": 3626,
+  "history": [
+    {
+      "step": "write",
+      "revision": false,
+      "rule_errors": [],
+      "input_tokens": 8973,
+      "output_tokens": 3103,
+      "attempts": 2
+    },
+    {
+      "step": "critique",
+      "words": 28,
+      "unsupported": [],
+      "missing": [],
+      "feedback": [],
+      "input_tokens": 5287,
+      "output_tokens": 523
+    }
+  ],
+  "script": {
+    "focus": "Holiday bakery treats at Starbucks",
+    "scenes": [
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "Holiday bakery treats are back",
+        "voiceover": "Our beloved holiday treats are back.",
+        "claims": [
+          {
+            "text": "The beloved holiday treats are back.",
+            "source": "passage:starbucks/home/4"
+          }
+        ]
+      },
+      {
+        "seconds": 6,
+        "image_id": "image:starbucks/home/004.jpg",
+        "on_screen_text": "Sugar Plum Danish, Snowman Cookie, Cranberry Bliss Bar",
+        "voiceover": "The Sugar Plum Cheese Danish, Snowman Cookie, and Cranberry Bliss Bar sweeten the season.",
+        "claims": [
+          {
+            "text": "The Sugar Plum Cheese Danish returns for the holidays.",
+            "source": "passage:starbucks/home/4"
+          },
+          {
+            "text": "The Snowman Cookie returns for the holidays.",
+            "source": "passage:starbucks/home/4"
+          },
+          {
+            "text": "The Cranberry Bliss Bar returns for the holidays.",
+            "source": "passage:starbucks/home/4"
+          }
+        ]
+      },
+      {
+        "seconds": 5,
+        "image_id": "image:starbucks/home/002.jpg",
+        "on_screen_text": "Holiday flavors are in town",
+        "voiceover": "Classic flavors like peppermint and sugar cookie await.",
+        "claims": [
+          {
+            "text": "Classic holiday flavors include peppermint and sugar cookie.",
+            "source": "passage:starbucks/home/2"
+          }
+        ]
+      }
+    ],
+    "cta": "See the holiday menu today"
+  }
+}

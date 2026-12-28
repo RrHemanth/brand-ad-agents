@@ -1,0 +1,52 @@
+{
+  "id": "chickfila",
+  "system": "graph",
+  "mode": "nobrief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 4239,
+  "output_tokens": 414,
+  "claims": [
+    {
+      "claim": "Chick-fil-A has a new offering with a \"new kick\" (same classic, new kick)",
+      "verdict": "supported",
+      "evidence": "Same classic. New kick.",
+      "quote_found": true
+    },
+    {
+      "claim": "Chick-fil-A offers pickup",
+      "verdict": "supported",
+      "evidence": "Pick up what you want, when you want",
+      "quote_found": true
+    },
+    {
+      "claim": "Chick-fil-A offers delivery",
+      "verdict": "supported",
+      "evidence": "Delivery when you need it",
+      "quote_found": true
+    },
+    {
+      "claim": "Chick-fil-A offers catering for get-togethers",
+      "verdict": "supported",
+      "evidence": "order Chick-fil-A® Catering to make get-togethers easy and guests pleased.",
+      "quote_found": true
+    },
+    {
+      "claim": "Chick-fil-A serves chicken sandwiches",
+      "verdict": "supported",
+      "evidence": "Chick-fil-A® Chicken Sandwich",
+      "quote_found": true
+    },
+    {
+      "claim": "Chick-fil-A serves fresh salads",
+      "verdict": "supported",
+      "evidence": "salads made fresh daily",
+      "quote_found": true
+    },
+    {
+      "claim": "Pickup and delivery are available whenever you need it (any time)",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
+    }
+  ]
+}

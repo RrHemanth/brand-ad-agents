@@ -1,0 +1,144 @@
+{
+  "id": "lego",
+  "system": "graph",
+  "mode": "nobrief",
+  "query": "Promotes the current sale on creative LEGO sets, pitched as gifts for every age and interest (\"Our sale is now on!\").",
+  "passages": [
+    [
+      "passage:lego/home/0",
+      "Our sale is now on! Explore creative LEGO® sets on sale that make great gifts for every age and interest. Shop now All new sets Exclusives Offers Double loyalty points Bestsellers Kids’ sets All sets Member rewards"
+    ],
+    [
+      "passage:lego/page_1/1",
+      "LEGO® Sale Explore LEGO sets on sale and special offers on sets that make great gifts for every age and interest. Join us for exclusive sales events throughout the year, so keep an eye on our Black Friday and Cyber Monday deals, and our celebration of Star Wars™ Day on May the 4th! If you're looking for even more inspiration, or exploring Christmas gift ideas, check out sets coming soon, or see what's new! Read more Learn more"
+    ],
+    [
+      "passage:lego/home/14",
+      "Welcome to the Official LEGO® Shop, the amazing home of LEGO building toys, gifts, stunning display sets, and more for girls, boys, kids, and adults alike. Find the perfect gift for toddlers, kids, teens, and adults for birthdays or other occasions such as Valentine's Day, Mother's Day and Father's Day. We make it easy to shop for toys that will provide hours of fun and imaginative play. You’ll also find curated LEGO sets for adults perfectly matching their interests, such as cars, flowers, gaming, and much more!"
+    ],
+    [
+      "passage:lego/page_2/1",
+      "New LEGO® Sets and Toys Calling all LEGO® fans! If you love having the latest sets to build, save this page. Here you can find every new LEGO set we've released in the last 2 months. From building toy to complex collectibles, there is a wide range to discover. Browse a vast LEGO assortment and filter by age, price, interest and more. You can also find all the sets coming soon, LEGO Exclusives and the most popular LEGO sets here! Read more"
+    ],
+    [
+      "passage:lego/page_2/8",
+      "New Building Toys in 2026 Discover our exciting lineup of new LEGO® building toys for 2026. Find the perfect set for every builder, big or small, and unlock a world of creative play!"
+    ],
+    [
+      "passage:lego/page_1/14",
+      "THE PLAY ZONE Play games, watch videos and more! START PLAYING We want to let you know that we are placing cookies on your device that remember your choices on LEGO.com, e.g. your home country, high-score and your LEGO Account. We also place cookies that help us run the website. For more info view our Cookie Policy and our Privacy Policy. LEGO® Sale | Official LEGO® Shop US"
+    ],
+    [
+      "passage:lego/page_2/5",
+      "New LEGO® Friends Sets for 2026 Explore the latest LEGO® Friends sets for 2026. Imagine, build and play with the newest additions to the exciting collection! Read more here."
+    ],
+    [
+      "passage:lego/page_1/11",
+      "LEGO® Harry Potter™ Black Friday Sets Join Harry Potter™ and friends on their adventures in the wizarding world, with a set from our LEGO® Harry Potter Black Friday collection!"
+    ]
+  ],
+  "errors": [],
+  "attempts": 2,
+  "revisions": 1,
+  "unresolved_feedback": [],
+  "input_tokens": 22929,
+  "output_tokens": 5245,
+  "history": [
+    {
+      "step": "write",
+      "revision": false,
+      "rule_errors": [],
+      "input_tokens": 4003,
+      "output_tokens": 2952,
+      "attempts": 1
+    },
+    {
+      "step": "critique",
+      "words": 29,
+      "unsupported": [
+        "Double loyalty points are available on the sale"
+      ],
+      "missing": [],
+      "feedback": [
+        "Not supported by the website, so remove it or change it to what the site says: Double loyalty points are available on the sale"
+      ],
+      "input_tokens": 7155,
+      "output_tokens": 266
+    },
+    {
+      "step": "write",
+      "revision": true,
+      "rule_errors": [],
+      "input_tokens": 4617,
+      "output_tokens": 1726,
+      "attempts": 1
+    },
+    {
+      "step": "critique",
+      "words": 29,
+      "unsupported": [],
+      "missing": [],
+      "feedback": [],
+      "input_tokens": 7154,
+      "output_tokens": 301
+    }
+  ],
+  "script": {
+    "focus": "The current LEGO sale on creative sets, pitched as gifts for every age and interest",
+    "scenes": [
+      {
+        "seconds": 3,
+        "image_id": null,
+        "on_screen_text": "LEGO sale is now on!",
+        "voiceover": "Our sale is now on!",
+        "claims": [
+          {
+            "text": "The LEGO sale is now on.",
+            "source": "passage:lego/home/0"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:lego/home/018.webp",
+        "on_screen_text": "Creative sets, great gifts for every age",
+        "voiceover": "Creative LEGO sets on sale, great gifts for every age.",
+        "claims": [
+          {
+            "text": "Creative LEGO sets are on sale.",
+            "source": "passage:lego/home/0"
+          },
+          {
+            "text": "The sets make great gifts for every age and interest.",
+            "source": "passage:lego/home/0"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:lego/page_1/045.webp",
+        "on_screen_text": "Gifts for toddlers, kids, teens, and adults",
+        "voiceover": "Gifts for toddlers, kids, teens, and adults.",
+        "claims": [
+          {
+            "text": "The shop has gifts for toddlers, kids, teens, and adults.",
+            "source": "passage:lego/home/14"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "Offers include double loyalty points",
+        "voiceover": "Offers include double loyalty points. Shop now.",
+        "claims": [
+          {
+            "text": "The site lists offers that include double loyalty points.",
+            "source": "passage:lego/home/0"
+          }
+        ]
+      }
+    ],
+    "cta": "Shop the LEGO sale now"
+  }
+}

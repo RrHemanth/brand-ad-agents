@@ -1,0 +1,52 @@
+{
+  "id": "crocs",
+  "system": "graph",
+  "mode": "nobrief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 5745,
+  "output_tokens": 437,
+  "claims": [
+    {
+      "claim": "Crocs is promoting a \"New Year. New Trends.\" campaign/collection",
+      "verdict": "supported",
+      "evidence": "New Year. New Trends.",
+      "quote_found": true
+    },
+    {
+      "claim": "Metallic and sparkle styles are in/trending",
+      "verdict": "supported",
+      "evidence": "Metallics, sparkle, and personality are in.",
+      "quote_found": true
+    },
+    {
+      "claim": "Playing it safe is out (\"So last year\")",
+      "verdict": "supported",
+      "evidence": "Playing it safe? So last year.",
+      "quote_found": true
+    },
+    {
+      "claim": "Crocs offers metallic styles (e.g., metallic clogs)",
+      "verdict": "supported",
+      "evidence": "Classic Tinted Metallic Clog",
+      "quote_found": true
+    },
+    {
+      "claim": "Crocs offers charms (Jibbitz) to personalize shoes",
+      "verdict": "supported",
+      "evidence": "Make it Yours with Jibbitz™ Charms",
+      "quote_found": true
+    },
+    {
+      "claim": "Comfort reigns / Crocs are comfortable",
+      "verdict": "supported",
+      "evidence": "Comfort Reigns",
+      "quote_found": true
+    },
+    {
+      "claim": "Trends can be shopped at Crocs (Shop the Trends)",
+      "verdict": "supported",
+      "evidence": "Shop the Trends",
+      "quote_found": true
+    }
+  ]
+}

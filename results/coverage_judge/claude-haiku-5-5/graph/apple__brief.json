@@ -1,0 +1,20 @@
+{
+  "id": "apple",
+  "system": "graph",
+  "input_tokens": 836,
+  "output_tokens": 109,
+  "items": [
+    {
+      "item": "Designed for an encore.",
+      "covered": false
+    },
+    {
+      "item": "savings up to 15%",
+      "covered": true
+    },
+    {
+      "item": "Save with Apple Trade In.",
+      "covered": true
+    }
+  ]
+}

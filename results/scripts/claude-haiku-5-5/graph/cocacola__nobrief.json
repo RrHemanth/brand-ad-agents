@@ -1,0 +1,134 @@
+{
+  "id": "cocacola",
+  "system": "graph",
+  "mode": "nobrief",
+  "query": "The Coca-Cola Holiday Caravan, a festive section describing the caravan's North American holiday tour with a \"Learn More\" button.",
+  "passages": [
+    [
+      "passage:cocacola/home/1",
+      "The Coca‑Cola Holiday Caravan For decades, the Coca‑Cola Holiday Caravan has traveled across North America, bringing festive joy and the spirit of the season to communities everywhere. Whether you're a lifelong fan or experiencing the magic for the first time, the Caravan is where holiday traditions come to life. Learn More"
+    ],
+    [
+      "passage:cocacola/page_1/5",
+      "Discover the World of Coca‑Cola Journey through the storied history of the iconic beverage brand, interact with a variety of exhibits, and sample beverages from around the world. Oh, and chill with the world's bubbliest polar bear. Learn More"
+    ],
+    [
+      "passage:cocacola/home/3",
+      "Your Shot at Alaska Starts Now Spin the Coca‑Cola Holiday Wheel and play for your chance to win an instant prize - plus enter for a chance to win an Alaska trip for two. Play and Enter"
+    ],
+    [
+      "passage:cocacola/page_2/9",
+      "World of Coca‑Cola Annual Pass Unlock unlimited visits to World of Coca‑Cola with an Annual Pass. Enjoy exclusive experiences, more moments to explore, and surprises waiting every time you return. Learn More"
+    ],
+    [
+      "passage:cocacola/page_2/1",
+      "Your Shot at Alaska Starts Now Spin the Coca‑Cola Holiday Wheel and play for your chance to win an instant prize - plus enter for a chance to win an Alaska trip for two. Play and Enter"
+    ],
+    [
+      "passage:cocacola/home/14",
+      "World of Coca‑Cola Annual Pass Unlock unlimited visits to World of Coca‑Cola with an Annual Pass. Enjoy exclusive experiences, more moments to explore, and surprises waiting every time you return."
+    ],
+    [
+      "passage:cocacola/page_1/2",
+      "Explore More from Coca‑Cola®"
+    ],
+    [
+      "passage:cocacola/page_2/6",
+      "More from Coca‑Cola"
+    ]
+  ],
+  "errors": [],
+  "attempts": 2,
+  "revisions": 1,
+  "unresolved_feedback": [],
+  "input_tokens": 18252,
+  "output_tokens": 4732,
+  "history": [
+    {
+      "step": "write",
+      "revision": false,
+      "rule_errors": [],
+      "input_tokens": 6673,
+      "output_tokens": 2280,
+      "attempts": 2
+    },
+    {
+      "step": "critique",
+      "words": 28,
+      "unsupported": [],
+      "missing": [],
+      "feedback": [
+        "The last scene repeats the CTA, which is spoken separately on the end card. Make the last scene say something else."
+      ],
+      "input_tokens": 4273,
+      "output_tokens": 368
+    },
+    {
+      "step": "write",
+      "revision": true,
+      "rule_errors": [],
+      "input_tokens": 3036,
+      "output_tokens": 1720,
+      "attempts": 1
+    },
+    {
+      "step": "critique",
+      "words": 29,
+      "unsupported": [],
+      "missing": [],
+      "feedback": [],
+      "input_tokens": 4270,
+      "output_tokens": 364
+    }
+  ],
+  "script": {
+    "focus": "The Coca-Cola Holiday Caravan, a festive North American holiday tour",
+    "scenes": [
+      {
+        "seconds": 4,
+        "image_id": "image:cocacola/home/001.png",
+        "on_screen_text": "The Coca-Cola Holiday Caravan",
+        "voiceover": "Get ready for the Coca-Cola Holiday Caravan!",
+        "claims": [
+          {
+            "text": "The Coca-Cola Holiday Caravan is a holiday event.",
+            "source": "passage:cocacola/home/1"
+          }
+        ]
+      },
+      {
+        "seconds": 6,
+        "image_id": "image:cocacola/home/006.png",
+        "on_screen_text": "Decades of festive joy across North America",
+        "voiceover": "For decades, it has traveled across North America, spreading festive joy.",
+        "claims": [
+          {
+            "text": "The Caravan has traveled across North America for decades.",
+            "source": "passage:cocacola/home/1"
+          },
+          {
+            "text": "The Caravan brings festive joy to communities.",
+            "source": "passage:cocacola/home/1"
+          }
+        ]
+      },
+      {
+        "seconds": 5,
+        "image_id": "image:cocacola/home/005.png",
+        "on_screen_text": "Festive fun for fans old and new",
+        "voiceover": "Where holiday traditions come to life, for fans old and new.",
+        "claims": [
+          {
+            "text": "The Caravan is where holiday traditions come to life.",
+            "source": "passage:cocacola/home/1"
+          },
+          {
+            "text": "The Caravan suits both lifelong fans and first-time visitors.",
+            "source": "passage:cocacola/home/1"
+          }
+        ]
+      }
+    ],
+    "cta": "Tap Learn More to explore!"
+  }
+}

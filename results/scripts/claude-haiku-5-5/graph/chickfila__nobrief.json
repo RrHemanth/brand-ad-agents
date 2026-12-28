@@ -1,0 +1,141 @@
+{
+  "id": "chickfila",
+  "system": "graph",
+  "mode": "nobrief",
+  "query": "Ordering options: under the headline \"It's our pleasure to serve you again soon,\" the hero promotes Order pickup, Order delivery, and Order catering, shown beside a tray of chicken bites.",
+  "passages": [
+    [
+      "passage:chickfila/home/3",
+      "Choose Chick-fil-A® Catering From the night before Christmas to the holiday office party, order Chick-fil-A® Catering to make get-togethers easy and guests pleased. Order catering"
+    ],
+    [
+      "passage:chickfila/home/0",
+      "Chick-fil-A – Delicious Chicken Sandwiches & More for Pickup or Delivery Same classic. New kick."
+    ],
+    [
+      "passage:chickfila/page_1/4",
+      "Peppermint Iced Coffee Craving cold-brewed coffee with a minty, merry twist? Order a Peppermint Iced Coffee, available for a limited time. Delivery when you need it Start a delivery order Pick up what you want, when you want Start a pickup order Restaurant locator Find a restaurant"
+    ],
+    [
+      "passage:chickfila/home/4",
+      "Explore the full menu Whether you’re hungry for a Chick-fil-A® Chicken Sandwich or salads made fresh daily, we’re here to serve you delicious food made with quality ingredients every day (except Sunday). See the menu Rewards"
+    ],
+    [
+      "passage:chickfila/home/5",
+      "Life is sweeter with rewards When you join the Chick-fil-A One® rewards program you can start earning points to redeem for the food you love. Learn how our loyalty program works Chick-fil-A Gift Cards"
+    ],
+    [
+      "passage:chickfila/page_3/0",
+      "Entrée Menu Price and availability may vary by location. Fire up your favorites Chick-fil-A Chick-n-Strips® with Spicy Chick-fil-A® Sauce Spice up the season with our new Spicy Chick-fil-A® Sauce. Pair it with a Chick-fil-A Chick-n-Strips® meal for a spicy spin on a fan fave. Order now"
+    ],
+    [
+      "passage:chickfila/page_3/1",
+      "Chick-fil-A Chick-n-Strips® with Spicy Chick-fil-A® Sauce Spice up the season with our new Spicy Chick-fil-A® Sauce. Pair it with a Chick-fil-A Chick-n-Strips® meal for a spicy spin on a fan fave. Order now"
+    ],
+    [
+      "passage:chickfila/page_1/10",
+      "The Peppermint seasonal beverages are available at participating U.S. restaurants from November 16, 2026, through January 2, 2027, while supplies last. What are the Peppermint beverages and treats? The Peppermint Chip Milkshake is made with Chick-fil-A® Icedream® dessert and features chips of peppermint bark and is topped off with whipped cream and a cherry, except when served via delivery. The Peppermint Cream Cold Brew is made with a custom blend of cold-brewed coffee with our sweet cream blend and peppermint syrup and served over ice. The Peppermint Iced Coffee is made with a custom blend of cold-brewed coffee and 2% milk, sweetened with pure cane syrup and peppermint syrup and served over ice. The Peppermint Chip Frosted Coffee is a hand-spun treat that combines a custom blend of cold-brewed coffee, peppermint syrup, and our signature Icedream® dessert with peppermint bark chips. How can I try the Peppermint Chip Milkshake and holiday seasonal beverages and treats? The Peppermint Chip Milkshake, Peppermint Cream Cold Brew, Peppermint Iced Coffee and the Peppermint Chip Frosted Coffee will be available for dine-in, pickup and delivery on the Chick-fil-A® App or online. Unfortunately, these items cannot be catered. So minty ways to holiday ’Tis the season for all things peppermint. Our peppermint treats and sips are back. Enjoy them for a limited time at participating restaurants while supplies last. Order now Visit FAQ"
+    ]
+  ],
+  "errors": [],
+  "attempts": 2,
+  "revisions": 1,
+  "unresolved_feedback": [],
+  "input_tokens": 25631,
+  "output_tokens": 7441,
+  "history": [
+    {
+      "step": "write",
+      "revision": false,
+      "rule_errors": [],
+      "input_tokens": 12079,
+      "output_tokens": 3948,
+      "attempts": 2
+    },
+    {
+      "step": "critique",
+      "words": 28,
+      "unsupported": [],
+      "missing": [],
+      "feedback": [
+        "The last scene repeats the CTA, which is spoken separately on the end card. Make the last scene say something else."
+      ],
+      "input_tokens": 4234,
+      "output_tokens": 397
+    },
+    {
+      "step": "write",
+      "revision": true,
+      "rule_errors": [],
+      "input_tokens": 5079,
+      "output_tokens": 2649,
+      "attempts": 1
+    },
+    {
+      "step": "critique",
+      "words": 29,
+      "unsupported": [],
+      "missing": [],
+      "feedback": [],
+      "input_tokens": 4239,
+      "output_tokens": 447
+    }
+  ],
+  "script": {
+    "focus": "Chick-fil-A homepage ordering options: order pickup, order delivery, and order catering, beside a tray of chicken bites under the headline \"It's our pleasure to serve you again soon.\"",
+    "scenes": [
+      {
+        "seconds": 4,
+        "image_id": "image:chickfila/home/001.jpg",
+        "on_screen_text": "Same classic. New kick.",
+        "voiceover": "It's our pleasure to serve you again soon.",
+        "claims": []
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:chickfila/home/006.png",
+        "on_screen_text": "Pickup and delivery options",
+        "voiceover": "Order pickup or delivery, whenever you need it.",
+        "claims": [
+          {
+            "text": "Pickup orders are available: pick up what you want, when you want.",
+            "source": "passage:chickfila/page_1/4"
+          },
+          {
+            "text": "Delivery orders are available when you need them.",
+            "source": "passage:chickfila/page_1/4"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:chickfila/home/008.jpg",
+        "on_screen_text": "Order catering for get-togethers",
+        "voiceover": "Order catering to make get-togethers easy.",
+        "claims": [
+          {
+            "text": "Chick-fil-A Catering makes get-togethers easy and guests pleased, from the night before Christmas to the holiday office party.",
+            "source": "passage:chickfila/home/3"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": null,
+        "on_screen_text": "Chicken sandwiches and fresh salads",
+        "voiceover": "Craving a chicken sandwich or fresh salad?",
+        "claims": [
+          {
+            "text": "Chick-fil-A Chicken Sandwiches are on the menu.",
+            "source": "passage:chickfila/home/4"
+          },
+          {
+            "text": "Salads are made fresh daily.",
+            "source": "passage:chickfila/home/4"
+          }
+        ]
+      }
+    ],
+    "cta": "Order pickup, delivery, or catering today."
+  }
+}

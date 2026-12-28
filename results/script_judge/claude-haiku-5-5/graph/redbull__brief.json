@@ -1,0 +1,46 @@
+{
+  "id": "redbull",
+  "system": "graph",
+  "mode": "brief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 6104,
+  "output_tokens": 420,
+  "claims": [
+    {
+      "claim": "Red Bull has a new Winter Edition flavor called Pistachio and Berries",
+      "verdict": "supported",
+      "evidence": "NEW SEASONAL FLAVOR",
+      "quote_found": true
+    },
+    {
+      "claim": "The Winter Edition tastes of subtle pistachio, caramel hints, and bright berries",
+      "verdict": "supported",
+      "evidence": "with the subtle taste of pistachio and hints of caramel, followed by a bright blend of berries and a smooth finish",
+      "quote_found": true
+    },
+    {
+      "claim": "The Winter Edition contains caffeine that helps you stay alert",
+      "verdict": "supported",
+      "evidence": "contains caffeine that helps to improve concentration and increase alertness",
+      "quote_found": true
+    },
+    {
+      "claim": "The Winter Edition is available with sugar and without sugar",
+      "verdict": "supported",
+      "evidence": "Also available without sugar",
+      "quote_found": true
+    },
+    {
+      "claim": "Now available (currently on sale) at time of ad",
+      "verdict": "supported",
+      "evidence": "NEW SEASONAL FLAVOR",
+      "quote_found": true
+    },
+    {
+      "claim": "Red Bull gives you wiiings",
+      "verdict": "supported",
+      "evidence": "Red Bull gives you wiiings",
+      "quote_found": true
+    }
+  ]
+}

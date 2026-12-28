@@ -1,0 +1,107 @@
+{
+  "id": "apple",
+  "system": "graph",
+  "mode": "brief",
+  "query": "promote saving on Apple devices through refurbished products and trade-in credit",
+  "passages": [
+    [
+      "passage:apple/page_1/10",
+      "Save with Apple Trade In. Get credit toward your next purchase when you trade in an eligible device. Footnote * Footnote"
+    ],
+    [
+      "passage:apple/page_1/0",
+      "Designed for an encore. Apple Certified Refurbished products include a one‑year warranty, full functional testing, and savings up to 15%. Give an Apple device new life."
+    ],
+    [
+      "passage:apple/page_2/4",
+      "Get up to $1020 in credit after trade-in. Footnote ∆∆ New and existing Verizon customers can trade in an eligible device in any condition. Footnote ∆∆ iPhone Duo Verizon Get up to $1020 in credits. iPhone 18 Pro Verizon iPhone 18 Pro Max Verizon iPhone Air Verizon iPhone 17 Verizon Get up to $930 in credits. iPhone 17e Verizon Get up to $700 in credits. Shop iPhone"
+    ],
+    [
+      "passage:apple/page_2/0",
+      "Carrier deals at Apple. That has a nice ring to it. Save big on a new iPhone at Apple, whether you shop online or in person at an Apple Store. Get great deals with select carriers when you trade in a device in any condition or when you skip the trade-in altogether. That’s right — it’s as good as it sounds."
+    ],
+    [
+      "passage:apple/page_2/2",
+      "Get up to $1200 in credit after trade-in. Footnote ∆ Footnote New and existing AT&T customers can trade in an eligible device in any condition. Footnote ∆ iPhone Duo AT&T Get up to $1200 in credits. iPhone 18 Pro AT&T Get up to $1571.36 in credits. iPhone 18 Pro Max AT&T iPhone Air AT&T Get up to $1087.36 in credits. iPhone 17 AT&T Get up to $900 in credits. iPhone 17e AT&T Get up to $519.36 in credits."
+    ],
+    [
+      "passage:apple/page_1/8",
+      "Savings that help reduce emissions. Refurbished products help lower overall environmental impact."
+    ],
+    [
+      "passage:apple/page_2/3",
+      "Get up to $1200 in credit after trade-in. Footnote ° New and existing T-Mobile customers can trade in an eligible device in any condition. Footnote ° iPhone Duo T-Mobile iPhone 18 Pro T-Mobile iPhone 18 Pro Max T-Mobile iPhone Air T-Mobile iPhone 17 T-Mobile Get up to $1099 in credits. iPhone 17e T-Mobile Get up to $899 in credits. iPhone 16 T-Mobile Get up to $799 in credits."
+    ],
+    [
+      "passage:apple/page_2/1",
+      "Carrier deals at Apple. That has a nice ring to it. Save big on a new iPhone at Apple, whether you shop online or in person at an Apple Store. Get great deals with select carriers when you trade in a device in any condition or when you skip the trade-in altogether. That’s right — it’s as good as it sounds. See how it works Carrier deals video Carrier deals video All deals AT&T T-Mobile Verizon"
+    ]
+  ],
+  "errors": [],
+  "attempts": 1,
+  "revisions": 0,
+  "unresolved_feedback": [],
+  "input_tokens": 18097,
+  "output_tokens": 3149,
+  "history": [
+    {
+      "step": "write",
+      "revision": false,
+      "rule_errors": [],
+      "input_tokens": 10069,
+      "output_tokens": 2794,
+      "attempts": 2
+    },
+    {
+      "step": "critique",
+      "words": 27,
+      "unsupported": [],
+      "missing": [],
+      "feedback": [],
+      "input_tokens": 8028,
+      "output_tokens": 355
+    }
+  ],
+  "script": {
+    "focus": "Saving on Apple devices through refurbished products and trade-in credit",
+    "scenes": [
+      {
+        "seconds": 5,
+        "image_id": "image:apple/page_1/006.jpg",
+        "on_screen_text": "Save up to 15 percent refurbished",
+        "voiceover": "Save up to 15 percent with Apple Certified Refurbished.",
+        "claims": [
+          {
+            "text": "Apple Certified Refurbished products offer savings up to 15 percent.",
+            "source": "passage:apple/page_1/0"
+          }
+        ]
+      },
+      {
+        "seconds": 5,
+        "image_id": "image:apple/page_1/002.jpg",
+        "on_screen_text": "One-year warranty on every refurbished device",
+        "voiceover": "Each comes with a one-year warranty.",
+        "claims": [
+          {
+            "text": "Apple Certified Refurbished products include a one-year warranty.",
+            "source": "passage:apple/page_1/0"
+          }
+        ]
+      },
+      {
+        "seconds": 5,
+        "image_id": null,
+        "on_screen_text": "Trade in for credit toward your next purchase",
+        "voiceover": "Or trade in an eligible device for credit toward your next purchase.",
+        "claims": [
+          {
+            "text": "Trade in an eligible device to get credit toward your next purchase.",
+            "source": "passage:apple/page_1/10"
+          }
+        ]
+      }
+    ],
+    "cta": "Shop refurbished. Trade in today."
+  }
+}

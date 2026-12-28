@@ -1,0 +1,168 @@
+{
+  "id": "nike",
+  "system": "graph",
+  "mode": "brief",
+  "query": "promote the Top Picks from Jordan sneakers",
+  "passages": [
+    [
+      "passage:nike/home/6",
+      "TRENDING Classic silhouettes and cutting-edge innovation to build your game from the ground up. Air Jordan 1 Dunk Air Force 1 Graphic Tees Air Max Jordan Retro Ja 4 Vomero 5 24.7 Collection Pegasus Vomero Plus Sweats & Sweatshirts Fan Gear Tatum 5 ACG Metcon"
+    ],
+    [
+      "passage:nike/home/3",
+      "Top Picks from Jordan Air Jordan 4 “Pink Thunder” Air Jordan 10 Retro “Sacramento” Air Jordan 1 Retro High OG “Metal” Air Jordan 1 Low SE Tatum 5 \"Snow Fight\" Air Jordan 41 \"Amethyst\""
+    ],
+    [
+      "passage:nike/home/4",
+      "’TIS THE SEASON FOR TAKING Leave your opponent in the dust with the Nike Vapor Edge Kobe 6, built to handle sudden strikes and slithery movements. ’TIS THE SEASON FOR TAKING Leave your opponent in the dust with the Nike Vapor Edge Kobe 6, built to handle sudden strikes and slithery movements. Shop Kobe Watch"
+    ],
+    [
+      "passage:nike/home/8",
+      "The wild moment that sparked All Conditions Gear. The Definitive History of Nike's World Campus From a basement laundry room to a vast global HQ. Featured Jordan 1 Air Max 90 Air Max 95 Vomero Rejuven8 All Shoes Jordan Shoes Running Shoes Basketball Shoes Tennis Shoes Custom Shoes Sale Shoes Soccer Cleats All Clothing Tops & T-Shirts Shorts Hoodies & Pullovers Joggers & Sweatpants Sports Bras Pants & Tights Socks Yoga NikeLab Plus Size Big & Tall Sale Clothing Kids Infant & Toddler Shoes"
+    ],
+    [
+      "passage:nike/home/9",
+      "Kids Shoes Kids Basketball Shoes Kids Running Shoes Kids Jordan Shoes Kids Clothing Kids Backpacks Kids Socks Kids Sale"
+    ],
+    [
+      "passage:nike/page_1/0",
+      "Members: Free Shipping on Orders $50+ Learn More Purple Pulse Very Berry Spruce Greens Warm Neutrals Dark Neutrals Nike Studio Fleece Medium Weight Best Seller Nike Studio Fleece Medium Weight Women's Oversized Rugby Top $48.97 $85 42% off Women's Oversized Rugby Top $48.97 $85 42% off Nike Sportswear Women's Loose Mid-Rise Utility Cargo Pants $54.97 $90 39% off Nike Zoom Vomero 5 Best Seller Nike Zoom Vomero 5 Women's Shoes Women's Shoes $127.97 $170 24% off Nike Air Max 95 Big Bubble Chrome"
+    ],
+    [
+      "passage:nike/home/7",
+      "Inside Nike Get to know the people and ideas behind the brand. Nike Air’s Next Era Is Infinite See how Tuned Air opens the possibilities and performance benefits of footwear. The History of Nike Free Why were some of the world's best runners training barefoot? The answer would change the way Nike thought about footwear. How the World's Fastest Runners Shaped Nike Apex Elite athletes team with Nike experts to make the impossible possible. The Summit That Launched a Legacy"
+    ],
+    [
+      "passage:nike/page_2/0",
+      "Members: Free Shipping on Orders $50+ Learn More Purple Pulse Very Berry Spruce Greens Warm Neutrals Dark Neutrals Nike Studio Fleece Medium Weight Best Seller Nike Studio Fleece Medium Weight Women's Oversized 1/4-Zip Cropped Top $75 Women's Oversized 1/4-Zip Cropped Top $75 Nike Studio Fleece Heavyweight Women's Oversized High-Rise Joggers $82.97 $95 12% off Nike Moon Shoe OG Women's Shoes $78.97 $105 24% off Nike Air Rift $88.97 $130 31% off Nike Sportswear"
+    ]
+  ],
+  "errors": [],
+  "attempts": 2,
+  "revisions": 2,
+  "unresolved_feedback": [],
+  "input_tokens": 61893,
+  "output_tokens": 10526,
+  "history": [
+    {
+      "step": "write",
+      "revision": false,
+      "rule_errors": [],
+      "input_tokens": 17523,
+      "output_tokens": 3102,
+      "attempts": 3
+    },
+    {
+      "step": "critique",
+      "words": 27,
+      "unsupported": [],
+      "missing": [
+        "Air Jordan 10 Retro \"Sacramento\"",
+        "Air Jordan 1 Retro High OG \"Metal\"",
+        "Air Jordan 1 Low SE"
+      ],
+      "feedback": [
+        "The brief calls for this, but the ad leaves it out: Air Jordan 10 Retro \"Sacramento\"",
+        "The brief calls for this, but the ad leaves it out: Air Jordan 1 Retro High OG \"Metal\"",
+        "The brief calls for this, but the ad leaves it out: Air Jordan 1 Low SE"
+      ],
+      "input_tokens": 11373,
+      "output_tokens": 470
+    },
+    {
+      "step": "write",
+      "revision": true,
+      "rule_errors": [],
+      "input_tokens": 5032,
+      "output_tokens": 4097,
+      "attempts": 1
+    },
+    {
+      "step": "critique",
+      "words": 30,
+      "unsupported": [
+        "The products are available to shop now/today"
+      ],
+      "missing": [],
+      "feedback": [
+        "Not supported by the website, so remove it or change it to what the site says: The products are available to shop now/today"
+      ],
+      "input_tokens": 11417,
+      "output_tokens": 686
+    },
+    {
+      "step": "write",
+      "revision": true,
+      "rule_errors": [],
+      "input_tokens": 5135,
+      "output_tokens": 1501,
+      "attempts": 1
+    },
+    {
+      "step": "critique",
+      "words": 30,
+      "unsupported": [],
+      "missing": [],
+      "feedback": [],
+      "input_tokens": 11413,
+      "output_tokens": 670
+    }
+  ],
+  "script": {
+    "focus": "Top Picks from Jordan sneakers",
+    "scenes": [
+      {
+        "seconds": 2,
+        "image_id": null,
+        "on_screen_text": "Top Picks from Jordan",
+        "voiceover": "Top Picks from Jordan.",
+        "claims": [
+          {
+            "text": "Top Picks from Jordan is a Nike collection of sneakers.",
+            "source": "passage:nike/home/3"
+          }
+        ]
+      },
+      {
+        "seconds": 10,
+        "image_id": null,
+        "on_screen_text": "Six Jordan picks. Play bold.",
+        "voiceover": "Air Jordan 4 Pink Thunder. Air Jordan 10 Sacramento. Air Jordan 1 Metal. Air Jordan 1 Low SE. Air Jordan 41 Amethyst. Tatum 5 Snow Fight.",
+        "claims": [
+          {
+            "text": "Air Jordan 4 \"Pink Thunder\" is a Top Pick from Jordan.",
+            "source": "passage:nike/home/3"
+          },
+          {
+            "text": "Air Jordan 10 Retro \"Sacramento\" is a Top Pick from Jordan.",
+            "source": "passage:nike/home/3"
+          },
+          {
+            "text": "Air Jordan 1 Retro High OG \"Metal\" is a Top Pick from Jordan.",
+            "source": "passage:nike/home/3"
+          },
+          {
+            "text": "Air Jordan 1 Low SE is a Top Pick from Jordan.",
+            "source": "passage:nike/home/3"
+          },
+          {
+            "text": "Air Jordan 41 \"Amethyst\" is a Top Pick from Jordan.",
+            "source": "passage:nike/home/3"
+          },
+          {
+            "text": "Tatum 5 \"Snow Fight\" is a Top Pick from Jordan.",
+            "source": "passage:nike/home/3"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": null,
+        "on_screen_text": "Explore Top Picks from Jordan",
+        "voiceover": "",
+        "claims": []
+      }
+    ],
+    "cta": "Explore Top Picks from Jordan"
+  }
+}

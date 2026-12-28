@@ -1,0 +1,159 @@
+{
+  "id": "panera",
+  "system": "graph",
+  "mode": "brief",
+  "query": "promote the MyPanera rewards program to new members",
+  "passages": [
+    [
+      "passage:panera/home/2",
+      "BROWSE OUR MENU Explore Menu Trending You Pick Two® Choose any two entrees. Bakery Breakfast MYPANERA REWARDS Every bite brings you closer to FREE Join Now Or, Sign In Earn 10 points for every $1 you spend Redeem for FREE Panera faves. First Treat is on Us! Get 500 bonus points with your first purchase. Offer valid for 14 days. Better Benefits Enjoy members-only perks, offers, savings,and surprises. Home Our Menu Locations Gift Cards Catering About Panera Panera at Home Panera Merchandise"
+    ],
+    [
+      "passage:panera/page_4/9",
+      "Catering About Panera Panera at Home Panera Merchandise Beliefs Panera News Careers Panera Canada Panera Bread Foundation Community Giving Fundraising Nights Guest Care Popular Links Accessibility Franchise Information Become a member and start earning rewards today. Join MyPanera Stay In Touch"
+    ],
+    [
+      "passage:panera/page_2/3",
+      "Catering About Panera Panera at Home Panera Merchandise Beliefs Panera News Careers Panera Canada Panera Bread Foundation Community Giving Fundraising Nights Guest Care Popular Links Accessibility Franchise Information Become a member and start earning rewards today. Join MyPanera Stay In Touch"
+    ],
+    [
+      "passage:panera/page_3/0",
+      "Home Our Menu Locations Gift CardsBuy $50, Get $10! Catering About Panera Panera at Home Panera Merchandise Beliefs Panera News Careers Panera Canada Panera Bread Foundation Community Giving Fundraising Nights Guest Care Popular Links Accessibility Franchise Information Become a member and start earning rewards today. Join MyPanera Stay In Touch"
+    ],
+    [
+      "passage:panera/page_1/3",
+      "Locations Gift CardsBuy $50, Get $10! Catering About Panera Panera at Home Panera Merchandise Beliefs Panera News Careers Panera Canada Panera Bread Foundation Community Giving Fundraising Nights Guest Care Popular Links Accessibility Franchise Information Become a member and start earning rewards today. Join MyPanera Stay In Touch"
+    ],
+    [
+      "passage:panera/home/0",
+      "Panera Bread Rapid Pick-Up Delivery Skip the snooze button and make plans with our Wake-Up BLT Asiago Everything Bagel Stack. Skip the snooze button and make plans with our Wake-Up BLT Asiago Everything Bagel Stack. Start an Order FLAVOR STARTS HERE POWER UP YOUR AM Cooler days coming in? Turn up the heat with a Chipotle Chicken Egg & Avo. Add an Island Mango Energy Refresher to really start the day. Start an Order WHITE MOCHA DREAMIN’"
+    ],
+    [
+      "passage:panera/page_4/8",
+      "2,000 Calories a day is used for general nutrition advice, but calorie needs may vary. Additional nutritional information available upon request. Customization of your order may impact the accuracy and/or completeness of the available nutritional information. Allergen and Nutrition Information Menu items may contain pits, shells or other fragments inherent to ingredients. Items shown may not be available or may vary by café. Back to Top Home Our Menu Locations Gift CardsBuy $50, Get $10!"
+    ],
+    [
+      "passage:panera/home/3",
+      "Beliefs Panera News Careers Panera Canada Panera Bread Foundation Community Giving Fundraising Nights Guest Care Popular Links Accessibility Franchise Information Become a member and start earning rewards today. Join MyPanera Stay In Touch © 2026 Panera Bread. All rights reserved. Terms of Use Your Privacy (Updated September 2026) California Privacy Notice Do Not Sell or Share My Personal Information California Supply Chain Act Gift Card Terms & Conditions NYC Sanitation Code Look Up"
+    ]
+  ],
+  "errors": [],
+  "attempts": 2,
+  "revisions": 2,
+  "unresolved_feedback": [],
+  "input_tokens": 38178,
+  "output_tokens": 7297,
+  "history": [
+    {
+      "step": "write",
+      "revision": false,
+      "rule_errors": [],
+      "input_tokens": 8249,
+      "output_tokens": 2922,
+      "attempts": 2
+    },
+    {
+      "step": "critique",
+      "words": 29,
+      "unsupported": [],
+      "missing": [
+        "The 500 bonus points offer is only valid for 14 days (the ad omits this time limit)"
+      ],
+      "feedback": [
+        "The brief calls for this, but the ad leaves it out: The 500 bonus points offer is only valid for 14 days (the ad omits this time limit)"
+      ],
+      "input_tokens": 7531,
+      "output_tokens": 399
+    },
+    {
+      "step": "write",
+      "revision": true,
+      "rule_errors": [],
+      "input_tokens": 3663,
+      "output_tokens": 1689,
+      "attempts": 1
+    },
+    {
+      "step": "critique",
+      "words": 29,
+      "unsupported": [],
+      "missing": [],
+      "feedback": [
+        "The last scene repeats the CTA, which is spoken separately on the end card. Make the last scene say something else."
+      ],
+      "input_tokens": 7539,
+      "output_tokens": 453
+    },
+    {
+      "step": "write",
+      "revision": true,
+      "rule_errors": [],
+      "input_tokens": 3663,
+      "output_tokens": 1431,
+      "attempts": 1
+    },
+    {
+      "step": "critique",
+      "words": 29,
+      "unsupported": [],
+      "missing": [],
+      "feedback": [],
+      "input_tokens": 7533,
+      "output_tokens": 403
+    }
+  ],
+  "script": {
+    "focus": "MyPanera rewards program for new members",
+    "scenes": [
+      {
+        "seconds": 3,
+        "image_id": "image:panera/home/001.jpg",
+        "on_screen_text": "Every bite brings you closer to FREE",
+        "voiceover": "Every bite brings you closer to free.",
+        "claims": [
+          {
+            "text": "Every bite brings you closer to FREE Panera rewards.",
+            "source": "passage:panera/home/2"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:panera/home/002.png",
+        "on_screen_text": "10 points per dollar spent",
+        "voiceover": "Earn 10 points per dollar you spend.",
+        "claims": [
+          {
+            "text": "Earn 10 points for every $1 you spend in MyPanera.",
+            "source": "passage:panera/home/2"
+          }
+        ]
+      },
+      {
+        "seconds": 5,
+        "image_id": "image:panera/home/004.png",
+        "on_screen_text": "500 bonus points, valid 14 days",
+        "voiceover": "First treat is on us: 500 bonus points.",
+        "claims": [
+          {
+            "text": "Get 500 bonus points with your first MyPanera purchase, offer valid for 14 days.",
+            "source": "passage:panera/home/2"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": null,
+        "on_screen_text": "Members-only perks and surprises await",
+        "voiceover": "Members get perks, offers, savings, and surprises.",
+        "claims": [
+          {
+            "text": "Enjoy members-only perks, offers, savings, and surprises.",
+            "source": "passage:panera/home/2"
+          }
+        ]
+      }
+    ],
+    "cta": "Join MyPanera today."
+  }
+}

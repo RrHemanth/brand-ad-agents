@@ -1,0 +1,115 @@
+{
+  "id": "cocacola",
+  "system": "graph",
+  "mode": "brief",
+  "query": "promote the year-long supply of favorite drinks sweepstakes",
+  "passages": [
+    [
+      "passage:cocacola/page_3/0",
+      "A Full Year of Favorites Could Be Yours Enter today for a chance to win 24* of your favorite Coca-Cola drinks a month for an entire year. From vitaminwater to Sprite, and so much more, a year supply could be yours. Enter Now"
+    ],
+    [
+      "passage:cocacola/page_2/4",
+      "A Full Year of Favorites Could Be Yours Enter today for a chance to win 24 (or equivalent) of your favorite Coca‑Cola drinks a month for an entire year. From vitaminwater to Sprite, and so much more, a year supply could be yours."
+    ],
+    [
+      "passage:cocacola/home/6",
+      "A Full Year of Favorites Could Be Yours Enter today for a chance to win 24 (or equivalent) of your favorite Coca‑Cola drinks a month for an entire year. From vitaminwater to Sprite, and so much more, a year supply could be yours. View all Offerings"
+    ],
+    [
+      "passage:cocacola/page_2/0",
+      "Discover Coca‑Cola® Sweepstakes, Offerings, and Promotions Welcome to your one-stop shop for promotions, sweepstakes, and fun across all your favorite Coca‑Cola brands."
+    ],
+    [
+      "passage:cocacola/home/8",
+      "Fan Work Is Thirsty Work Quench it with Coca‑Cola, all year long. Our Football Hub is your home for team pride, rivalries, and weekly prize drops. Keep your passion refreshed with an ice-cold Coca‑Cola."
+    ],
+    [
+      "passage:cocacola/home/5",
+      "The 2027 Coca‑Cola® DAYTONA 500® Flyaway Sweepstakes Enter for your chance to win a NASCAR® VIP Raceday Experience that will get your heart racing. Enter Now"
+    ],
+    [
+      "passage:cocacola/page_2/3",
+      "The 2027 Coca‑Cola® DAYTONA 500® Flyaway Sweepstakes Enter for your chance to win a NASCAR® VIP Raceday Experience that will get your heart racing. Enter Now"
+    ],
+    [
+      "passage:cocacola/page_3/1",
+      "*Awarded as 24 drinks per month (or the equivalent) for 12 months. NO PURCHASE NECESSARY. Void where prohibited. Open to legal residents of the 50 U.S. & D.C., who are 18 years or older. Ends at 11:59 PM ET on 3/31/27, with 8 entry periods. For Official Rules, click here. Sponsor: The Coca‑Cola Company."
+    ]
+  ],
+  "errors": [],
+  "attempts": 1,
+  "revisions": 0,
+  "unresolved_feedback": [],
+  "input_tokens": 14106,
+  "output_tokens": 4209,
+  "history": [
+    {
+      "step": "write",
+      "revision": false,
+      "rule_errors": [],
+      "input_tokens": 8341,
+      "output_tokens": 3690,
+      "attempts": 2
+    },
+    {
+      "step": "critique",
+      "words": 28,
+      "unsupported": [],
+      "missing": [],
+      "feedback": [],
+      "input_tokens": 5765,
+      "output_tokens": 519
+    }
+  ],
+  "script": {
+    "focus": "Coca-Cola year-long supply of favorite drinks sweepstakes",
+    "scenes": [
+      {
+        "seconds": 4,
+        "image_id": "image:cocacola/home/006.png",
+        "on_screen_text": "A Full Year of Favorites",
+        "voiceover": "A full year of favorites could be yours.",
+        "claims": [
+          {
+            "text": "A full year of favorite Coca-Cola drinks could be yours.",
+            "source": "passage:cocacola/home/6"
+          }
+        ]
+      },
+      {
+        "seconds": 7,
+        "image_id": "image:cocacola/home/005.png",
+        "on_screen_text": "Win 24 drinks a month for 12 months",
+        "voiceover": "Win 24 favorite Coca-Cola drinks a month for 12 months, from vitaminwater to Sprite.",
+        "claims": [
+          {
+            "text": "The prize is 24 drinks per month (or the equivalent) for 12 months.",
+            "source": "passage:cocacola/page_3/1"
+          },
+          {
+            "text": "Favorite Coca-Cola drinks include vitaminwater and Sprite.",
+            "source": "passage:cocacola/page_3/0"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:cocacola/home/001.png",
+        "on_screen_text": "Ends March 31, 2027",
+        "voiceover": "Enter today before March 31, 2027.",
+        "claims": [
+          {
+            "text": "Enter today for a chance to win.",
+            "source": "passage:cocacola/page_3/0"
+          },
+          {
+            "text": "The sweepstakes ends at 11:59 PM ET on March 31, 2027.",
+            "source": "passage:cocacola/page_3/1"
+          }
+        ]
+      }
+    ],
+    "cta": "Enter now at Coca-Cola."
+  }
+}

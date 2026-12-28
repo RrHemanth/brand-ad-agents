@@ -19,7 +19,7 @@ def mean(xs):
 
 print(f"{'system':<10}{'ads':>5}{'1st-try ok':>12}{'rule errs':>10}{'claims/ad':>11}{'unsupported':>13}"
       f"{'faithful ads':>14}{'cover exact':>13}{'cover judged':>14}{'bad quotes':>12}")
-for system in ("grounded", "baseline"):
+for system in ("graph", "grounded", "baseline"):
     recs = [json.loads(p.read_text()) for p in sorted((scripts / system).glob("*.json"))]
     judg = [json.loads(p.read_text()) for p in sorted((judged / system).glob("*.json"))]
     cov = [json.loads(p.read_text()) for p in sorted((covered_dir / system).glob("*.json"))]

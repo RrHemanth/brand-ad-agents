@@ -1,0 +1,34 @@
+{
+  "id": "apple",
+  "system": "graph",
+  "mode": "nobrief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 6322,
+  "output_tokens": 299,
+  "claims": [
+    {
+      "claim": "Apple has the most powerful iPhone lineup ever",
+      "verdict": "supported",
+      "evidence": "Meet the most powerful iPhone lineup ever.",
+      "quote_found": true
+    },
+    {
+      "claim": "Get 3 months of Apple One free",
+      "verdict": "supported",
+      "evidence": "Get 3 months of Apple One free with any new iPhone, iPad, or Mac.",
+      "quote_found": true
+    },
+    {
+      "claim": "The Apple One offer applies with any new iPhone, iPad, or Mac",
+      "verdict": "supported",
+      "evidence": "Get 3 months of Apple One free with any new iPhone, iPad, or Mac.",
+      "quote_found": true
+    },
+    {
+      "claim": "You can shop iPhone / learn more about the lineup at Apple",
+      "verdict": "supported",
+      "evidence": "Learn more\nShop iPhone",
+      "quote_found": true
+    }
+  ]
+}
