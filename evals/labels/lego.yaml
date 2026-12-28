@@ -1,0 +1,27 @@
+id: lego
+snapshot_date: '2026-12-28'
+summary: Official online shop for LEGO building sets, gifts, display sets and merchandise,
+  with a loyalty program and gift cards.
+slogan: null
+colors:
+- '#FFD502'
+- '#005AD2'
+- '#FFFFFF'
+tone:
+- playful
+- creative
+- friendly
+- inspiring
+products:
+- Game Boy™
+- 'Dragon Ball: Shenron & Goku'
+- PlayStation™
+- Santa's Holiday Sleigh Adventure
+- Woodland Mushrooms
+homepage_feature: 'Sale event: creative LEGO sets on sale that make great gifts for
+  every age and interest'
+brief: promote the LEGO loyalty program and its member benefits
+brief_should_mention:
+- Become a member
+- Member-only rewards
+- Loyalty Points

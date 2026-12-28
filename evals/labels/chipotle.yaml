@@ -1,0 +1,26 @@
+id: chipotle
+snapshot_date: '2026-12-28'
+summary: Fast-casual Mexican restaurant chain selling burritos, bowls, tacos and quesadillas,
+  with catering, group orders, gift cards and a rewards program
+slogan: null
+colors:
+- '#451400'
+- '#AD2118'
+- '#F7F2ED'
+tone:
+- bold
+- friendly
+- straightforward
+products:
+- Smoked Serrano Steak Burrito Bowl
+- Smoked Serrano Steak Quesadilla
+- Smoked Brisket Burrito Bowl
+- FAMILY MEALS
+- HIGH PROTEIN MENU
+homepage_feature: $0 delivery fee promotion with code NEWYEAR on entrées and Family
+  Meals
+brief: promote Chipotle Rewards and the free food members can earn
+brief_should_mention:
+- Free Chips & Guac at sign up
+- 10 points per $1 spent
+- POINTS DON'T EXPIRE

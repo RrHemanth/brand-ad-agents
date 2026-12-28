@@ -1,0 +1,27 @@
+id: apple
+snapshot_date: '2026-12-28'
+summary: Consumer technology company selling iPhone, Mac, iPad, Watch, AirPods and
+  home devices, plus accessories, services, refurbished products and carrier deals
+slogan: null
+colors:
+- '#F5F5F7'
+- '#1D1D1F'
+- '#0071E3'
+tone:
+- sleek
+- minimal
+- confident
+- friendly
+products:
+- iPhone
+- Apple HomeView
+- Apple Watch Series 12
+- AirPods Pro 3
+- MacBook Neo
+- Apple Card
+homepage_feature: iPhone lineup ("Meet the most powerful iPhone lineup ever.")
+brief: promote saving on Apple devices through refurbished products and trade-in credit
+brief_should_mention:
+- Designed for an encore.
+- savings up to 15%
+- Save with Apple Trade In.

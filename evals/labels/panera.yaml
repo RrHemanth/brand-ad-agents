@@ -1,0 +1,28 @@
+id: panera
+snapshot_date: '2026-12-28'
+summary: Bakery-café chain selling breakfast sandwiches, bagels, coffee drinks, soups,
+  pastries and cookies, with a rewards program, catering and gift cards
+slogan: null
+colors:
+- '#576C1D'
+- '#E0EB60'
+- '#F5F3E6'
+tone:
+- warm
+- friendly
+- playful
+- inviting
+products:
+- Wake-Up BLT Asiago Everything Bagel Stack
+- Chipotle Chicken Egg & Avo
+- Island Mango Energy Refresher
+- Pistachio White Chocolate Mocha Latte
+- Peppermint White Chocolate Mocha Latte
+- You Pick Two®
+homepage_feature: Wake-Up BLT Asiago Everything Bagel Stack breakfast sandwich ("From
+  ZZZ to mmm")
+brief: promote the MyPanera rewards program to new members
+brief_should_mention:
+- Earn 10 points for every $1 you spend
+- First Treat is on Us!
+- Get 500 bonus points with your first purchase
