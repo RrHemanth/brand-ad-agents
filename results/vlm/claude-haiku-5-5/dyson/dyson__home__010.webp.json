@@ -1,0 +1,13 @@
+{
+  "id": "image:dyson/home/010.webp",
+  "brand": "dyson",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1702,
+  "output_tokens": 1323,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [
+    "Dyson Purifier Big + Quiet Formaldehyde BP04 (Prussian Blue/Gold)"
+  ],
+  "description": "Three Dyson products are shown side by side against a light grey background: a yellow and purple vacuum head on the left, a copper and black styling barrel in the centre, and a Prussian blue and gold bladeless purifier on the right."
+}
