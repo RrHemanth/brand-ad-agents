@@ -28,3 +28,9 @@ def test_wer_ignores_number_formats_accents_and_hyphens():
 def test_lexicon_replaces_whole_words_only():
     assert apply_lexicon("Classic Jr. Frosty at IKEA") == "Classic Junior Frosty at eye KEE uh"
     assert apply_lexicon("BLTX") == "BLTX"
+
+from brandads.audio import word_overlap
+
+def test_cta_overlap():
+    assert word_overlap("Shop Winter Running Picks today.", "Shop Winter Running Picks at Nike") > 0.5
+    assert word_overlap("Order on the app", "Holiday treats are back") < 0.5

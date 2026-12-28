@@ -2,23 +2,30 @@ import math
 import subprocess
 import wave
 from pathlib import Path
+from brandads.music import make_music
 
 import imageio_ffmpeg
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-from brandads.timing import END_CARD_S, TOTAL_S
+from brandads.timing import TOTAL_S
 
 W, H, FPS = 1920, 1080, 30
-LEAD_S = 0.15  # tiny pause before each line starts
-FONT_PATHS = ["/System/Library/Fonts/Supplemental/Arial Bold.ttf", "/Library/Fonts/Arial Bold.ttf"]
+LEAD_S = 0.15          # tiny pause before each line starts
+TEXT_IN_S = 0.35       # text fade + slide-in duration
+TEXT_SLIDE_PX = 30
+FONT_DIRS = [Path("/System/Library/Fonts/Supplemental"), Path("/Library/Fonts"), Path("/System/Library/Fonts")]
+FALLBACK_FONT = "Arial Bold.ttf"
 SIZES = {"m": 64, "l": 88, "xl": 120}
 
 
-def font(size: int):
-    for p in FONT_PATHS:
-        if Path(p).exists():
-            return ImageFont.truetype(p, size)
+def font(name: str | None, size: int):
+    for candidate in [name, FALLBACK_FONT]:
+        if not candidate:
+            continue
+        for d in FONT_DIRS:
+            if (d / candidate).exists():
+                return ImageFont.truetype(str(d / candidate), size)
     return ImageFont.load_default(size)
 
 
@@ -64,7 +71,7 @@ def text_overlay(text: str, template: dict, fg, panel: bool, size: str | None = 
         return ov
     if template["text_case"] == "upper":
         text = text.upper()
-    f = font(SIZES[size or template["text_size"]])
+    f = font(template.get("font"), SIZES[size or template["text_size"]])
     lines = wrap(text, f, W * 0.8)
     line_h = f.size * 1.15
     block_h = line_h * len(lines)
@@ -78,6 +85,18 @@ def text_overlay(text: str, template: dict, fg, panel: bool, size: str | None = 
     for i, line in enumerate(lines):
         d.text((W / 2, y0 + i * line_h), line, font=f, fill=fg, anchor="ma")
     return ov
+
+
+def animate_in(ov: Image.Image, k: int) -> Image.Image:
+    """Fade the overlay in while sliding it up, over the first TEXT_IN_S seconds of a scene."""
+    n = max(round(TEXT_IN_S * FPS), 1)
+    if k >= n:
+        return ov
+    p = (k + 1) / n
+    p = 1 - (1 - p) ** 3  # ease-out
+    shifted = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    shifted.paste(ov, (0, int(TEXT_SLIDE_PX * (1 - p))))
+    return Image.blend(Image.new("RGBA", (W, H), (0, 0, 0, 0)), shifted, p)
 
 
 def motion(kind: str, t: float) -> tuple[float, float]:
@@ -100,7 +119,7 @@ def cover(img: Image.Image, w: int, h: int) -> Image.Image:
 
 def scene_frames(image_path: str | None, text: str, n: int, template: dict, bg):
     if image_path:
-        base = cover(Image.open(image_path).convert("RGB"), int(W * 1.2), int(H * 1.2))
+        base = cover(Image.open(image_path).convert("RGBA").convert("RGB"), int(W * 1.2), int(H * 1.2))
         ov = text_overlay(text, template, (255, 255, 255), panel=True)
         for k in range(n):
             z, dx = motion(template["motion"], k / max(n - 1, 1))
@@ -108,41 +127,63 @@ def scene_frames(image_path: str | None, text: str, n: int, template: dict, bg):
             cx = min(max(base.width / 2 + dx * base.width, cw / 2), base.width - cw / 2)
             cy = base.height / 2
             frame = base.resize((W, H), Image.BILINEAR, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
-            yield Image.alpha_composite(frame.convert("RGBA"), ov).convert("RGB")
+            yield Image.alpha_composite(frame.convert("RGBA"), animate_in(ov, k)).convert("RGB")
     else:
         ov = text_overlay(text, template, contrast_text(bg), panel=False)
-        frame = Image.alpha_composite(Image.new("RGBA", (W, H), bg + (255,)), ov).convert("RGB")
-        for _ in range(n):
-            yield frame
+        plain = Image.new("RGBA", (W, H), bg + (255,))
+        for k in range(n):
+            yield Image.alpha_composite(plain, animate_in(ov, k)).convert("RGB")
 
 
 def end_card(cta: str, brand_name: str, template: dict, colors: list[str], n: int):
     bg = hex_rgb(colors[0]) if colors else (30, 30, 30)
     fg = contrast_text(bg)
-    card = Image.new("RGBA", (W, H), bg + (255,))
-    card = Image.alpha_composite(card, text_overlay(cta, {**template, "text_position": "center"}, fg, False))
-    card = Image.alpha_composite(card, text_overlay(brand_name, {**template, "text_position": "center",
-                                                                   "text_case": "none"}, fg, False, "m", 220))
-    frame = card.convert("RGB")
-    for _ in range(n):
-        yield frame
+    plain = Image.new("RGBA", (W, H), bg + (255,))
+    ov = Image.alpha_composite(text_overlay(cta, {**template, "text_position": "center"}, fg, False),
+                               text_overlay(brand_name, {**template, "text_position": "center", "text_case": "none"},
+                                            fg, False, "m", 220))
+    for k in range(n):
+        yield Image.alpha_composite(plain, animate_in(ov, k)).convert("RGB")
 
 
-def build_audio(wavs: list[str], durations: list[float], out: Path, peak_db: float = -1.0) -> Path:
-    with wave.open(wavs[0]) as w:
+def _read_wav(path: str) -> np.ndarray:
+    with wave.open(path) as w:
+        return np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32)
+
+
+def build_audio(timing: dict, out: Path, template_id: str, peak_db: float = -1.0,
+                music_level: float = 0.18, end_music_level: float = 0.35) -> Path:
+    with wave.open(timing["wavs"][0]) as w:
         rate = w.getframerate()
-    track = np.zeros(int(TOTAL_S * rate), dtype=np.float32)
+    n = int(TOTAL_S * rate)
+    voice = np.zeros(n, dtype=np.float32)
+
+    def place(x: np.ndarray, at: float) -> None:
+        start = int(at * rate)
+        end = min(start + len(x), n)
+        voice[start:end] += x[: end - start]
+
     t = 0.0
-    for path, d in zip(wavs, durations):
-        with wave.open(path) as w:
-            x = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32)
-        start = int((t + LEAD_S) * rate)
-        end = min(start + len(x), len(track))
-        track[start:end] = x[: end - start]
+    for path, d in zip(timing["wavs"], timing["durations"]):
+        place(_read_wav(path), t + LEAD_S)
         t += d
-    peak = np.abs(track).max()
-    if peak > 0:
-        track *= (32767 * 10 ** (peak_db / 20)) / peak  # normalize to -1 dB: no clipping
+    end_card_start = t
+    if timing.get("cta_wav"):
+        place(_read_wav(timing["cta_wav"]), t + LEAD_S)
+
+    voice /= np.abs(voice).max() + 1e-9
+    # ducking: music drops while the narrator speaks (smoothed voice loudness over ~0.2 s)
+    win = int(0.2 * rate)
+    loudness = np.convolve(np.abs(voice), np.ones(win) / win, mode="same")
+    speaking = np.clip(loudness / (loudness.max() + 1e-9) * 4, 0, 1)
+    level = np.full(n, music_level, dtype=np.float32)
+    level[int(end_card_start * rate):] = end_music_level
+    music = make_music(template_id, TOTAL_S, rate)[:n] * level * (1 - 0.5 * speaking)
+
+    fade = int(0.8 * rate)  # fade the music out over the last 0.8 s
+    music[-fade:] *= np.linspace(1, 0, fade)
+    track = voice + music
+    track *= (32767 * 10 ** (peak_db / 20)) / (np.abs(track).max() + 1e-9)
     with wave.open(str(out), "wb") as w:
         w.setnchannels(1)
         w.setsampwidth(2)
@@ -154,7 +195,7 @@ def build_audio(wavs: list[str], durations: list[float], out: Path, peak_db: flo
 def render(script: dict, timing: dict, image_paths: dict, template: dict, colors: list[str],
            brand_name: str, out: Path) -> Path:
     out.parent.mkdir(parents=True, exist_ok=True)
-    audio = build_audio(timing["wavs"], timing["durations"], out.with_suffix(".wav"))
+    audio = build_audio(timing, out.with_suffix(".wav"), template["id"])
 
     ffmpeg = imageio_ffmpeg.get_ffmpeg_exe()
     cmd = [ffmpeg, "-y", "-loglevel", "error",

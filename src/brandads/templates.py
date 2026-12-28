@@ -62,3 +62,23 @@ def dedupe_picks(scene_texts: list[str], picks: list[str | None], images: list[t
         unused.pop(best)
         vecs = np.delete(vecs, best, axis=0)
     return out
+
+def fill_text_scenes(scene_texts: list[str], picks: list[str | None], images: list[tuple[str, str]],
+                     min_images: int = 8) -> list[str | None]:
+    """Give text-only scenes the most relevant unused image, if the brand has enough images."""
+    if len(images) < min_images or None not in picks:
+        return picks
+    unused = [(i, d) for i, d in images if i not in set(picks)]
+    if not unused:
+        return picks
+    vecs = embedder().encode([d for _, d in unused], normalize_embeddings=True)
+    out = []
+    for text, pick in zip(scene_texts, picks):
+        if pick is not None or not unused:
+            out.append(pick)
+            continue
+        q = embedder().encode([text], normalize_embeddings=True)[0]
+        best = int((vecs @ q).argmax())
+        out.append(unused.pop(best)[0])
+        vecs = np.delete(vecs, best, axis=0)
+    return out

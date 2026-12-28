@@ -1,8 +1,12 @@
 TOTAL_S = 15.0
 END_CARD_S = 2.0      # minimum length of the closing card with the CTA
 PAD_S = 0.35          # gap after each line
-MAX_EXTRA_S = 0.4     # most spare time added to any one scene; the rest goes to the end card
+MAX_EXTRA_S = 0.8     # most spare time added to any one scene; the rest goes to the end card
 MAX_SPEED = 1.25
+
+
+def end_card_seconds(cta_s: float) -> float:
+    return max(END_CARD_S, cta_s + 0.6)
 
 
 def required_speed(voice_secs: list[float], total: float = TOTAL_S, end_card: float = END_CARD_S,
