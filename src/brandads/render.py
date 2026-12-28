@@ -14,13 +14,13 @@ W, H, FPS = 1920, 1080, 30
 LEAD_S = 0.15          # tiny pause before each line starts
 TEXT_IN_S = 0.35       # text fade + slide-in duration
 TEXT_SLIDE_PX = 30
-FONT_DIRS = [Path("/System/Library/Fonts/Supplemental"), Path("/Library/Fonts"), Path("/System/Library/Fonts")]
+FONT_DIRS = [Path("/System/Library/Fonts/Supplemental"), Path("/Library/Fonts"), Path("/System/Library/Fonts"), Path("/usr/share/fonts/truetype/dejavu")]
 FALLBACK_FONT = "Arial Bold.ttf"
 SIZES = {"m": 64, "l": 88, "xl": 120}
 
 
 def font(name: str | None, size: int):
-    for candidate in [name, FALLBACK_FONT]:
+    for candidate in [name, FALLBACK_FONT, "DejaVuSans-Bold.ttf"]:
         if not candidate:
             continue
         for d in FONT_DIRS:

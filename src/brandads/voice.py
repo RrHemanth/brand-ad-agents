@@ -1,3 +1,4 @@
+import os
 import re
 import subprocess
 import wave
@@ -5,7 +6,7 @@ from pathlib import Path
 
 import yaml
 
-VOICE_PATH = Path("data/voices/en_US-lessac-medium.onnx")
+VOICE_PATH = Path(os.environ.get("PIPER_VOICE", "data/voices/en_US-lessac-medium.onnx"))
 LEXICON = yaml.safe_load((Path(__file__).parent / "pronunciations.yaml").read_text())
 
 _voice = None
