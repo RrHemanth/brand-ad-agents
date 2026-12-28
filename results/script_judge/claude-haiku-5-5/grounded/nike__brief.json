@@ -1,0 +1,58 @@
+{
+  "id": "nike",
+  "system": "grounded",
+  "mode": "brief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 9270,
+  "output_tokens": 514,
+  "claims": [
+    {
+      "claim": "Jordan has a \"Top Picks\" selection available to shop",
+      "verdict": "supported",
+      "evidence": "Top Picks from Jordan",
+      "quote_found": true
+    },
+    {
+      "claim": "Air Jordan 4 Pink Thunder is available",
+      "verdict": "supported",
+      "evidence": "Air Jordan 4 “Pink Thunder”",
+      "quote_found": true
+    },
+    {
+      "claim": "Air Jordan 1 Retro High OG Metal is available",
+      "verdict": "supported",
+      "evidence": "Air Jordan 1 Retro High OG “Metal”",
+      "quote_found": true
+    },
+    {
+      "claim": "Air Jordan 10 Retro Sacramento is available",
+      "verdict": "supported",
+      "evidence": "Air Jordan 10 Retro “Sacramento”",
+      "quote_found": true
+    },
+    {
+      "claim": "Air Jordan 41 Amethyst is available",
+      "verdict": "supported",
+      "evidence": "Air Jordan 41 \"Amethyst\"",
+      "quote_found": true
+    },
+    {
+      "claim": "Tatum 5 Snow Fight is available",
+      "verdict": "supported",
+      "evidence": "Tatum 5 \"Snow Fight\"",
+      "quote_found": true
+    },
+    {
+      "claim": "The ad presents five more picks beyond the first two (total of five named picks after the first scene's two, i.e., a list of five)",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
+    },
+    {
+      "claim": "The products can be shopped via a \"Shop Top Picks from Jordan\" call to action",
+      "verdict": "supported",
+      "evidence": "Top Picks from Jordan",
+      "quote_found": true
+    }
+  ]
+}

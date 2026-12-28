@@ -1,0 +1,43 @@
+{
+  "id": "apple",
+  "system": "baseline",
+  "mode": "nobrief",
+  "query": "Promotes the iPhone lineup with the headline \"Meet the most powerful iPhone lineup ever.\", plus Learn more and Shop iPhone buttons.",
+  "passages": [],
+  "errors": [],
+  "input_tokens": 6945,
+  "output_tokens": 1906,
+  "attempts": 2,
+  "script": {
+    "focus": "Apple iPhone lineup: \"Meet the most powerful iPhone lineup ever.\" with Learn more and Shop iPhone buttons",
+    "scenes": [
+      {
+        "seconds": 5,
+        "image_id": "image:apple/page_1/006.jpg",
+        "on_screen_text": "The most powerful iPhone lineup ever",
+        "voiceover": "Meet the most powerful iPhone lineup ever.",
+        "claims": [
+          {
+            "text": "Apple's iPhone lineup is the most powerful iPhone lineup ever.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 5,
+        "image_id": "image:apple/page_1/002.jpg",
+        "on_screen_text": "Designed around the way you live",
+        "voiceover": "Power, design, and everyday ease, all in one iPhone lineup.",
+        "claims": []
+      },
+      {
+        "seconds": 5,
+        "image_id": null,
+        "on_screen_text": "Learn more or shop iPhone today",
+        "voiceover": "Explore the lineup today, and find the iPhone that's right for you.",
+        "claims": []
+      }
+    ],
+    "cta": "Learn more or shop iPhone."
+  }
+}

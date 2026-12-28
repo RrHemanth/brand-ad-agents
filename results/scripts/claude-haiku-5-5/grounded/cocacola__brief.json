@@ -1,0 +1,90 @@
+{
+  "id": "cocacola",
+  "system": "grounded",
+  "mode": "brief",
+  "query": "promote the year-long supply of favorite drinks sweepstakes",
+  "passages": [
+    [
+      "passage:cocacola/page_3/0",
+      "A Full Year of Favorites Could Be Yours Enter today for a chance to win 24* of your favorite Coca-Cola drinks a month for an entire year. From vitaminwater to Sprite, and so much more, a year supply could be yours. Enter Now"
+    ],
+    [
+      "passage:cocacola/page_2/4",
+      "A Full Year of Favorites Could Be Yours Enter today for a chance to win 24 (or equivalent) of your favorite Coca‑Cola drinks a month for an entire year. From vitaminwater to Sprite, and so much more, a year supply could be yours."
+    ],
+    [
+      "passage:cocacola/home/6",
+      "A Full Year of Favorites Could Be Yours Enter today for a chance to win 24 (or equivalent) of your favorite Coca‑Cola drinks a month for an entire year. From vitaminwater to Sprite, and so much more, a year supply could be yours. View all Offerings"
+    ],
+    [
+      "passage:cocacola/page_2/0",
+      "Discover Coca‑Cola® Sweepstakes, Offerings, and Promotions Welcome to your one-stop shop for promotions, sweepstakes, and fun across all your favorite Coca‑Cola brands."
+    ],
+    [
+      "passage:cocacola/home/8",
+      "Fan Work Is Thirsty Work Quench it with Coca‑Cola, all year long. Our Football Hub is your home for team pride, rivalries, and weekly prize drops. Keep your passion refreshed with an ice-cold Coca‑Cola."
+    ],
+    [
+      "passage:cocacola/home/5",
+      "The 2027 Coca‑Cola® DAYTONA 500® Flyaway Sweepstakes Enter for your chance to win a NASCAR® VIP Raceday Experience that will get your heart racing. Enter Now"
+    ],
+    [
+      "passage:cocacola/page_2/3",
+      "The 2027 Coca‑Cola® DAYTONA 500® Flyaway Sweepstakes Enter for your chance to win a NASCAR® VIP Raceday Experience that will get your heart racing. Enter Now"
+    ],
+    [
+      "passage:cocacola/page_3/1",
+      "*Awarded as 24 drinks per month (or the equivalent) for 12 months. NO PURCHASE NECESSARY. Void where prohibited. Open to legal residents of the 50 U.S. & D.C., who are 18 years or older. Ends at 11:59 PM ET on 3/31/27, with 8 entry periods. For Official Rules, click here. Sponsor: The Coca‑Cola Company."
+    ]
+  ],
+  "errors": [],
+  "input_tokens": 6755,
+  "output_tokens": 2855,
+  "attempts": 2,
+  "script": {
+    "focus": "The year-long supply of favorite drinks sweepstakes: a chance to win 24 Coca-Cola drinks a month for a year",
+    "scenes": [
+      {
+        "seconds": 4,
+        "image_id": "image:cocacola/home/005.png",
+        "on_screen_text": "Win a full year of favorites",
+        "voiceover": "Feeling thirsty for a win? Enter for a chance at a full year of favorites.",
+        "claims": [
+          {
+            "text": "Chance to win 24 (or equivalent) of your favorite Coca-Cola drinks a month for an entire year.",
+            "source": "passage:cocacola/home/6"
+          }
+        ]
+      },
+      {
+        "seconds": 5,
+        "image_id": "image:cocacola/home/002.png",
+        "on_screen_text": "From vitaminwater to Sprite, and so much more",
+        "voiceover": "From vitaminwater to Sprite, keep your favorites flowing all year.",
+        "claims": [
+          {
+            "text": "The sweepstakes prize features favorites from vitaminwater to Sprite, and so much more.",
+            "source": "passage:cocacola/home/6"
+          }
+        ]
+      },
+      {
+        "seconds": 6,
+        "image_id": "image:cocacola/home/001.png",
+        "on_screen_text": "No purchase necessary. Ends 3/31/27.",
+        "voiceover": "Enter today. No purchase necessary. Ends March 31, 2027.",
+        "claims": [
+          {
+            "text": "NO PURCHASE NECESSARY.",
+            "source": "passage:cocacola/page_3/1"
+          },
+          {
+            "text": "The sweepstakes ends at 11:59 PM ET on 3/31/27.",
+            "source": "passage:cocacola/page_3/1"
+          }
+        ]
+      }
+    ],
+    "cta": "Enter the sweepstakes today."
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "krispykreme",
+  "system": "grounded",
+  "mode": "nobrief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 5293,
+  "output_tokens": 762,
+  "claims": [
+    {
+      "claim": "Krispy Kreme offers Holiday Doughnuts to explore",
+      "verdict": "supported",
+      "evidence": "Explore our Holiday Doughnuts",
+      "quote_found": true
+    },
+    {
+      "claim": "There are four festive doughnuts to choose from in the holiday lineup",
+      "verdict": "supported",
+      "evidence": "ORIGINAL GLAZED DOUGHNUT\nCARAMEL TOFFEE CHEESECAKE DOUGHNUT\nSUGAR COOKIE DOUGHNUT\nHOT COCOA DOUGHNUT",
+      "quote_found": true
+    },
+    {
+      "claim": "The holiday lineup includes the Original Glazed doughnut",
+      "verdict": "supported",
+      "evidence": "ORIGINAL GLAZED DOUGHNUT",
+      "quote_found": true
+    },
+    {
+      "claim": "The holiday lineup includes a Caramel Toffee Cheesecake doughnut",
+      "verdict": "supported",
+      "evidence": "Caramel Toffee Cheesecake Doughnut",
+      "quote_found": true
+    },
+    {
+      "claim": "The holiday lineup includes a Sugar Cookie doughnut",
+      "verdict": "supported",
+      "evidence": "SUGAR COOKIE DOUGHNUT",
+      "quote_found": true
+    },
+    {
+      "claim": "The holiday lineup includes a Hot Cocoa doughnut",
+      "verdict": "supported",
+      "evidence": "HOT COCOA DOUGHNUT",
+      "quote_found": true
+    },
+    {
+      "claim": "There is a new Sugar Cookie Latte",
+      "verdict": "supported",
+      "evidence": "TRY THE NEW SUGAR COOKIE LATTE",
+      "quote_found": true
+    },
+    {
+      "claim": "The Sugar Cookie Latte is available hot, iced or frozen",
+      "verdict": "supported",
+      "evidence": "Enjoy it hot, iced or frozen with your favorite holiday doughnut.",
+      "quote_found": true
+    },
+    {
+      "claim": "The holiday offering is available from Nov 3, 2026 to Jan 4, 2027",
+      "verdict": "supported",
+      "evidence": "Available November 3, 2026 through January 4, 2027 at participating shops.",
+      "quote_found": true
+    },
+    {
+      "claim": "Available at participating shops",
+      "verdict": "supported",
+      "evidence": "Available November 3, 2026 through January 4, 2027 at participating shops.",
+      "quote_found": true
+    }
+  ]
+}

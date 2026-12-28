@@ -1,0 +1,102 @@
+{
+  "id": "chickfila",
+  "system": "grounded",
+  "mode": "brief",
+  "query": "promote the limited-time peppermint drinks and treats",
+  "passages": [
+    [
+      "passage:chickfila/page_1/9",
+      "So minty ways to holiday ’Tis the season for all things peppermint. Our peppermint treats and sips are back. Enjoy them for a limited time at participating restaurants while supplies last."
+    ],
+    [
+      "passage:chickfila/page_1/10",
+      "The Peppermint seasonal beverages are available at participating U.S. restaurants from November 16, 2026, through January 2, 2027, while supplies last. What are the Peppermint beverages and treats? The Peppermint Chip Milkshake is made with Chick-fil-A® Icedream® dessert and features chips of peppermint bark and is topped off with whipped cream and a cherry, except when served via delivery. The Peppermint Cream Cold Brew is made with a custom blend of cold-brewed coffee with our sweet cream blend and peppermint syrup and served over ice. The Peppermint Iced Coffee is made with a custom blend of cold-brewed coffee and 2% milk, sweetened with pure cane syrup and peppermint syrup and served over ice. The Peppermint Chip Frosted Coffee is a hand-spun treat that combines a custom blend of cold-brewed coffee, peppermint syrup, and our signature Icedream® dessert with peppermint bark chips. How can I try the Peppermint Chip Milkshake and holiday seasonal beverages and treats? The Peppermint Chip Milkshake, Peppermint Cream Cold Brew, Peppermint Iced Coffee and the Peppermint Chip Frosted Coffee will be available for dine-in, pickup and delivery on the Chick-fil-A® App or online. Unfortunately, these items cannot be catered. So minty ways to holiday ’Tis the season for all things peppermint. Our peppermint treats and sips are back. Enjoy them for a limited time at participating restaurants while supplies last. Order now Visit FAQ"
+    ],
+    [
+      "passage:chickfila/page_1/5",
+      "Frequently asked questions When and where are the Peppermint Chip Milkshake and holiday seasonal beverages and treats available? The Peppermint seasonal beverages are available at participating U.S. restaurants from November 16, 2026, through January 2, 2027, while supplies last."
+    ],
+    [
+      "passage:chickfila/home/2",
+      "Peppermint sips Minty season is so back, and it brought a cool new brew. Sip on a Peppermint Cream Cold Brew, Peppermint Chip Milkshake, Peppermint Iced Coffee and Peppermint Chip Frosted Coffee for a limited time. View products Making tables bright"
+    ],
+    [
+      "passage:chickfila/page_1/8",
+      "How can I try the Peppermint Chip Milkshake and holiday seasonal beverages and treats? The Peppermint Chip Milkshake, Peppermint Cream Cold Brew, Peppermint Iced Coffee and the Peppermint Chip Frosted Coffee will be available for dine-in, pickup and delivery on the Chick-fil-A® App or online. Unfortunately, these items cannot be catered."
+    ],
+    [
+      "passage:chickfila/page_1/2",
+      "Peppermint Cream Cold Brew Try this brew way to peppermint: Custom cold-brewed coffee, a sweet cream blend, seasonal peppermint syrup and served over ice. Merry and minty for a limited time."
+    ],
+    [
+      "passage:chickfila/page_1/1",
+      "Peppermint Chip Milkshake The most festive milkshake of the season is here. Made with real peppermint bark and topped with a cherry. Here for a limited time. Order now"
+    ],
+    [
+      "passage:chickfila/page_1/4",
+      "Peppermint Iced Coffee Craving cold-brewed coffee with a minty, merry twist? Order a Peppermint Iced Coffee, available for a limited time. Delivery when you need it Start a delivery order Pick up what you want, when you want Start a pickup order Restaurant locator Find a restaurant"
+    ]
+  ],
+  "errors": [],
+  "input_tokens": 11974,
+  "output_tokens": 4163,
+  "attempts": 2,
+  "script": {
+    "focus": "Limited-time Peppermint Chip Milkshake, Peppermint Iced Coffee, Peppermint Cream Cold Brew, and Peppermint Chip Frosted Coffee at Chick-fil-A",
+    "scenes": [
+      {
+        "seconds": 4,
+        "image_id": "image:chickfila/page_1/006.jpg",
+        "on_screen_text": "Festive peppermint, now for a limited time",
+        "voiceover": "Peppermint sips and treats are back.",
+        "claims": [
+          {
+            "text": "Peppermint treats and sips are back for a limited time at participating restaurants while supplies last.",
+            "source": "passage:chickfila/page_1/9"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:chickfila/page_1/002.png",
+        "on_screen_text": "Chips of peppermint bark, limited time",
+        "voiceover": "Try the Peppermint Chip Milkshake, made with real peppermint bark.",
+        "claims": [
+          {
+            "text": "The Peppermint Chip Milkshake is made with real peppermint bark.",
+            "source": "passage:chickfila/page_1/1"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:chickfila/page_1/003.png",
+        "on_screen_text": "Iced coffee and cold brew, merry and minty",
+        "voiceover": "Or sip a Peppermint Iced Coffee or Peppermint Cream Cold Brew.",
+        "claims": [
+          {
+            "text": "Peppermint Iced Coffee is a cold-brewed coffee with 2% milk and peppermint syrup, served over ice.",
+            "source": "passage:chickfila/page_1/10"
+          },
+          {
+            "text": "Peppermint Cream Cold Brew is cold-brewed coffee with a sweet cream blend and peppermint syrup, served over ice.",
+            "source": "passage:chickfila/page_1/2"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": "image:chickfila/page_1/001.png",
+        "on_screen_text": "Available through January 2, 2027",
+        "voiceover": "Through January 2, 2027, at participating restaurants while supplies last.",
+        "claims": [
+          {
+            "text": "Peppermint seasonal beverages are available at participating U.S. restaurants from November 16, 2026, through January 2, 2027, while supplies last.",
+            "source": "passage:chickfila/page_1/10"
+          }
+        ]
+      }
+    ],
+    "cta": "Order on the Chick-fil-A App"
+  }
+}

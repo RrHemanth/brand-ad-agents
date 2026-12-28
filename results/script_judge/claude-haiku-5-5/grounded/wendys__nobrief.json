@@ -1,0 +1,52 @@
+{
+  "id": "wendys",
+  "system": "grounded",
+  "mode": "nobrief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 4287,
+  "output_tokens": 404,
+  "claims": [
+    {
+      "claim": "The combo costs $7.99",
+      "verdict": "supported",
+      "evidence": "Score this classic combo for just $7.99, no offer needed",
+      "quote_found": true
+    },
+    {
+      "claim": "No offer (coupon/code) is needed to get the $7.99 price",
+      "verdict": "supported",
+      "evidence": "no offer needed",
+      "quote_found": true
+    },
+    {
+      "claim": "The combo includes a Dave's Single",
+      "verdict": "supported",
+      "evidence": "get a Dave’s Single®, a small Fry and a small Soft Drink",
+      "quote_found": true
+    },
+    {
+      "claim": "The combo includes a small Fry",
+      "verdict": "supported",
+      "evidence": "get a Dave’s Single®, a small Fry and a small Soft Drink",
+      "quote_found": true
+    },
+    {
+      "claim": "The combo includes a small Soft Drink",
+      "verdict": "supported",
+      "evidence": "get a Dave’s Single®, a small Fry and a small Soft Drink",
+      "quote_found": true
+    },
+    {
+      "claim": "It is a classic combo",
+      "verdict": "supported",
+      "evidence": "Score this classic combo for just $7.99",
+      "quote_found": true
+    },
+    {
+      "claim": "The combo can be ordered now/today",
+      "verdict": "supported",
+      "evidence": "Order Now",
+      "quote_found": true
+    }
+  ]
+}

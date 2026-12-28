@@ -1,0 +1,55 @@
+{
+  "id": "chickfila",
+  "system": "baseline",
+  "mode": "nobrief",
+  "query": "Ordering options: under the headline \"It's our pleasure to serve you again soon,\" the hero promotes Order pickup, Order delivery, and Order catering, shown beside a tray of chicken bites.",
+  "passages": [],
+  "errors": [],
+  "input_tokens": 8324,
+  "output_tokens": 2753,
+  "attempts": 2,
+  "script": {
+    "focus": "Chick-fil-A homepage ordering options: order pickup, order delivery, and order catering, beside a tray of chicken bites under the headline \"It's our pleasure to serve you again soon.\"",
+    "scenes": [
+      {
+        "seconds": 5,
+        "image_id": "image:chickfila/home/001.jpg",
+        "on_screen_text": "Chicken bites, festive and ready to share",
+        "voiceover": "It's our pleasure to serve you again soon.",
+        "claims": []
+      },
+      {
+        "seconds": 6,
+        "image_id": "image:chickfila/home/008.jpg",
+        "on_screen_text": "Pickup, delivery, or catering",
+        "voiceover": "Choose pickup, delivery, or catering, all made to order.",
+        "claims": [
+          {
+            "text": "Chick-fil-A offers pickup for orders.",
+            "source": "none"
+          },
+          {
+            "text": "Chick-fil-A offers delivery for orders.",
+            "source": "none"
+          },
+          {
+            "text": "Chick-fil-A offers catering for orders.",
+            "source": "none"
+          },
+          {
+            "text": "Chick-fil-A meals are made to order.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "Ready when you are",
+        "voiceover": "Warm, friendly, and ready when you are.",
+        "claims": []
+      }
+    ],
+    "cta": "Order pickup, delivery, or catering today"
+  }
+}

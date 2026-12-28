@@ -1,0 +1,63 @@
+{
+  "id": "starbucks",
+  "mode": "nobrief",
+  "query": "Starbucks gift cards, promoted as a holiday gifting option with an eGift send link (\"Perfect for every stocking\").",
+  "errors": [],
+  "input_tokens": 8699,
+  "output_tokens": 2476,
+  "attempts": 2,
+  "script": {
+    "focus": "Starbucks gift cards as a holiday gifting option, with an eGift send link",
+    "scenes": [
+      {
+        "seconds": 4,
+        "image_id": "image:starbucks/home/001.jpg",
+        "on_screen_text": "Still have names to check off?",
+        "voiceover": "Still have names to check off? Starbucks gift cards are always a welcome surprise.",
+        "claims": [
+          {
+            "text": "Starbucks gift cards are always a welcome surprise.",
+            "source": "passage:starbucks/home/1"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:starbucks/home/002.jpg",
+        "on_screen_text": "No need to wait. Send an eGift today.",
+        "voiceover": "No need to wait. Send an eGift today.",
+        "claims": [
+          {
+            "text": "Send an eGift today; no need to wait.",
+            "source": "passage:starbucks/home/1"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:starbucks/home/005.jpg",
+        "on_screen_text": "Holiday gifting made easy",
+        "voiceover": "Holiday gifting made easy, with coffee and Bearista merch.",
+        "claims": [
+          {
+            "text": "Holiday gifting made easy with Starbucks Shop, offering coffee, drinkware and apparel, including Bearista merch, in the online retail store.",
+            "source": "passage:starbucks/home/5"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": null,
+        "on_screen_text": "Perfect for every stocking. Send an eGift.",
+        "voiceover": "Perfect for every stocking.",
+        "claims": [
+          {
+            "text": "Starbucks gift cards are perfect for every stocking.",
+            "source": "passage:starbucks/home/1"
+          }
+        ]
+      }
+    ],
+    "cta": "Send an eGift today"
+  }
+}

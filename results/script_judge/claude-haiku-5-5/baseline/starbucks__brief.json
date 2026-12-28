@@ -1,0 +1,52 @@
+{
+  "id": "starbucks",
+  "system": "baseline",
+  "mode": "brief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 4283,
+  "output_tokens": 505,
+  "claims": [
+    {
+      "claim": "Holiday bakery treats are available now at Starbucks",
+      "verdict": "supported",
+      "evidence": "Our beloved holiday treats return",
+      "quote_found": true
+    },
+    {
+      "claim": "Snowman cookies are offered as a holiday bakery item",
+      "verdict": "supported",
+      "evidence": "The Sugar Plum Cheese Danish, Snowman Cookie and Cranberry Bliss Bar® are back to sweeten the season.",
+      "quote_found": true
+    },
+    {
+      "claim": "Cranberry bliss bars are offered as a holiday bakery item",
+      "verdict": "supported",
+      "evidence": "The Sugar Plum Cheese Danish, Snowman Cookie and Cranberry Bliss Bar® are back to sweeten the season.",
+      "quote_found": true
+    },
+    {
+      "claim": "Cheese danish is offered as a holiday bakery item",
+      "verdict": "supported",
+      "evidence": "The Sugar Plum Cheese Danish, Snowman Cookie and Cranberry Bliss Bar® are back to sweeten the season.",
+      "quote_found": true
+    },
+    {
+      "claim": "The snowman cookies are sugar cookies",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
+    },
+    {
+      "claim": "The treats are baked for the season (seasonal items)",
+      "verdict": "supported",
+      "evidence": "are back to sweeten the season.",
+      "quote_found": true
+    },
+    {
+      "claim": "Festive holiday drinks are available to pair with the bakery treats",
+      "verdict": "supported",
+      "evidence": "Holiday flavors are in town!",
+      "quote_found": true
+    }
+  ]
+}

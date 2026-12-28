@@ -1,0 +1,46 @@
+{
+  "id": "ikea",
+  "system": "baseline",
+  "mode": "brief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 8111,
+  "output_tokens": 380,
+  "claims": [
+    {
+      "claim": "IKEA Family members get member savings on furniture picks",
+      "verdict": "supported",
+      "evidence": "Save on iconic IKEA finds in-store and online thru 1/10",
+      "quote_found": true
+    },
+    {
+      "claim": "The offer runs through 1/10",
+      "verdict": "supported",
+      "evidence": "Save $14 on white BILLY bookcase (31½×11×79½\") thru 1/10*",
+      "quote_found": true
+    },
+    {
+      "claim": "Savings are on iconic furniture picks",
+      "verdict": "supported",
+      "evidence": "Save on iconic IKEA finds in-store and online thru 1/10",
+      "quote_found": true
+    },
+    {
+      "claim": "Savings apply to picks for every room in the home",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
+    },
+    {
+      "claim": "You can join IKEA Family",
+      "verdict": "supported",
+      "evidence": "Want more savings? Join IKEA Family for free!",
+      "quote_found": true
+    },
+    {
+      "claim": "Joining IKEA Family lets you save today",
+      "verdict": "supported",
+      "evidence": "Save an extra 10% on Winter Sale by joining IKEA Family!",
+      "quote_found": true
+    }
+  ]
+}

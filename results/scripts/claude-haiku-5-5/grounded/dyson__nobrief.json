@@ -1,0 +1,97 @@
+{
+  "id": "dyson",
+  "system": "grounded",
+  "mode": "nobrief",
+  "query": "A hero banner promoting up to $150 in savings across the hair care range, featuring the Plum and copper collection with complimentary accessories, with a Shop now button.",
+  "passages": [
+    [
+      "passage:dyson/home/1",
+      "All I want is a Dyson Save up to $150 across the hair care range The Plum and copper collection with exclusive, complimentary accessories. Shop now Deals Hair care Floorcare Oral care Air purifiers & heaters Robot Wet cleaners Hair care products Lighting"
+    ],
+    [
+      "passage:dyson/home/8",
+      "Dyson Airwrap i.d.™ multi-styler and dryer Straight+Wavy (Plum/Copper) $499.99 Was $649.99"
+    ],
+    [
+      "passage:dyson/home/12",
+      "Dyson Airwrap i.d.™ multi-styler and dryer Perfect curls at the touch of a button. A faster, easier way to achieve long lasting curls^ with no heat damage."
+    ],
+    [
+      "passage:dyson/home/3",
+      "Dyson V9 Motorbar™ vacuum Lightweight and cordless with fade-free power and auto de-tangling. Shop now →"
+    ],
+    [
+      "passage:dyson/home/13",
+      "Celebrate now. Pay later. With PayPal and buy now, pay later options, festive shopping just got simpler. Learn more → WARNING: Avoid counterfeit products, websites and phishing emails. Protect yourself from fraudsters by only shopping direct from Dyson.com and authorized third party retailers. Learn more about scams and counterfeit machines."
+    ],
+    [
+      "passage:dyson/home/11",
+      "Certified Dyson Refurbished Machines that are fully serviced and handled with care through our 70 check system. So they’re guaranteed to meet our uncompromising standards."
+    ],
+    [
+      "passage:dyson/home/9",
+      "Dyson Airwrap™ Origin multi-styler and dryer (Prussian Blue/Rich Copper) $549.99"
+    ],
+    [
+      "passage:dyson/home/14",
+      "Dyson carefully monitors laws and regulations related to warranties and routinely updates its warranty terms and conditions. We endeavor to ensure that warranty terms included with products are updated as quickly as possible, but to ensure you are viewing the current warranty terms and conditions, please visit: The Dyson Limited Warranty Terms & Conditions. ^vs. original Dyson Airwrap™ multi-styler and dryer"
+    ]
+  ],
+  "errors": [],
+  "input_tokens": 3221,
+  "output_tokens": 2428,
+  "attempts": 1,
+  "script": {
+    "focus": "Dyson hair care homepage hero: save up to $150 across the hair care range, Plum and copper collection with complimentary accessories, Shop now",
+    "scenes": [
+      {
+        "seconds": 3,
+        "image_id": "image:dyson/home/026.webp",
+        "on_screen_text": "Plum and copper collection",
+        "voiceover": "Introducing the Plum and copper collection from Dyson.",
+        "claims": [
+          {
+            "text": "The Plum and copper collection is featured on Dyson's homepage.",
+            "source": "passage:dyson/home/1"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:dyson/home/023.jpg",
+        "on_screen_text": "Save up to $150 on hair care",
+        "voiceover": "Save up to $150 across the hair care range, with exclusive, complimentary accessories.",
+        "claims": [
+          {
+            "text": "Save up to $150 across the hair care range.",
+            "source": "passage:dyson/home/1"
+          },
+          {
+            "text": "The Plum and copper collection includes exclusive, complimentary accessories.",
+            "source": "passage:dyson/home/1"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:dyson/home/023.jpg",
+        "on_screen_text": "Now $499.99, was $649.99",
+        "voiceover": "Airwrap i.d. Straight plus Wavy, now $499.99, was $649.99.",
+        "claims": [
+          {
+            "text": "Dyson Airwrap i.d. multi-styler and dryer Straight+Wavy (Plum/Copper) is priced at $499.99, was $649.99.",
+            "source": "passage:dyson/home/8"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "Shop the hair care range",
+        "voiceover": "Shop now.",
+        "claims": []
+      }
+    ],
+    "cta": "Shop now"
+  }
+}

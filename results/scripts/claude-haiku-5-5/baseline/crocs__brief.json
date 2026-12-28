@@ -1,0 +1,55 @@
+{
+  "id": "crocs",
+  "system": "baseline",
+  "mode": "brief",
+  "query": "promote the cozy lined winter styles in the Unfurgettable collection",
+  "passages": [],
+  "errors": [],
+  "input_tokens": 7261,
+  "output_tokens": 2044,
+  "attempts": 2,
+  "script": {
+    "focus": "Cozy lined winter styles in the Unfurgettable collection",
+    "scenes": [
+      {
+        "seconds": 3,
+        "image_id": "image:crocs/page_3/007.jpg",
+        "on_screen_text": "Winter just got a lot cozier",
+        "voiceover": "Winter called. It wants your feet in something cozy.",
+        "claims": []
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:crocs/home/023.png",
+        "on_screen_text": "Unfurgettable collection: cozy lined styles",
+        "voiceover": "Meet the Unfurgettable collection, with plush lined clogs and serious style.",
+        "claims": [
+          {
+            "text": "The Unfurgettable collection includes cozy lined winter styles.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:crocs/page_4/005.jpg",
+        "on_screen_text": "Add charms. Make them unmistakably yours.",
+        "voiceover": "Add Jibbitz charms and make them totally yours.",
+        "claims": [
+          {
+            "text": "Jibbitz charms can be added to these styles.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "Step into winter, unfurgettably bold",
+        "voiceover": "Step into winter in style.",
+        "claims": []
+      }
+    ],
+    "cta": "Shop the Unfurgettable collection today"
+  }
+}

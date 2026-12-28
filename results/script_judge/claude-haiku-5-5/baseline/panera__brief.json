@@ -1,0 +1,70 @@
+{
+  "id": "panera",
+  "system": "baseline",
+  "mode": "brief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 5529,
+  "output_tokens": 501,
+  "claims": [
+    {
+      "claim": "MyPanera is a rewards program you can join",
+      "verdict": "supported",
+      "evidence": "MYPANERA REWARDS",
+      "quote_found": true
+    },
+    {
+      "claim": "You can join MyPanera today / sign up now",
+      "verdict": "supported",
+      "evidence": "Become a member and start earning rewards today.",
+      "quote_found": true
+    },
+    {
+      "claim": "Panera offers coffee",
+      "verdict": "supported",
+      "evidence": "Coffee & Hot Tea",
+      "quote_found": true
+    },
+    {
+      "claim": "Panera offers bakery items",
+      "verdict": "supported",
+      "evidence": "Bakery",
+      "quote_found": true
+    },
+    {
+      "claim": "Panera offers sandwiches",
+      "verdict": "supported",
+      "evidence": "Chipotle Chicken, Egg & Avo Sandwich",
+      "quote_found": true
+    },
+    {
+      "claim": "Orders can be placed for pickup",
+      "verdict": "supported",
+      "evidence": "Rapid Pick-Up",
+      "quote_found": true
+    },
+    {
+      "claim": "Orders can be placed for delivery",
+      "verdict": "supported",
+      "evidence": "Delivery",
+      "quote_found": true
+    },
+    {
+      "claim": "Catering is available",
+      "verdict": "supported",
+      "evidence": "Catering",
+      "quote_found": true
+    },
+    {
+      "claim": "MyPanera rewards members can treat themselves / get rewards (redeem for free items)",
+      "verdict": "supported",
+      "evidence": "Redeem for FREE Panera faves.",
+      "quote_found": true
+    },
+    {
+      "claim": "Menu items can be customized to the customer's preference (\"your way\")",
+      "verdict": "supported",
+      "evidence": "Customize to choose your bread.",
+      "quote_found": true
+    }
+  ]
+}

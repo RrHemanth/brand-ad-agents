@@ -1,0 +1,90 @@
+{
+  "id": "wendys",
+  "system": "grounded",
+  "mode": "brief",
+  "query": "promote the holiday Frosty treats and key tag",
+  "passages": [
+    [
+      "passage:wendys/page_1/2",
+      "Chill out with the 2027 Frosty® Key Tag Every day? Oh, absolutely — buy a $3 Frosty® Key Tag to score a daily FREE Classic Jr. Frosty® with purchase from 11/11/26 through 12/31/27 and help support the Dave Thomas Foundation for Adoption®."
+    ],
+    [
+      "passage:wendys/home/23",
+      "Holiday gifts, Peppermint treats, and Frosty® freebies Gifting season starts here — purchase holiday merch at the NEW Wendy’s Shop, try our NEW Peppermint Frosty® lineup, and snag a 2027 $3 Frosty® Key Tag for a daily FREE Classic Jr. Frosty® with purchase. Learn More Shop Merch"
+    ],
+    [
+      "passage:wendys/page_1/6",
+      "Available at participating U.S. Wendy’s® while supplies last. 90% of every Frosty Key Tag sold will benefit the Dave Thomas Foundation for Adoption®. One (1) free Jr. Classic Frosty per transaction per visit per physical key tag with any in-restaurant purchase. Or, redeem digital Frosty Key Tag with any in-restaurant or mobile purchase. Not valid for Frosty with mix-ins, swirls or toppings. Key tags valid through 12/31/2027. © 2026 Quality Is Our Recipe, LLC"
+    ],
+    [
+      "passage:wendys/home/28",
+      "Nutrition Information Allergens. Calories. Ingredients. Let’s find something that checks all your boxes. View Nutrition Info Limited time only. U.S. price and participation may vary. Not valid with any other offer or discount. No substitutions. Prices may be higher for delivery. Limited time only participating U.S. Wendy’s®. 90% of every Frosty Key Tag sold from 11/16/2026 to 1/31/2027 will benefit the Dave Thomas Foundation for Adoption®. Key tags valid through 12/31/2027."
+    ],
+    [
+      "passage:wendys/home/1",
+      "Holiday"
+    ],
+    [
+      "passage:wendys/home/8",
+      "Frosty®"
+    ],
+    [
+      "passage:wendys/page_1/1",
+      "Santa can totally keep the cookies Meet the NEW Peppermint Frosty Swirl® and Peppermint Brownie Frosty Fusion® — a vanilla or chocolate Frosty® swirled with peppermint sauce, plus brownie pieces mixed into the Fusion. Order Now"
+    ],
+    [
+      "passage:wendys/page_1/4",
+      "Frequently Asked Questions You got big-time questions. We got big-time answers. What is in the Holiday Box? What hats are available? Can I choose? How long is the Holiday Box available? Can I use Wendy’s gift cards to make purchases on the Wendy’s Merch Store? Do you offer international shipping? When will I receive my order? What is your return policy? When and why did Wendy’s get rid of the yellow packaging? How can I get Wendy’s new yellow era packaging?"
+    ]
+  ],
+  "errors": [],
+  "input_tokens": 8434,
+  "output_tokens": 3721,
+  "attempts": 2,
+  "script": {
+    "focus": "Holiday Frosty treats (NEW Peppermint Frosty lineup) and the 2027 $3 Frosty Key Tag",
+    "scenes": [
+      {
+        "seconds": 5,
+        "image_id": null,
+        "on_screen_text": "NEW Peppermint Frosty lineup is here",
+        "voiceover": "Santa can keep the cookies. Try the NEW Peppermint Frosty Swirl.",
+        "claims": [
+          {
+            "text": "NEW Peppermint Frosty Swirl and Peppermint Brownie Frosty Fusion are available.",
+            "source": "passage:wendys/page_1/1"
+          }
+        ]
+      },
+      {
+        "seconds": 5,
+        "image_id": "image:wendys/page_1/002.webp",
+        "on_screen_text": "$3 Key Tag = daily FREE Jr. Frosty",
+        "voiceover": "Grab a $3 Frosty Key Tag for a daily FREE Classic Jr. Frosty.",
+        "claims": [
+          {
+            "text": "A $3 Frosty Key Tag earns a daily FREE Classic Jr. Frosty with purchase.",
+            "source": "passage:wendys/page_1/2"
+          },
+          {
+            "text": "The Key Tag offer runs from 11/11/26 through 12/31/27.",
+            "source": "passage:wendys/page_1/2"
+          }
+        ]
+      },
+      {
+        "seconds": 5,
+        "image_id": null,
+        "on_screen_text": "90% of every Key Tag helps families",
+        "voiceover": "90% of every Key Tag supports the Dave Thomas Foundation for Adoption.",
+        "claims": [
+          {
+            "text": "90% of every Frosty Key Tag sold benefits the Dave Thomas Foundation for Adoption.",
+            "source": "passage:wendys/page_1/6"
+          }
+        ]
+      }
+    ],
+    "cta": "Grab your Key Tag at Wendy's."
+  }
+}

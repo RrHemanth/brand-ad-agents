@@ -1,0 +1,60 @@
+{
+  "id": "dyson",
+  "system": "baseline",
+  "mode": "nobrief",
+  "query": "A hero banner promoting up to $150 in savings across the hair care range, featuring the Plum and copper collection with complimentary accessories, with a Shop now button.",
+  "passages": [],
+  "errors": [],
+  "input_tokens": 6563,
+  "output_tokens": 2177,
+  "attempts": 2,
+  "script": {
+    "focus": "Dyson hair care homepage hero: up to $150 savings across the hair care range, Plum and Copper collection with complimentary accessories",
+    "scenes": [
+      {
+        "seconds": 4,
+        "image_id": "image:dyson/home/026.webp",
+        "on_screen_text": "Up to $150 off hair care",
+        "voiceover": "Save up to $150 across the Dyson hair care range.",
+        "claims": [
+          {
+            "text": "Up to $150 in savings across the hair care range",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:dyson/home/023.jpg",
+        "on_screen_text": "The Plum and Copper collection",
+        "voiceover": "Discover the Plum and Copper collection.",
+        "claims": [
+          {
+            "text": "Plum and Copper collection is available",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:dyson/home/024.jpg",
+        "on_screen_text": "Complimentary accessories included",
+        "voiceover": "Complimentary accessories included.",
+        "claims": [
+          {
+            "text": "Complimentary accessories are included with the collection",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": null,
+        "on_screen_text": "Shop now",
+        "voiceover": "Shop now at Dyson.com.",
+        "claims": []
+      }
+    ],
+    "cta": "Shop now at Dyson.com"
+  }
+}

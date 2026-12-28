@@ -1,0 +1,40 @@
+{
+  "id": "lego",
+  "system": "baseline",
+  "mode": "nobrief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 7133,
+  "output_tokens": 303,
+  "claims": [
+    {
+      "claim": "LEGO has a sale on now",
+      "verdict": "supported",
+      "evidence": "Our sale is now on!",
+      "quote_found": true
+    },
+    {
+      "claim": "The sale includes creative LEGO sets",
+      "verdict": "supported",
+      "evidence": "Explore creative LEGO® sets on sale that make great gifts for every age and interest.",
+      "quote_found": true
+    },
+    {
+      "claim": "LEGO sets are available for every age and every interest",
+      "verdict": "supported",
+      "evidence": "Explore creative LEGO® sets on sale that make great gifts for every age and interest.",
+      "quote_found": true
+    },
+    {
+      "claim": "LEGO sets make great gifts",
+      "verdict": "supported",
+      "evidence": "sets on sale that make great gifts for every age and interest",
+      "quote_found": true
+    },
+    {
+      "claim": "You can shop the sale today (online)",
+      "verdict": "supported",
+      "evidence": "Shop now",
+      "quote_found": true
+    }
+  ]
+}

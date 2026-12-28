@@ -1,0 +1,52 @@
+{
+  "id": "crocs",
+  "system": "grounded",
+  "mode": "nobrief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 5730,
+  "output_tokens": 374,
+  "claims": [
+    {
+      "claim": "Crocs offers metallic and sparkle styles",
+      "verdict": "supported",
+      "evidence": "Metallics, sparkle, and personality are in.",
+      "quote_found": true
+    },
+    {
+      "claim": "It's a New Year with new trends",
+      "verdict": "supported",
+      "evidence": "New Year. New Trends.",
+      "quote_found": true
+    },
+    {
+      "claim": "Metallics and sparkle are in (trending)",
+      "verdict": "supported",
+      "evidence": "Metallics, sparkle, and personality are in.",
+      "quote_found": true
+    },
+    {
+      "claim": "Personality is in; playing it safe is so last year",
+      "verdict": "supported",
+      "evidence": "Playing it safe? So last year.",
+      "quote_found": true
+    },
+    {
+      "claim": "Comfort Reigns",
+      "verdict": "supported",
+      "evidence": "Comfort Reigns",
+      "quote_found": true
+    },
+    {
+      "claim": "There is a 'Shop the Trends' option/button to shop the trends",
+      "verdict": "supported",
+      "evidence": "Shop the Trends",
+      "quote_found": true
+    },
+    {
+      "claim": "Trend styles can be shopped at Crocs.com",
+      "verdict": "supported",
+      "evidence": "Crocs",
+      "quote_found": true
+    }
+  ]
+}

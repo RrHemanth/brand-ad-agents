@@ -1,0 +1,102 @@
+{
+  "id": "cocacola",
+  "system": "grounded",
+  "mode": "nobrief",
+  "query": "The Coca-Cola Holiday Caravan, a festive section describing the caravan's North American holiday tour with a \"Learn More\" button.",
+  "passages": [
+    [
+      "passage:cocacola/home/1",
+      "The Coca‑Cola Holiday Caravan For decades, the Coca‑Cola Holiday Caravan has traveled across North America, bringing festive joy and the spirit of the season to communities everywhere. Whether you're a lifelong fan or experiencing the magic for the first time, the Caravan is where holiday traditions come to life. Learn More"
+    ],
+    [
+      "passage:cocacola/page_1/5",
+      "Discover the World of Coca‑Cola Journey through the storied history of the iconic beverage brand, interact with a variety of exhibits, and sample beverages from around the world. Oh, and chill with the world's bubbliest polar bear. Learn More"
+    ],
+    [
+      "passage:cocacola/home/3",
+      "Your Shot at Alaska Starts Now Spin the Coca‑Cola Holiday Wheel and play for your chance to win an instant prize - plus enter for a chance to win an Alaska trip for two. Play and Enter"
+    ],
+    [
+      "passage:cocacola/page_2/9",
+      "World of Coca‑Cola Annual Pass Unlock unlimited visits to World of Coca‑Cola with an Annual Pass. Enjoy exclusive experiences, more moments to explore, and surprises waiting every time you return. Learn More"
+    ],
+    [
+      "passage:cocacola/page_2/1",
+      "Your Shot at Alaska Starts Now Spin the Coca‑Cola Holiday Wheel and play for your chance to win an instant prize - plus enter for a chance to win an Alaska trip for two. Play and Enter"
+    ],
+    [
+      "passage:cocacola/home/14",
+      "World of Coca‑Cola Annual Pass Unlock unlimited visits to World of Coca‑Cola with an Annual Pass. Enjoy exclusive experiences, more moments to explore, and surprises waiting every time you return."
+    ],
+    [
+      "passage:cocacola/page_1/2",
+      "Explore More from Coca‑Cola®"
+    ],
+    [
+      "passage:cocacola/page_2/6",
+      "More from Coca‑Cola"
+    ]
+  ],
+  "errors": [
+    "scene 1: image_id cocacola/home/001 is not in the usable image list",
+    "scene 2: image_id cocacola/home/006 is not in the usable image list",
+    "scene 3: image_id cocacola/home/005 is not in the usable image list"
+  ],
+  "input_tokens": 12171,
+  "output_tokens": 3551,
+  "attempts": 3,
+  "script": {
+    "focus": "The Coca-Cola Holiday Caravan: North American holiday tour, with a Learn More button on the homepage",
+    "scenes": [
+      {
+        "seconds": 4,
+        "image_id": "cocacola/home/001",
+        "on_screen_text": "The Coca-Cola Holiday Caravan",
+        "voiceover": "Ho ho, here comes the Coca-Cola Holiday Caravan!",
+        "claims": [
+          {
+            "text": "The Coca-Cola Holiday Caravan has traveled across North America.",
+            "source": "passage:cocacola/home/1"
+          }
+        ]
+      },
+      {
+        "seconds": 5,
+        "image_id": "cocacola/home/006",
+        "on_screen_text": "North America tour, decades of festive joy",
+        "voiceover": "For decades, it has traveled across North America, spreading festive joy to every community.",
+        "claims": [
+          {
+            "text": "For decades, the Caravan has traveled across North America, bringing festive joy and the spirit of the season to communities.",
+            "source": "passage:cocacola/home/1"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "cocacola/home/005",
+        "on_screen_text": "Holiday traditions come to life",
+        "voiceover": "Lifelong fan or first-timer, the Caravan is where holiday traditions come to life.",
+        "claims": [
+          {
+            "text": "The Caravan is where holiday traditions come to life, for lifelong fans and first-time visitors alike.",
+            "source": "passage:cocacola/home/1"
+          }
+        ]
+      },
+      {
+        "seconds": 2,
+        "image_id": null,
+        "on_screen_text": "Learn More: Coca-Cola Holiday Caravan",
+        "voiceover": "Come along!",
+        "claims": [
+          {
+            "text": "The homepage section includes a Learn More button.",
+            "source": "passage:cocacola/home/1"
+          }
+        ]
+      }
+    ],
+    "cta": "Tap Learn More to join in"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cocacola",
+  "system": "grounded",
+  "mode": "nobrief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 4328,
+  "output_tokens": 482,
+  "claims": [
+    {
+      "claim": "There is a program/event called the Coca-Cola Holiday Caravan.",
+      "verdict": "supported",
+      "evidence": "The Coca‑Cola Holiday Caravan",
+      "quote_found": true
+    },
+    {
+      "claim": "The Holiday Caravan has been traveling for decades.",
+      "verdict": "supported",
+      "evidence": "For decades, the Coca‑Cola Holiday Caravan has traveled across North America",
+      "quote_found": true
+    },
+    {
+      "claim": "The Caravan travels across North America.",
+      "verdict": "supported",
+      "evidence": "has traveled across North America",
+      "quote_found": true
+    },
+    {
+      "claim": "The Caravan brings festive joy to communities.",
+      "verdict": "supported",
+      "evidence": "bringing festive joy and the spirit of the season to communities everywhere",
+      "quote_found": true
+    },
+    {
+      "claim": "The Caravan is where holiday traditions come to life, for lifelong fans or first-timers.",
+      "verdict": "supported",
+      "evidence": "Whether you're a lifelong fan or experiencing the magic for the first time, the Caravan is where holiday traditions come to life.",
+      "quote_found": true
+    },
+    {
+      "claim": "Viewers can tap/click Learn More to find out about the Coca-Cola Holiday Caravan.",
+      "verdict": "supported",
+      "evidence": "The Coca‑Cola Holiday Caravan\nFor decades, the Coca‑Cola Holiday Caravan has traveled across North America... Learn More",
+      "quote_found": false
+    }
+  ]
+}

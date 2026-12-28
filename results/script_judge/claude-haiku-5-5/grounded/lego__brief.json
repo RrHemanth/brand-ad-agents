@@ -1,0 +1,58 @@
+{
+  "id": "lego",
+  "system": "grounded",
+  "mode": "brief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 7162,
+  "output_tokens": 457,
+  "claims": [
+    {
+      "claim": "LEGO has a loyalty program members can join",
+      "verdict": "supported",
+      "evidence": "Join our loyalty program and unlock member benefits right away!",
+      "quote_found": true
+    },
+    {
+      "claim": "Members earn loyalty points with every purchase",
+      "verdict": "supported",
+      "evidence": "Start earning loyalty points with every purchase",
+      "quote_found": true
+    },
+    {
+      "claim": "Points can be redeemed for savings, rewards, and experiences",
+      "verdict": "supported",
+      "evidence": "which you can redeem for savings, rewards, experiences and more.",
+      "quote_found": true
+    },
+    {
+      "claim": "Members get member-only rewards",
+      "verdict": "supported",
+      "evidence": "Member-only rewards",
+      "quote_found": true
+    },
+    {
+      "claim": "Members get special discounts",
+      "verdict": "supported",
+      "evidence": "LEGO gear, special discounts, LEGOLAND tickets and more.",
+      "quote_found": true
+    },
+    {
+      "claim": "Members can get LEGOLAND tickets",
+      "verdict": "supported",
+      "evidence": "LEGO gear, special discounts, LEGOLAND tickets and more.",
+      "quote_found": true
+    },
+    {
+      "claim": "Member benefits can be unlocked right away upon joining",
+      "verdict": "supported",
+      "evidence": "Join our loyalty program and unlock member benefits right away!",
+      "quote_found": true
+    },
+    {
+      "claim": "You can become a member today",
+      "verdict": "supported",
+      "evidence": "Become a member",
+      "quote_found": true
+    }
+  ]
+}

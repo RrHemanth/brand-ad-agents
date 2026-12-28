@@ -1,0 +1,63 @@
+{
+  "id": "starbucks",
+  "mode": "brief",
+  "query": "promote the holiday bakery treats",
+  "errors": [],
+  "input_tokens": 3081,
+  "output_tokens": 2289,
+  "attempts": 1,
+  "script": {
+    "focus": "Holiday bakery treats at Starbucks: Sugar Plum Cheese Danish, Snowman Cookie and Cranberry Bliss Bar",
+    "scenes": [
+      {
+        "seconds": 4,
+        "image_id": "image:starbucks/home/004.jpg",
+        "on_screen_text": "Holiday treats are back",
+        "voiceover": "The holidays are here, and our beloved treats are back.",
+        "claims": [
+          {
+            "text": "Beloved holiday treats return to Starbucks for the season.",
+            "source": "passage:starbucks/home/4"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "Sugar Plum Cheese Danish. Snowman Cookie. Cranberry Bliss Bar.",
+        "voiceover": "Try the Sugar Plum Cheese Danish, Snowman Cookie and Cranberry Bliss Bar.",
+        "claims": [
+          {
+            "text": "The Sugar Plum Cheese Danish, Snowman Cookie and Cranberry Bliss Bar are back.",
+            "source": "passage:starbucks/home/4"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:starbucks/home/002.jpg",
+        "on_screen_text": "Pair with festive holiday flavors",
+        "voiceover": "Pair them with peppermint or sugar cookie flavors.",
+        "claims": [
+          {
+            "text": "Holiday flavors include peppermint and sugar cookie.",
+            "source": "passage:starbucks/home/2"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": null,
+        "on_screen_text": "Savor the season at Starbucks",
+        "voiceover": "See the holiday menu at Starbucks.",
+        "claims": [
+          {
+            "text": "The holiday menu is available to see at Starbucks.",
+            "source": "passage:starbucks/home/2"
+          }
+        ]
+      }
+    ],
+    "cta": "See the holiday menu today"
+  }
+}

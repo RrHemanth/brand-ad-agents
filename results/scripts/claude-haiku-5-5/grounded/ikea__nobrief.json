@@ -1,0 +1,114 @@
+{
+  "id": "ikea",
+  "system": "grounded",
+  "mode": "nobrief",
+  "query": "The IKEA Winter Sale, led by a large \"Up to 50% off\" banner promoting hundreds of discounted items, with tiles for sofas and armchairs, rugs and textiles, TROFAST toy storage, and desks.",
+  "passages": [
+    [
+      "passage:ikea/page_3/1",
+      "The IKEA Winter Sale is here thru 1/19 Skip listing Up to 40% off select sofas & armchairs Up to 40% off select display & storage cabinets Up to 30% off select TROFAST storage thru 1/19/27 Up to 50% off select rugs and textiles Explore all offers See full Terms and Conditions. Discount applied at checkout. While supplies last."
+    ],
+    [
+      "passage:ikea/page_1/0",
+      "The IKEA Winter Sale 2026 Up to 50% off Save on hundreds of items at the IKEA Winter Sale – plus even more deals in-store!*"
+    ],
+    [
+      "passage:ikea/home/2",
+      "Welcome to IKEA USA Up to 50% off Save on hundreds of items at the IKEA Winter Sale – plus even more deals in-store!*"
+    ],
+    [
+      "passage:ikea/page_1/6",
+      "More great finds at even greater prices Make a little more room in your FRAKTA bag! Discover deep discounts on stylish home decor, dining furniture, seasonal favorites and more during the IKEA Winter Sale. Shop all offers Skip listing Up to 50% off select home decor and accessories Up to 50% off select home decor and accessories The weather outside might be frightful, but your space can be so delightful. Give your home a winter refresh with a few simple swaps at wonderfully low prices."
+    ],
+    [
+      "passage:ikea/page_3/2",
+      "Save an extra 10% on Winter Sale by joining IKEA Family! IKEA Family members save an extra 10% on Winter Sale items and select clearance products thru 1/19/27. Terms and conditions apply."
+    ],
+    [
+      "passage:ikea/home/0",
+      "Skip product categories list Deals Winter holiday shop Storage & organization Sofas & armchairs Beds & mattresses Lighting Kitchen, appliances & supplies Rugs & home textiles Tables & chairs Desks & desk chairs Kitchenware & tableware Home decor & accessories Baby & kids Storage containers & organizers Bathroom: furniture, supplies & more Outdoor Window treatments & coverings Plants & planters Laundry & cleaning IKEA Food & Swedish restaurant Home electronics Home improvement Pet products"
+    ],
+    [
+      "passage:ikea/page_1/5",
+      "Save up to 40% on Winter Sale clearance items! IKEA Family members save an additional 10% on clearance items, in-store only, while supplies last. Join IKEA Family for free! Shop clearance items"
+    ],
+    [
+      "passage:ikea/page_1/27",
+      "*U.S. only while supplies last. Selection may vary by store and online. Price as marked. Products may require assembly. Cannot be combined with other IKEA offers or coupons. Other restrictions may apply. See store or IKEA.us for details.© Inter IKEA Systems B.V. 2026. Up to 30% off Select TROFAST *Offer valid 12/22/26-1/19/27 Up to 50% off Select Rugs & Home Textiles *Offer valid 12/22/26-1/19/27"
+    ]
+  ],
+  "errors": [],
+  "input_tokens": 19749,
+  "output_tokens": 5517,
+  "attempts": 3,
+  "script": {
+    "focus": "The IKEA Winter Sale: up to 50% off hundreds of items, plus deals on sofas and armchairs, TROFAST storage, and rugs and textiles",
+    "scenes": [
+      {
+        "seconds": 3,
+        "image_id": "image:ikea/home/069.jpg",
+        "on_screen_text": "IKEA Winter Sale: Up to 50% off",
+        "voiceover": "The Winter Sale is here: up to 50% off hundreds of items.",
+        "claims": [
+          {
+            "text": "The IKEA Winter Sale is here.",
+            "source": "passage:ikea/page_3/1"
+          },
+          {
+            "text": "Up to 50% off hundreds of items during the IKEA Winter Sale.",
+            "source": "passage:ikea/page_1/0"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": "image:ikea/home/084.jpg",
+        "on_screen_text": "Sofas & armchairs: Up to 40% off",
+        "voiceover": "Sofas and armchairs, up to 40% off.",
+        "claims": [
+          {
+            "text": "Up to 40% off select sofas and armchairs.",
+            "source": "passage:ikea/page_3/1"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": "image:ikea/page_3/016.jpg",
+        "on_screen_text": "TROFAST storage: Up to 30% off",
+        "voiceover": "TROFAST storage, up to 30% off.",
+        "claims": [
+          {
+            "text": "Up to 30% off select TROFAST storage.",
+            "source": "passage:ikea/page_3/1"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": "image:ikea/home/005.jpg",
+        "on_screen_text": "Rugs & textiles: Up to 50% off",
+        "voiceover": "Rugs and textiles, up to 50% off.",
+        "claims": [
+          {
+            "text": "Up to 50% off select rugs and textiles.",
+            "source": "passage:ikea/page_3/1"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": null,
+        "on_screen_text": "IKEA Family members save an extra 10%",
+        "voiceover": "Family members save an extra 10%.",
+        "claims": [
+          {
+            "text": "IKEA Family members save an extra 10% on Winter Sale items.",
+            "source": "passage:ikea/page_3/2"
+          }
+        ]
+      }
+    ],
+    "cta": "Shop the Winter Sale today."
+  }
+}

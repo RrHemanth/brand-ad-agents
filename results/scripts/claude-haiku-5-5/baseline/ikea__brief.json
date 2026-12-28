@@ -1,0 +1,60 @@
+{
+  "id": "ikea",
+  "system": "baseline",
+  "mode": "brief",
+  "query": "promote the IKEA Family member savings on iconic furniture picks through 1/10",
+  "passages": [],
+  "errors": [],
+  "input_tokens": 8181,
+  "output_tokens": 2995,
+  "attempts": 2,
+  "script": {
+    "focus": "IKEA Family member savings on iconic furniture picks through 1/10",
+    "scenes": [
+      {
+        "seconds": 3,
+        "image_id": "image:ikea/home/069.jpg",
+        "on_screen_text": "IKEA Family member savings",
+        "voiceover": "IKEA Family members save on iconic furniture picks.",
+        "claims": [
+          {
+            "text": "IKEA Family members save on iconic furniture picks.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:ikea/home/080.jpg",
+        "on_screen_text": "Iconic picks for every room",
+        "voiceover": "Find practical favorites for every room, all at member savings.",
+        "claims": [
+          {
+            "text": "Member savings apply to iconic furniture picks.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:ikea/home/084.jpg",
+        "on_screen_text": "Member savings through 1/10",
+        "voiceover": "Offer runs through 1/10. Save on your favorite picks now.",
+        "claims": [
+          {
+            "text": "The IKEA Family member savings offer runs through 1/10.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:ikea/home/005.jpg",
+        "on_screen_text": "Shop IKEA Family savings now",
+        "voiceover": "Join IKEA Family and save today.",
+        "claims": []
+      }
+    ],
+    "cta": "Save through 1/10 at IKEA."
+  }
+}

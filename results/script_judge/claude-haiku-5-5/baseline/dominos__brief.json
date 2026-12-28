@@ -1,0 +1,52 @@
+{
+  "id": "dominos",
+  "system": "baseline",
+  "mode": "brief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 4312,
+  "output_tokens": 394,
+  "claims": [
+    {
+      "claim": "Domino's offers weeklong carryout deals",
+      "verdict": "supported",
+      "evidence": "WEEKLONG CARRYOUT",
+      "quote_found": true
+    },
+    {
+      "claim": "Domino's offers combo deals suitable for carryout",
+      "verdict": "supported",
+      "evidence": "THE PERFECT COMBO",
+      "quote_found": true
+    },
+    {
+      "claim": "You can order online",
+      "verdict": "supported",
+      "evidence": "Order Pizza, Pasta, Wings & More Online!",
+      "quote_found": false
+    },
+    {
+      "claim": "You can order via the Domino's app",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
+    },
+    {
+      "claim": "You can order via the Domino's website",
+      "verdict": "supported",
+      "evidence": "START YOUR ORDER",
+      "quote_found": true
+    },
+    {
+      "claim": "You can pick up your order at your local Domino's (carryout)",
+      "verdict": "supported",
+      "evidence": "Get National & Local Dominos Pizza Coupons for Carryout or Delivery",
+      "quote_found": false
+    },
+    {
+      "claim": "The carryout deals are available now / today",
+      "verdict": "supported",
+      "evidence": "CARRY OUT FOR JUST $7.99 EACH.",
+      "quote_found": true
+    }
+  ]
+}

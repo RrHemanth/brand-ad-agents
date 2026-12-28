@@ -1,0 +1,40 @@
+{
+  "id": "panera",
+  "system": "grounded",
+  "mode": "brief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 5507,
+  "output_tokens": 308,
+  "claims": [
+    {
+      "claim": "Panera has a rewards program called MyPanera that customers can join",
+      "verdict": "supported",
+      "evidence": "Become a member and start earning rewards today.",
+      "quote_found": true
+    },
+    {
+      "claim": "Members earn 10 points for every $1 spent",
+      "verdict": "supported",
+      "evidence": "Earn 10 points for every $1 you spend",
+      "quote_found": true
+    },
+    {
+      "claim": "New members get 500 bonus points on their first purchase",
+      "verdict": "supported",
+      "evidence": "Get 500 bonus points with your first purchase.",
+      "quote_found": true
+    },
+    {
+      "claim": "The 500 bonus points offer is valid for 14 days",
+      "verdict": "supported",
+      "evidence": "Offer valid for 14 days.",
+      "quote_found": true
+    },
+    {
+      "claim": "Points can be redeemed for free Panera items",
+      "verdict": "supported",
+      "evidence": "Redeem for FREE Panera faves.",
+      "quote_found": true
+    }
+  ]
+}

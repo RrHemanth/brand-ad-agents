@@ -1,0 +1,98 @@
+{
+  "id": "crocs",
+  "system": "grounded",
+  "mode": "brief",
+  "query": "promote the cozy lined winter styles in the Unfurgettable collection",
+  "passages": [
+    [
+      "passage:crocs/page_4/2",
+      "Unfurgettable Cozy Clog $39.99 Classic Lined Animal Clog Sale price: $30.00 (50%) Original price: $59.99 Classic Unfurgettable Animal Clog Sale price: $39.99 (33%) Unfurgettable Quilted Clog $69.99 Unfurgettable Floral Band Clog Sale price: $44.99 (31%) Original price: $64.99 Classic Fleece Lined Metallic Gems Clog Sale price: $32.50 (50%) Alpine Clog Sale price: $54.99 (27%) Original price: $74.99 Classic Lined Graphic Shorty Sale price: $39.99 (47%) Unfurgettable Floral Embroidery Clog 184"
+    ],
+    [
+      "passage:crocs/home/9",
+      "Cozy Styles Slide 1 of 4 5 Colors Sale price: Sale price: $54.99 (21%) Original price: Original price: $69.99 2 Colors Sale price: $44.99 (44%) Original price: $79.99 4 Colors Classic Café Slipper $59.99 Classic Fleece Lined Metallic Gems Clog Sale price: $32.50 (50%) Original price: $64.99 3 Colors Sale price: $34.99 (30%) Original price: $49.99 1 Color Unfurgettable Quilted Clog $69.99"
+    ],
+    [
+      "passage:crocs/home/8",
+      "Make It Cozy Shop Cozy Unfurgettable Platform Clog Chalet Clog Classic Fuzz Scuff"
+    ],
+    [
+      "passage:crocs/page_3/1",
+      "Make It Cozy Style Size Color Filter & Sort 207 Unfurgettable Clog Sale price: Sale price: $54.99 (21%) Original price: Original price: $69.99 $30 Off $100 Unfurgettable Platform Clog $74.99 Unfurgettable Quilted Clog $69.99 Chalet Clog Sale price: $44.99 (44%) Original price: $79.99 Puffy Clog Sale price: $59.99 (20%) Original price: $74.99 Alpine Clog Sale price: $54.99 (27%) Unfurgettable Floral Band Clog Sale price: $44.99 (31%) Original price: $64.99 176 Unfurgettable Cozy Clog $39.99"
+    ],
+    [
+      "passage:crocs/page_3/0",
+      "You left something in your cart Go to Cart Shop Winter Favorites: Get $30 Off $100. Shop Now Discount Applied in Cart. Comfort Reigns New Doctor Doom Collection"
+    ],
+    [
+      "passage:crocs/home/0",
+      "You left something in your cart Go to Cart Shop Winter Favorites: Get $30 Off $100. Shop Now Discount Applied in Cart. Comfort Reigns New Doctor Doom Collection"
+    ],
+    [
+      "passage:crocs/page_2/0",
+      "You left something in your cart Go to Cart Shop Winter Favorites: Get $30 Off $100. Shop Now Discount Applied in Cart. Comfort Reigns New Doctor Doom Collection"
+    ],
+    [
+      "passage:crocs/page_4/1",
+      "Women's Fuzz & Fleece-Lined Shoes Style Size Color Filter & Sort 207 Unfurgettable Clog Sale price: Sale price: $54.99 (21%) Original price: Original price: $69.99 $30 Off $100 Chalet Clog Sale price: $44.99 (44%) Original price: $79.99 Unfurgettable Platform Clog $74.99 Classic Café Slipper $59.99 12323 Classic Lined Clog $34.99 to $59.99 6621 Baya Lined Clog $30.00 Classic Fuzz Scuff Sale price: $34.99 (30%) Original price: $49.99 Classic Lined Shorty Sale price: $44.99 (36%) 176"
+    ]
+  ],
+  "errors": [],
+  "input_tokens": 11259,
+  "output_tokens": 3394,
+  "attempts": 2,
+  "script": {
+    "focus": "Cozy lined winter styles in the Unfurgettable collection",
+    "scenes": [
+      {
+        "seconds": 3,
+        "image_id": "image:crocs/home/005.png",
+        "on_screen_text": "Cozy lined styles. Unfurgettable collection.",
+        "voiceover": "Get cozy this season in the Unfurgettable collection.",
+        "claims": [
+          {
+            "text": "Unfurgettable collection",
+            "source": "passage:crocs/page_4/2"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:crocs/page_3/005.jpg",
+        "on_screen_text": "Unfurgettable Cozy Clog: $39.99",
+        "voiceover": "Fuzzy-lined and fully bold: the Unfurgettable Cozy Clog, $39.99.",
+        "claims": [
+          {
+            "text": "Unfurgettable Cozy Clog is priced at $39.99",
+            "source": "passage:crocs/page_4/2"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:crocs/home/023.png",
+        "on_screen_text": "Unfurgettable Quilted Clog: $69.99",
+        "voiceover": "Quilted styles too, like the Unfurgettable Quilted Clog, $69.99.",
+        "claims": [
+          {
+            "text": "Unfurgettable Quilted Clog is priced at $69.99",
+            "source": "passage:crocs/page_4/2"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "Winter Favorites: $30 off $100",
+        "voiceover": "Plus, $30 off $100 on Winter Favorites.",
+        "claims": [
+          {
+            "text": "Winter Favorites: Get $30 Off $100",
+            "source": "passage:crocs/home/0"
+          }
+        ]
+      }
+    ],
+    "cta": "Shop the Unfurgettable collection now"
+  }
+}

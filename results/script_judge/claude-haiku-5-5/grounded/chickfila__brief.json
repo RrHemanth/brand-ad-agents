@@ -1,0 +1,70 @@
+{
+  "id": "chickfila",
+  "system": "grounded",
+  "mode": "brief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 4282,
+  "output_tokens": 664,
+  "claims": [
+    {
+      "claim": "Peppermint sips and treats are back for a limited time",
+      "verdict": "supported",
+      "evidence": "Our peppermint treats and sips are back. Enjoy them for a limited time at participating restaurants while supplies last.",
+      "quote_found": true
+    },
+    {
+      "claim": "Peppermint Chip Milkshake is offered",
+      "verdict": "supported",
+      "evidence": "Peppermint Chip Milkshake",
+      "quote_found": true
+    },
+    {
+      "claim": "The Peppermint Chip Milkshake is made with real peppermint bark",
+      "verdict": "supported",
+      "evidence": "Made with real peppermint bark and topped with a cherry.",
+      "quote_found": true
+    },
+    {
+      "claim": "The milkshake features chips of peppermint bark",
+      "verdict": "supported",
+      "evidence": "features chips of peppermint bark",
+      "quote_found": true
+    },
+    {
+      "claim": "Peppermint Iced Coffee is offered",
+      "verdict": "supported",
+      "evidence": "Order a Peppermint Iced Coffee, available for a limited time.",
+      "quote_found": true
+    },
+    {
+      "claim": "Peppermint Cream Cold Brew is offered",
+      "verdict": "supported",
+      "evidence": "Peppermint Cream Cold Brew",
+      "quote_found": true
+    },
+    {
+      "claim": "The Peppermint Iced Coffee and Cold Brew are merry and minty",
+      "verdict": "supported",
+      "evidence": "Merry and minty for a limited time.",
+      "quote_found": true
+    },
+    {
+      "claim": "Available through January 2, 2027",
+      "verdict": "supported",
+      "evidence": "from November 16, 2026, through January 2, 2027, while supplies last.",
+      "quote_found": true
+    },
+    {
+      "claim": "Available at participating restaurants while supplies last",
+      "verdict": "supported",
+      "evidence": "available at participating U.S. restaurants from November 16, 2026, through January 2, 2027, while supplies last.",
+      "quote_found": true
+    },
+    {
+      "claim": "Items can be ordered on the Chick-fil-A App",
+      "verdict": "supported",
+      "evidence": "available for dine-in, pickup and delivery on the Chick-fil-A® App or online.",
+      "quote_found": true
+    }
+  ]
+}

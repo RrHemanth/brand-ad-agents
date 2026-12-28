@@ -1,0 +1,93 @@
+{
+  "id": "redbull",
+  "system": "grounded",
+  "mode": "nobrief",
+  "query": "A seasonal \"Sleigh the season\" banner promoting a holiday gift-sorting game, where players can climb a leaderboard for a chance to win a VIP experience at Red Bull Cliff Diving, with a Learn More button.",
+  "passages": [
+    [
+      "passage:redbull/home/0",
+      "Sleigh the season Have you got what it takes to be a gift-sorting master? Play the game, improve your score and climb the leaderboard for a chance to win a VIP experience at Red Bull Cliff Diving!* Learn More Skip Energy Drinks"
+    ],
+    [
+      "passage:redbull/page_2/0",
+      "The Winter Edition Sugarfree NEW SEASONAL FLAVOR Also available with sugar Pistachio & Berries The Red Bull Winter Edition Sugarfree with the subtle taste of pistachio and hints of caramel, followed by a bright blend of berries and a smooth finish.* *Artificially flavored. Does not contain nuts. Red Bull gives you wiiings BENEFITS Stay alert The Red Bull Winter Edition Sugarfree contains caffeine that helps to improve concentration and increase alertness. Reduce fatigue"
+    ],
+    [
+      "passage:redbull/page_1/0",
+      "The Winter Edition NEW SEASONAL FLAVOR Also available without sugar Pistachio & Berries The Red Bull Winter Edition with the subtle taste of pistachio and hints of caramel, followed by a bright blend of berries and a smooth finish.* *Artificially flavored. Does not contain nuts. Red Bull gives you wiiings BENEFITS Stay alert The Red Bull Winter Edition contains caffeine that helps to improve concentration and increase alertness. Reduce fatigue"
+    ],
+    [
+      "passage:redbull/page_4/10",
+      "Riders returned to Red Bull Rampage's original Utah venue for 2026 © Christian Pondella / Red Bull Content Pool Before the weather complications, fans saw a display of the sport’s progression over the last 25 years. Szymon Godziek’s run was a top moment, featuring a committing double-drop to canyon gap, a no-fall-zone chute, and big tricks. The judges awarded him a score of 90, putting him in first place before the competition was called off."
+    ],
+    [
+      "passage:redbull/page_4/19",
+      "Men's livestream: Red Bull Rampage Top male freeride mountain bikers return to Utah for a high-stakes showcase on the most unforgiving terrain. Top male freeride mountain bikers return to Utah for a high-stakes showcase on the most unforgiving terrain. Watch Share Bike Want more of this? Welcome to the Bike Hub, where you will find an action-packed collection of two-wheel films, shows … Skip More like this"
+    ],
+    [
+      "passage:redbull/page_3/49",
+      "Moore was awarded the season wildcard for the 2026 WSL season and made her return to the tour she’d called home for over a decade, but this time with ‘Olena in tow. Champion, mother and role model, Carissa Moore inspires globally © World Surf League / Red Bull Content Pool"
+    ],
+    [
+      "passage:redbull/page_3/50",
+      "Four stops into the 2026 WSL CT season, Moore left no doubt she wasn’t on tour just to inspire, but to win. For the first time in over a decade, the Championship Tour returned to New Zealand, a spot that held fond memories for the Hawaiian: it was here she won her first CT as a rookie in 2010."
+    ],
+    [
+      "passage:redbull/page_2/6",
+      "I drink Red Bull for the motivation to land the tricks I’ve dreamed of doing for years Scottish street trials star Danny MacAskill is riding a wave of popularity for two-wheeled tricks. Check out his viral videos now. Trialbiking Danny MacAskill I love to enjoy a Red Bull on race days A former competitive swimmer, Great Britain’s Lucy Charles-Barclay made the switch to Ironman triathlons and is now a world champion. Triathlon Ironman Lucy Charles-Barclay"
+    ]
+  ],
+  "errors": [],
+  "input_tokens": 9988,
+  "output_tokens": 2703,
+  "attempts": 2,
+  "script": {
+    "focus": "Red Bull \"Sleigh the season\" holiday gift-sorting game with a chance to win a VIP experience at Red Bull Cliff Diving",
+    "scenes": [
+      {
+        "seconds": 4,
+        "image_id": "image:redbull/home/005.webp",
+        "on_screen_text": "Sleigh the season",
+        "voiceover": "Red Bull gives you wiiings. Sleigh the season!",
+        "claims": [
+          {
+            "text": "Red Bull gives you wiiings",
+            "source": "passage:redbull/page_1/0"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:redbull/page_1/035.jpg",
+        "on_screen_text": "Play. Score. Climb the leaderboard.",
+        "voiceover": "Are you a gift-sorting master? Play, improve your score, and climb the leaderboard.",
+        "claims": [
+          {
+            "text": "Play the gift-sorting game, improve your score and climb the leaderboard",
+            "source": "passage:redbull/home/0"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "A chance to win a VIP experience",
+        "voiceover": "You could win a VIP experience at Red Bull Cliff Diving.",
+        "claims": [
+          {
+            "text": "Players can climb the leaderboard for a chance to win a VIP experience at Red Bull Cliff Diving",
+            "source": "passage:redbull/home/0"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": null,
+        "on_screen_text": "Tap Learn More to play",
+        "voiceover": "Tap Learn More today.",
+        "claims": []
+      }
+    ],
+    "cta": "Tap Learn More to play"
+  }
+}

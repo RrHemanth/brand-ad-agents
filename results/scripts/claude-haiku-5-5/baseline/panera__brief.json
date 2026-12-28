@@ -1,0 +1,65 @@
+{
+  "id": "panera",
+  "system": "baseline",
+  "mode": "brief",
+  "query": "promote the MyPanera rewards program to new members",
+  "passages": [],
+  "errors": [],
+  "input_tokens": 4963,
+  "output_tokens": 2239,
+  "attempts": 2,
+  "script": {
+    "focus": "Promoting the MyPanera rewards program to new members",
+    "scenes": [
+      {
+        "seconds": 3,
+        "image_id": "image:panera/home/001.jpg",
+        "on_screen_text": "Join MyPanera rewards today",
+        "voiceover": "Hungry for something delicious? Join MyPanera.",
+        "claims": [
+          {
+            "text": "Panera offers a rewards program called MyPanera.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:panera/home/002.png",
+        "on_screen_text": "Coffee, bakery, and sandwiches, your way",
+        "voiceover": "Sip, snack, and sandwich your way with MyPanera.",
+        "claims": [
+          {
+            "text": "Panera sells sandwiches, drinks, and bakery items.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:panera/home/003.jpg",
+        "on_screen_text": "Pickup, delivery, or catering",
+        "voiceover": "Order for pickup, delivery, or catering, and join the fun.",
+        "claims": [
+          {
+            "text": "Panera offers pickup, delivery, and catering orders.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:panera/home/004.png",
+        "on_screen_text": "Treat yourself with MyPanera rewards",
+        "voiceover": "Sign up for MyPanera rewards and treat yourself.",
+        "claims": [
+          {
+            "text": "New customers can sign up for MyPanera rewards.",
+            "source": "none"
+          }
+        ]
+      }
+    ],
+    "cta": "Join MyPanera rewards today."
+  }
+}

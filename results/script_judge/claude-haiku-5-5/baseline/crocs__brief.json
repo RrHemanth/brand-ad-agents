@@ -1,0 +1,46 @@
+{
+  "id": "crocs",
+  "system": "baseline",
+  "mode": "brief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 5783,
+  "output_tokens": 345,
+  "claims": [
+    {
+      "claim": "Crocs has an Unfurgettable collection",
+      "verdict": "supported",
+      "evidence": "Unfurgettable - Crocs",
+      "quote_found": false
+    },
+    {
+      "claim": "The Unfurgettable collection includes cozy lined styles",
+      "verdict": "supported",
+      "evidence": "Unfurgettable Cozy Clog",
+      "quote_found": true
+    },
+    {
+      "claim": "The Unfurgettable collection includes clogs",
+      "verdict": "supported",
+      "evidence": "Unfurgettable Clog",
+      "quote_found": true
+    },
+    {
+      "claim": "The clogs are plush lined (plush lining)",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
+    },
+    {
+      "claim": "Jibbitz charms can be added to personalize the shoes",
+      "verdict": "supported",
+      "evidence": "Make it Yours with Jibbitz™ Charms",
+      "quote_found": true
+    },
+    {
+      "claim": "The Unfurgettable collection is available to shop now/today",
+      "verdict": "supported",
+      "evidence": "Shop Cozy",
+      "quote_found": true
+    }
+  ]
+}

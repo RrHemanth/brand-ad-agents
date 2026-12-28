@@ -1,0 +1,109 @@
+{
+  "id": "dyson",
+  "system": "grounded",
+  "mode": "brief",
+  "query": "promote the Dyson.com buying benefits, including flexible financing, free shipping and returns",
+  "passages": [
+    [
+      "passage:dyson/home/3",
+      "Dyson V9 Motorbar™ vacuum Lightweight and cordless with fade-free power and auto de-tangling. Shop now →"
+    ],
+    [
+      "passage:dyson/home/13",
+      "Celebrate now. Pay later. With PayPal and buy now, pay later options, festive shopping just got simpler. Learn more → WARNING: Avoid counterfeit products, websites and phishing emails. Protect yourself from fraudsters by only shopping direct from Dyson.com and authorized third party retailers. Learn more about scams and counterfeit machines."
+    ],
+    [
+      "passage:dyson/home/14",
+      "Dyson carefully monitors laws and regulations related to warranties and routinely updates its warranty terms and conditions. We endeavor to ensure that warranty terms included with products are updated as quickly as possible, but to ensure you are viewing the current warranty terms and conditions, please visit: The Dyson Limited Warranty Terms & Conditions. ^vs. original Dyson Airwrap™ multi-styler and dryer"
+    ],
+    [
+      "passage:dyson/page_2/1",
+      "You are unable to access dyson.com"
+    ],
+    [
+      "passage:dyson/home/4",
+      "Dyson Purifier Big+Quiet Formaldehyde BP03 Our quietest, most powerful air purifier. Buy from Dyson.com Buy Now, Pay Later Financing from 0% APR Free shipping All Dyson.com orders Price match promise Best price guaranteed Money-back guarantee Extended holiday returns"
+    ],
+    [
+      "passage:dyson/page_3/1",
+      "You are unable to access dyson.com"
+    ],
+    [
+      "passage:dyson/page_4/1",
+      "You are unable to access dyson.com"
+    ],
+    [
+      "passage:dyson/page_1/1",
+      "You are unable to access dyson.com"
+    ]
+  ],
+  "errors": [],
+  "input_tokens": 8268,
+  "output_tokens": 2943,
+  "attempts": 2,
+  "script": {
+    "focus": "Buying Dyson direct on Dyson.com: flexible financing, free shipping, and returns benefits",
+    "scenes": [
+      {
+        "seconds": 3,
+        "image_id": "image:dyson/home/010.webp",
+        "on_screen_text": "Shop Dyson.com direct",
+        "voiceover": "Dyson engineering, now easier to buy.",
+        "claims": [
+          {
+            "text": "Shoppers should buy direct from Dyson.com",
+            "source": "passage:dyson/home/13"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:dyson/home/022.jpg",
+        "on_screen_text": "Buy Now, Pay Later from 0% APR",
+        "voiceover": "Buy now, pay later, with financing from 0% APR.",
+        "claims": [
+          {
+            "text": "Buy Now, Pay Later financing from 0% APR is offered on Dyson.com",
+            "source": "passage:dyson/home/4"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": "image:dyson/home/016.webp",
+        "on_screen_text": "Free shipping on all Dyson.com orders",
+        "voiceover": "Free shipping on all Dyson.com orders.",
+        "claims": [
+          {
+            "text": "Free shipping applies to all Dyson.com orders",
+            "source": "passage:dyson/home/4"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": "image:dyson/home/026.webp",
+        "on_screen_text": "Extended holiday returns and money-back guarantee",
+        "voiceover": "Extended holiday returns and a money-back guarantee.",
+        "claims": [
+          {
+            "text": "Dyson.com offers extended holiday returns",
+            "source": "passage:dyson/home/4"
+          },
+          {
+            "text": "Dyson.com offers a money-back guarantee",
+            "source": "passage:dyson/home/4"
+          }
+        ]
+      },
+      {
+        "seconds": 2,
+        "image_id": null,
+        "on_screen_text": "Dyson.com: direct, protected, delivered",
+        "voiceover": "Shop direct at Dyson.com today.",
+        "claims": []
+      }
+    ],
+    "cta": "Shop Dyson.com today"
+  }
+}

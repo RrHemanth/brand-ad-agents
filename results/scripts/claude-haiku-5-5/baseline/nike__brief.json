@@ -1,0 +1,55 @@
+{
+  "id": "nike",
+  "system": "baseline",
+  "mode": "brief",
+  "query": "promote the Top Picks from Jordan sneakers",
+  "passages": [],
+  "errors": [],
+  "input_tokens": 7377,
+  "output_tokens": 2253,
+  "attempts": 2,
+  "script": {
+    "focus": "Top Picks from Jordan sneakers",
+    "scenes": [
+      {
+        "seconds": 3,
+        "image_id": "image:nike/home/006.jpg",
+        "on_screen_text": "Top Picks from Jordan",
+        "voiceover": "Step up. Push harder.",
+        "claims": []
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:nike/page_2/082.jpg",
+        "on_screen_text": "Jordan sneakers built for every move",
+        "voiceover": "Jordan's top picks are here. Built for every move you make.",
+        "claims": [
+          {
+            "text": "Top Picks from Jordan sneakers are available to shop.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:nike/page_2/108.jpg",
+        "on_screen_text": "Find your pair today",
+        "voiceover": "Lace up, own the court, and go after it.",
+        "claims": []
+      },
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "Shop Top Picks from Jordan now",
+        "voiceover": "Shop the Top Picks from Jordan now.",
+        "claims": [
+          {
+            "text": "Top Picks from Jordan sneakers are available to shop.",
+            "source": "none"
+          }
+        ]
+      }
+    ],
+    "cta": "Shop Top Picks from Jordan now"
+  }
+}

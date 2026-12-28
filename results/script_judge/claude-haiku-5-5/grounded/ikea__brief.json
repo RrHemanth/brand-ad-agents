@@ -1,0 +1,52 @@
+{
+  "id": "ikea",
+  "system": "grounded",
+  "mode": "brief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 8176,
+  "output_tokens": 499,
+  "claims": [
+    {
+      "claim": "IKEA Family members can save on iconic finds/favorites",
+      "verdict": "supported",
+      "evidence": "Save on iconic IKEA finds in-store and online thru 1/10",
+      "quote_found": true
+    },
+    {
+      "claim": "Save $14 on white BILLY bookcase",
+      "verdict": "supported",
+      "evidence": "Save $14 on white BILLY bookcase (31½×11×79½\") thru 1/10*",
+      "quote_found": true
+    },
+    {
+      "claim": "Save $20 on white LACK wall shelf",
+      "verdict": "supported",
+      "evidence": "Save $20 on white LACK wall shelf (11¾×74¾\") thru 1/10*",
+      "quote_found": true
+    },
+    {
+      "claim": "Save $70 on KURA twin bed",
+      "verdict": "supported",
+      "evidence": "Save $70 on KURA reversible twin bed thru 1/10*",
+      "quote_found": true
+    },
+    {
+      "claim": "Save $50 on STORKLINTA dresser",
+      "verdict": "supported",
+      "evidence": "Save $50 on white STORKLINTA 6-drawer dresser (55⅛x18⅞x29½)*",
+      "quote_found": true
+    },
+    {
+      "claim": "Offers are valid through 1/10",
+      "verdict": "supported",
+      "evidence": "IKEA Family and Business Network member offer valid online and in-store thru 1/10/27.",
+      "quote_found": true
+    },
+    {
+      "claim": "IKEA Family membership is free to join",
+      "verdict": "supported",
+      "evidence": "Want more savings? Join IKEA Family for free!",
+      "quote_found": true
+    }
+  ]
+}

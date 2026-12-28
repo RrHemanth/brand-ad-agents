@@ -1,0 +1,81 @@
+{
+  "id": "ikea",
+  "system": "baseline",
+  "mode": "nobrief",
+  "query": "The IKEA Winter Sale, led by a large \"Up to 50% off\" banner promoting hundreds of discounted items, with tiles for sofas and armchairs, rugs and textiles, TROFAST toy storage, and desks.",
+  "passages": [],
+  "errors": [],
+  "input_tokens": 8117,
+  "output_tokens": 3183,
+  "attempts": 2,
+  "script": {
+    "focus": "IKEA Winter Sale: up to 50% off hundreds of discounted items, including sofas and armchairs, rugs and textiles, TROFAST toy storage, and desks",
+    "scenes": [
+      {
+        "seconds": 3,
+        "image_id": null,
+        "on_screen_text": "IKEA Winter Sale: Up to 50% off",
+        "voiceover": "IKEA's Winter Sale is here, with up to 50% off.",
+        "claims": [
+          {
+            "text": "The IKEA Winter Sale is running now.",
+            "source": "none"
+          },
+          {
+            "text": "Up to 50% off on the sale.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:ikea/home/069.jpg",
+        "on_screen_text": "Hundreds of discounted items",
+        "voiceover": "Hundreds of discounted items, from sofas and armchairs to rugs and textiles.",
+        "claims": [
+          {
+            "text": "Hundreds of items are discounted in the sale.",
+            "source": "none"
+          },
+          {
+            "text": "Sofas and armchairs are included in the sale.",
+            "source": "none"
+          },
+          {
+            "text": "Rugs and textiles are included in the sale.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:ikea/page_3/016.jpg",
+        "on_screen_text": "TROFAST toy storage, now discounted",
+        "voiceover": "Find TROFAST toy storage and desks for less.",
+        "claims": [
+          {
+            "text": "TROFAST toy storage is discounted in the sale.",
+            "source": "none"
+          },
+          {
+            "text": "Desks are discounted in the sale.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:ikea/page_3/021.jpg",
+        "on_screen_text": "Shop the Winter Sale at IKEA",
+        "voiceover": "Shop affordable home essentials, online and in-store.",
+        "claims": [
+          {
+            "text": "IKEA sells home furnishings online and in-store in the US.",
+            "source": "none"
+          }
+        ]
+      }
+    ],
+    "cta": "Shop the Winter Sale at IKEA"
+  }
+}
