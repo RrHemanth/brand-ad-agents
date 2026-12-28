@@ -9,9 +9,11 @@ authors = [
 requires-python = ">=3.12"
 dependencies = [
     "anthropic>=2.25.0",
+    "faster-whisper>=1.2.1",
     "networkx>=3.7",
     "numpy>=2.5.5",
     "pillow>=13.0.0",
+    "piper-tts>=1.9.2",
     "playwright>=1.66.1",
     "pydantic>=2.14.4",
     "python-dotenv>=1.2.4",
@@ -32,3 +34,6 @@ dev = [
     "pytest>=9.2.0",
     "ruff>=0.17.8",
 ]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
