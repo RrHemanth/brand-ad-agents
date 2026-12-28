@@ -1,0 +1,46 @@
+{
+  "id": "apple",
+  "system": "grounded",
+  "mode": "brief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 6319,
+  "output_tokens": 381,
+  "claims": [
+    {
+      "claim": "Apple Certified Refurbished products offer savings of up to 15%.",
+      "verdict": "supported",
+      "evidence": "savings up to 15%",
+      "quote_found": true
+    },
+    {
+      "claim": "Each Apple Certified Refurbished product includes a one-year warranty.",
+      "verdict": "supported",
+      "evidence": "Apple Certified Refurbished products include a one‑year warranty",
+      "quote_found": true
+    },
+    {
+      "claim": "Each Apple Certified Refurbished product undergoes full functional testing.",
+      "verdict": "supported",
+      "evidence": "full functional testing",
+      "quote_found": true
+    },
+    {
+      "claim": "Buying refurbished gives an Apple device new life.",
+      "verdict": "supported",
+      "evidence": "Give an Apple device new life.",
+      "quote_found": true
+    },
+    {
+      "claim": "You can trade in an eligible device for credit toward your next purchase.",
+      "verdict": "supported",
+      "evidence": "Get credit toward your next purchase when you trade in an eligible device.",
+      "quote_found": true
+    },
+    {
+      "claim": "Apple Certified Refurbished products are available to shop now.",
+      "verdict": "supported",
+      "evidence": "Shop Refurbished",
+      "quote_found": true
+    }
+  ]
+}

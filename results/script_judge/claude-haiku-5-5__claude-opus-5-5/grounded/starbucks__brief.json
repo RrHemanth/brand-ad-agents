@@ -1,0 +1,40 @@
+{
+  "id": "starbucks",
+  "system": "grounded",
+  "mode": "brief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 4245,
+  "output_tokens": 415,
+  "claims": [
+    {
+      "claim": "Holiday treats are back at Starbucks.",
+      "verdict": "supported",
+      "evidence": "Our beloved holiday treats return",
+      "quote_found": true
+    },
+    {
+      "claim": "The Sugar Plum Cheese Danish is back at Starbucks.",
+      "verdict": "supported",
+      "evidence": "The Sugar Plum Cheese Danish, Snowman Cookie and Cranberry Bliss Bar® are back to sweeten the season.",
+      "quote_found": true
+    },
+    {
+      "claim": "The Snowman Cookie is back at Starbucks.",
+      "verdict": "supported",
+      "evidence": "The Sugar Plum Cheese Danish, Snowman Cookie and Cranberry Bliss Bar® are back to sweeten the season.",
+      "quote_found": true
+    },
+    {
+      "claim": "The Cranberry Bliss Bar is back at Starbucks.",
+      "verdict": "supported",
+      "evidence": "The Sugar Plum Cheese Danish, Snowman Cookie and Cranberry Bliss Bar® are back to sweeten the season.",
+      "quote_found": true
+    },
+    {
+      "claim": "Starbucks has a holiday menu available to view now.",
+      "verdict": "supported",
+      "evidence": "See the holiday menu",
+      "quote_found": true
+    }
+  ]
+}

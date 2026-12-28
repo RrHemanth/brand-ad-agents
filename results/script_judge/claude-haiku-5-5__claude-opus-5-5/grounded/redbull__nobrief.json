@@ -1,0 +1,46 @@
+{
+  "id": "redbull",
+  "system": "grounded",
+  "mode": "nobrief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 6091,
+  "output_tokens": 582,
+  "claims": [
+    {
+      "claim": "Red Bull is running a holiday promotion called \"Sleigh the season.\"",
+      "verdict": "supported",
+      "evidence": "Sleigh the season",
+      "quote_found": true
+    },
+    {
+      "claim": "Viewers can play a gift-sorting game.",
+      "verdict": "supported",
+      "evidence": "Have you got what it takes to be a gift-sorting master? Play the game",
+      "quote_found": true
+    },
+    {
+      "claim": "The game has a leaderboard that players can climb.",
+      "verdict": "supported",
+      "evidence": "improve your score and climb the leaderboard",
+      "quote_found": true
+    },
+    {
+      "claim": "Players can win a VIP experience at Red Bull Cliff Diving.",
+      "verdict": "supported",
+      "evidence": "for a chance to win a VIP experience at Red Bull Cliff Diving!*",
+      "quote_found": true
+    },
+    {
+      "claim": "Red Bull gives you wings (brand slogan).",
+      "verdict": "supported",
+      "evidence": "Red Bull gives you wiiings",
+      "quote_found": true
+    },
+    {
+      "claim": "More information is available through a \"Learn More\" link.",
+      "verdict": "supported",
+      "evidence": "Learn More",
+      "quote_found": true
+    }
+  ]
+}

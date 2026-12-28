@@ -1,0 +1,40 @@
+{
+  "id": "cocacola",
+  "system": "grounded",
+  "mode": "nobrief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 4256,
+  "output_tokens": 352,
+  "claims": [
+    {
+      "claim": "Coca-Cola has a Holiday Caravan.",
+      "verdict": "supported",
+      "evidence": "The Coca‑Cola Holiday Caravan",
+      "quote_found": true
+    },
+    {
+      "claim": "The Coca-Cola Holiday Caravan travels on the road (hit the road).",
+      "verdict": "supported",
+      "evidence": "the Coca‑Cola Holiday Caravan has traveled across North America",
+      "quote_found": true
+    },
+    {
+      "claim": "The Holiday Caravan has been bringing festive joy for decades.",
+      "verdict": "supported",
+      "evidence": "For decades, the Coca‑Cola Holiday Caravan has traveled across North America, bringing festive joy",
+      "quote_found": true
+    },
+    {
+      "claim": "The Holiday Caravan operates across North America.",
+      "verdict": "supported",
+      "evidence": "has traveled across North America",
+      "quote_found": true
+    },
+    {
+      "claim": "Viewers can tap Learn More to find out more about the Caravan.",
+      "verdict": "supported",
+      "evidence": "Learn More",
+      "quote_found": true
+    }
+  ]
+}

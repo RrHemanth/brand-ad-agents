@@ -1,0 +1,28 @@
+{
+  "id": "starbucks",
+  "system": "grounded",
+  "mode": "nobrief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 4209,
+  "output_tokens": 305,
+  "claims": [
+    {
+      "claim": "Starbucks offers gift cards.",
+      "verdict": "supported",
+      "evidence": "Starbucks gift cards are always a welcome surprise.",
+      "quote_found": true
+    },
+    {
+      "claim": "Starbucks gift cards are pitched as stocking stuffers.",
+      "verdict": "supported",
+      "evidence": "Perfect for every stocking",
+      "quote_found": true
+    },
+    {
+      "claim": "Starbucks eGift cards can be sent right away, with no wait.",
+      "verdict": "supported",
+      "evidence": "No need to wait. Send an eGift today.",
+      "quote_found": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "dominos",
+  "system": "grounded",
+  "mode": "brief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 4301,
+  "output_tokens": 448,
+  "claims": [
+    {
+      "claim": "Domino's offers a Weeklong Carryout deal at $7.99 each",
+      "verdict": "supported",
+      "evidence": "WEEKLONG CARRYOUT\nCARRY OUT FOR JUST $7.99 EACH.",
+      "quote_found": true
+    },
+    {
+      "claim": "The Perfect Combo costs $19.99",
+      "verdict": "supported",
+      "evidence": "THE PERFECT COMBO\nGET ALL OF THIS FOR JUST $19.99.",
+      "quote_found": true
+    },
+    {
+      "claim": "The Perfect Combo includes two medium 1-topping pizzas",
+      "verdict": "supported",
+      "evidence": "Get two medium 1-topping pizzas",
+      "quote_found": true
+    },
+    {
+      "claim": "The Perfect Combo includes two 16-piece bread bites",
+      "verdict": "supported",
+      "evidence": "throw in two orders of 16-piece bread bites",
+      "quote_found": true
+    },
+    {
+      "claim": "Prices are higher for some locations",
+      "verdict": "supported",
+      "evidence": "PRICES HIGHER FOR SOME LOCATIONS.",
+      "quote_found": true
+    },
+    {
+      "claim": "Carryout and combo deals can be ordered today",
+      "verdict": "supported",
+      "evidence": "CARRY OUT FOR JUST $7.99 EACH.",
+      "quote_found": true
+    }
+  ]
+}

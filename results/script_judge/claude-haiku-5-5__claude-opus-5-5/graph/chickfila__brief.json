@@ -1,0 +1,58 @@
+{
+  "id": "chickfila",
+  "system": "graph",
+  "mode": "brief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 4317,
+  "output_tokens": 912,
+  "claims": [
+    {
+      "claim": "Chick-fil-A's peppermint treats and sips are back",
+      "verdict": "supported",
+      "evidence": "Our peppermint treats and sips are back.",
+      "quote_found": true
+    },
+    {
+      "claim": "The Peppermint Chip Milkshake is available",
+      "verdict": "supported",
+      "evidence": "Sip on a Peppermint Cream Cold Brew, Peppermint Chip Milkshake, Peppermint Iced Coffee and Peppermint Chip Frosted Coffee for a limited time.",
+      "quote_found": true
+    },
+    {
+      "claim": "Peppermint Iced Coffee is available",
+      "verdict": "supported",
+      "evidence": "Order a Peppermint Iced Coffee, available for a limited time.",
+      "quote_found": true
+    },
+    {
+      "claim": "Peppermint Cream Cold Brew is available",
+      "verdict": "supported",
+      "evidence": "Peppermint Cream Cold Brew is made with a custom blend of cold-brewed coffee with our sweet cream blend and peppermint syrup and served over ice.",
+      "quote_found": true
+    },
+    {
+      "claim": "The Peppermint Chip Frosted Coffee is available",
+      "verdict": "supported",
+      "evidence": "The Peppermint Chip Frosted Coffee is made with real peppermint bark chips, and holiday spirit.",
+      "quote_found": true
+    },
+    {
+      "claim": "The peppermint items are available from Nov 16, 2026 to Jan 2, 2027",
+      "verdict": "supported",
+      "evidence": "available at participating U.S. restaurants from November 16, 2026, through January 2, 2027, while supplies last.",
+      "quote_found": true
+    },
+    {
+      "claim": "The peppermint items are available for a limited time",
+      "verdict": "supported",
+      "evidence": "Enjoy them for a limited time at participating restaurants while supplies last.",
+      "quote_found": true
+    },
+    {
+      "claim": "The peppermint items can be ordered on the Chick-fil-A App",
+      "verdict": "supported",
+      "evidence": "will be available for dine-in, pickup and delivery on the Chick-fil-A® App or online.",
+      "quote_found": true
+    }
+  ]
+}

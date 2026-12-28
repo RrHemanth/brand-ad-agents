@@ -1,0 +1,34 @@
+{
+  "id": "panera",
+  "system": "grounded",
+  "mode": "nobrief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 5471,
+  "output_tokens": 326,
+  "claims": [
+    {
+      "claim": "Panera offers a Wake-Up BLT Asiago Everything Bagel Stack.",
+      "verdict": "supported",
+      "evidence": "Skip the snooze button and make plans with our Wake-Up BLT Asiago Everything Bagel Stack.",
+      "quote_found": true
+    },
+    {
+      "claim": "The Wake-Up BLT Asiago Everything Bagel Stack has 570 calories.",
+      "verdict": "supported",
+      "evidence": "Wake-Up BLT Asiago Everything Bagel Stack\n570 Cal",
+      "quote_found": true
+    },
+    {
+      "claim": "Customers can start an order with Panera today.",
+      "verdict": "supported",
+      "evidence": "Start an Order",
+      "quote_found": true
+    },
+    {
+      "claim": "You get 500 bonus points on your first purchase.",
+      "verdict": "supported",
+      "evidence": "Get 500 bonus points with your first purchase. Offer valid for 14 days.",
+      "quote_found": true
+    }
+  ]
+}

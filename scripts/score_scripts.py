@@ -3,13 +3,13 @@ from pathlib import Path
 
 import yaml
 
-from brandads.claim_judge import ad_text
+from brandads.claim_judge import JUDGE_SUFFIX, ad_text
 from brandads.scoring import name_norm
 from brandads.script import SCRIPT_MODEL
 
 labels = {p.stem: yaml.safe_load(p.read_text()) for p in Path("evals/labels").glob("*.yaml")}
 scripts = Path("results/scripts") / SCRIPT_MODEL
-judged = Path("results/script_judge") / SCRIPT_MODEL
+judged = Path("results/script_judge") / (SCRIPT_MODEL + JUDGE_SUFFIX)
 covered_dir = Path("results/coverage_judge") / SCRIPT_MODEL
 
 

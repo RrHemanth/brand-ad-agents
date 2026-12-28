@@ -1,0 +1,46 @@
+{
+  "id": "chipotle",
+  "system": "graph",
+  "mode": "nobrief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 5583,
+  "output_tokens": 414,
+  "claims": [
+    {
+      "claim": "Chipotle is offering a $0 (zero-dollar) delivery fee.",
+      "verdict": "supported",
+      "evidence": "REAL FOOD. ZERO DELIVERY FEE.",
+      "quote_found": true
+    },
+    {
+      "claim": "The $0 delivery fee applies to Family Meals and entrées.",
+      "verdict": "supported",
+      "evidence": "From your favorite entrée to Family Meals, enjoy a $0 delivery fee* with code NEWYEAR",
+      "quote_found": true
+    },
+    {
+      "claim": "Use promo code NEWYEAR at checkout to get the offer.",
+      "verdict": "supported",
+      "evidence": "Use promo code NEWYEAR.",
+      "quote_found": true
+    },
+    {
+      "claim": "The offer is valid December 26 to 31, 2026.",
+      "verdict": "supported",
+      "evidence": "*Valid 12/26-12/31/2026 only.",
+      "quote_found": true
+    },
+    {
+      "claim": "The offer is available by ordering on Chipotle.com or the Chipotle app.",
+      "verdict": "supported",
+      "evidence": "Chipotle.com or Chipotle app only.",
+      "quote_found": true
+    },
+    {
+      "claim": "The promotion is a New Year savings offer.",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
+    }
+  ]
+}

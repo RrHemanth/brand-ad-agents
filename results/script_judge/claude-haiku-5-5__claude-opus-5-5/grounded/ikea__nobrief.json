@@ -1,0 +1,58 @@
+{
+  "id": "ikea",
+  "system": "grounded",
+  "mode": "nobrief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 8128,
+  "output_tokens": 855,
+  "claims": [
+    {
+      "claim": "The IKEA Winter Sale runs through 1/19",
+      "verdict": "supported",
+      "evidence": "The IKEA Winter Sale is here thru 1/19",
+      "quote_found": true
+    },
+    {
+      "claim": "The IKEA Winter Sale offers up to 50% off",
+      "verdict": "supported",
+      "evidence": "Up to 50% off\nSave on hundreds of items at the IKEA Winter Sale",
+      "quote_found": true
+    },
+    {
+      "claim": "Sofas and armchairs are up to 40% off",
+      "verdict": "supported",
+      "evidence": "Up to 40% off select sofas & armchairs",
+      "quote_found": true
+    },
+    {
+      "claim": "Rugs and textiles are up to 50% off",
+      "verdict": "supported",
+      "evidence": "Up to 50% off select rugs and textiles",
+      "quote_found": true
+    },
+    {
+      "claim": "TROFAST storage is discounted in the Winter Sale",
+      "verdict": "supported",
+      "evidence": "Up to 30% off select TROFAST toy storage",
+      "quote_found": true
+    },
+    {
+      "claim": "TROFAST storage is up to 50% off (voiceover over the 'up to 50% off' on-screen text)",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
+    },
+    {
+      "claim": "Desks are on sale in the Winter Sale",
+      "verdict": "supported",
+      "evidence": "Up to 30% off select desks",
+      "quote_found": true
+    },
+    {
+      "claim": "Desk chairs are on sale in the Winter Sale",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
+    }
+  ]
+}

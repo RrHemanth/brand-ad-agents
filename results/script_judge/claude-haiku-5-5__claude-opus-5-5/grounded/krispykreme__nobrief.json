@@ -1,0 +1,34 @@
+{
+  "id": "krispykreme",
+  "system": "grounded",
+  "mode": "nobrief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 5260,
+  "output_tokens": 734,
+  "claims": [
+    {
+      "claim": "Krispy Kreme has a Holiday Doughnuts lineup",
+      "verdict": "supported",
+      "evidence": "Explore our Holiday Doughnuts",
+      "quote_found": true
+    },
+    {
+      "claim": "The holiday lineup has four doughnuts: Original Glazed, Caramel Toffee Cheesecake, Sugar Cookie, and Hot Cocoa",
+      "verdict": "supported",
+      "evidence": "ORIGINAL GLAZED DOUGHNUT CARAMEL TOFFEE CHEESECAKE DOUGHNUT SUGAR COOKIE DOUGHNUT HOT COCOA DOUGHNUT",
+      "quote_found": true
+    },
+    {
+      "claim": "The holiday doughnuts are available November 3, 2026 through January 4, 2027",
+      "verdict": "supported",
+      "evidence": "Available November 3, 2026 through January 4, 2027 at participating shops.",
+      "quote_found": true
+    },
+    {
+      "claim": "The holiday doughnuts are available at participating shops",
+      "verdict": "supported",
+      "evidence": "at participating shops",
+      "quote_found": true
+    }
+  ]
+}

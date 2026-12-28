@@ -1,0 +1,40 @@
+{
+  "id": "cocacola",
+  "system": "graph",
+  "mode": "brief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 4272,
+  "output_tokens": 400,
+  "claims": [
+    {
+      "claim": "Coca-Cola is running a \"A Full Year of Favorites\" sweepstakes",
+      "verdict": "supported",
+      "evidence": "A Full Year of Favorites Could Be Yours",
+      "quote_found": true
+    },
+    {
+      "claim": "The prize is 24 Coca-Cola drinks a month for 12 months",
+      "verdict": "supported",
+      "evidence": "*Awarded as 24 drinks per month (or the equivalent) for 12 months.",
+      "quote_found": true
+    },
+    {
+      "claim": "Prize drinks include brands from vitaminwater to Sprite",
+      "verdict": "supported",
+      "evidence": "From vitaminwater to Sprite, and so much more, a year supply could be yours.",
+      "quote_found": true
+    },
+    {
+      "claim": "The sweepstakes ends March 31, 2027",
+      "verdict": "supported",
+      "evidence": "Ends at 11:59 PM ET on 3/31/27, with 8 entry periods.",
+      "quote_found": true
+    },
+    {
+      "claim": "You can enter now on the Coca-Cola website",
+      "verdict": "supported",
+      "evidence": "Enter today for a chance to win 24* of your favorite Coca-Cola drinks a month for an entire year.",
+      "quote_found": true
+    }
+  ]
+}

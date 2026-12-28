@@ -1,0 +1,46 @@
+{
+  "id": "nike",
+  "system": "grounded",
+  "mode": "brief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 9246,
+  "output_tokens": 434,
+  "claims": [
+    {
+      "claim": "Nike/Jordan has a 'Top Picks from Jordan' selection available to shop",
+      "verdict": "supported",
+      "evidence": "Top Picks from Jordan",
+      "quote_found": true
+    },
+    {
+      "claim": "Air Jordan 4 Pink Thunder is one of the Top Picks from Jordan",
+      "verdict": "supported",
+      "evidence": "Air Jordan 4 “Pink Thunder”",
+      "quote_found": true
+    },
+    {
+      "claim": "Air Jordan 1 Retro High OG Metal is one of the Top Picks from Jordan",
+      "verdict": "supported",
+      "evidence": "Air Jordan 1 Retro High OG “Metal”",
+      "quote_found": true
+    },
+    {
+      "claim": "Air Jordan 10 Retro Sacramento is one of the Top Picks from Jordan",
+      "verdict": "supported",
+      "evidence": "Air Jordan 10 Retro “Sacramento”",
+      "quote_found": true
+    },
+    {
+      "claim": "Air Jordan 41 Amethyst is one of the Top Picks from Jordan",
+      "verdict": "supported",
+      "evidence": "Air Jordan 41 \"Amethyst\"",
+      "quote_found": true
+    },
+    {
+      "claim": "The Top Picks from Jordan can be shopped today",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "krispykreme",
+  "system": "graph",
+  "mode": "brief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 5222,
+  "output_tokens": 384,
+  "claims": [
+    {
+      "claim": "Krispy Kreme has a rewards program called Krispy Kreme Rewards that you can join today",
+      "verdict": "supported",
+      "evidence": "Join Krispy Kreme Rewards today to earn points with every bite & sip",
+      "quote_found": true
+    },
+    {
+      "claim": "Members earn 10 points per dollar spent",
+      "verdict": "supported",
+      "evidence": "Every bite and sip will earn you 10 points for every $1 spent",
+      "quote_found": true
+    },
+    {
+      "claim": "Points can be earned in shop or on the app",
+      "verdict": "supported",
+      "evidence": "you’ll earn 10 points for every $1 you spend in shop or on the app",
+      "quote_found": true
+    },
+    {
+      "claim": "Joining gets you a free doughnut with your next purchase",
+      "verdict": "supported",
+      "evidence": "Get a free doughnut on us with your next purchase when you join Krispy Kreme Rewards today!",
+      "quote_found": true
+    },
+    {
+      "claim": "Purchases of food and drinks earn points that turn into free treats",
+      "verdict": "supported",
+      "evidence": "Earn points with every bite (and sip) & turn them into free treats.",
+      "quote_found": true
+    }
+  ]
+}

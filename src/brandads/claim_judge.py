@@ -1,9 +1,11 @@
+import os
 from typing import Literal
 
 import anthropic
 from pydantic import BaseModel, Field
 
-CLAIM_JUDGE_MODEL = "claude-sonnet-5-5"
+CLAIM_JUDGE_MODEL = os.environ.get("JUDGE_MODEL", "claude-sonnet-5-5")
+JUDGE_SUFFIX = "" if CLAIM_JUDGE_MODEL == "claude-sonnet-5-5" else f"__{CLAIM_JUDGE_MODEL}"
 
 
 class CheckedClaim(BaseModel):

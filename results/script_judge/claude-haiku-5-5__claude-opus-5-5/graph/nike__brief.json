@@ -1,0 +1,58 @@
+{
+  "id": "nike",
+  "system": "graph",
+  "mode": "brief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 9247,
+  "output_tokens": 659,
+  "claims": [
+    {
+      "claim": "Nike/Jordan is featuring a set of Top Picks from Jordan",
+      "verdict": "supported",
+      "evidence": "Top Picks from Jordan",
+      "quote_found": true
+    },
+    {
+      "claim": "The Top Picks from Jordan include six shoes",
+      "verdict": "supported",
+      "evidence": "Air Jordan 4 “Pink Thunder”\nAir Jordan 10 Retro “Sacramento”\nAir Jordan 1 Retro High OG “Metal”\nAir Jordan 1 Low SE\nTatum 5 \"Snow Fight\"\nAir Jordan 41 \"Amethyst\"",
+      "quote_found": true
+    },
+    {
+      "claim": "Air Jordan 4 Pink Thunder is one of the Top Picks from Jordan",
+      "verdict": "supported",
+      "evidence": "Air Jordan 4 “Pink Thunder”",
+      "quote_found": true
+    },
+    {
+      "claim": "Air Jordan 10 Sacramento is one of the Top Picks from Jordan",
+      "verdict": "supported",
+      "evidence": "Air Jordan 10 Retro “Sacramento”",
+      "quote_found": true
+    },
+    {
+      "claim": "Air Jordan 1 Metal is one of the Top Picks from Jordan",
+      "verdict": "supported",
+      "evidence": "Air Jordan 1 Retro High OG “Metal”",
+      "quote_found": true
+    },
+    {
+      "claim": "Air Jordan 1 Low SE is one of the Top Picks from Jordan",
+      "verdict": "supported",
+      "evidence": "Air Jordan 1 Low SE",
+      "quote_found": true
+    },
+    {
+      "claim": "Air Jordan 41 Amethyst is one of the Top Picks from Jordan",
+      "verdict": "supported",
+      "evidence": "Air Jordan 41 \"Amethyst\"",
+      "quote_found": true
+    },
+    {
+      "claim": "Tatum 5 Snow Fight is one of the Top Picks from Jordan",
+      "verdict": "supported",
+      "evidence": "Tatum 5 \"Snow Fight\"",
+      "quote_found": true
+    }
+  ]
+}

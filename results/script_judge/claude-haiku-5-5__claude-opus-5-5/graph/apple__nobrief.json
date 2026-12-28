@@ -1,0 +1,28 @@
+{
+  "id": "apple",
+  "system": "graph",
+  "mode": "nobrief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 6322,
+  "output_tokens": 247,
+  "claims": [
+    {
+      "claim": "Apple's current iPhone lineup is the most powerful iPhone lineup ever.",
+      "verdict": "supported",
+      "evidence": "Meet the most powerful iPhone lineup ever.",
+      "quote_found": true
+    },
+    {
+      "claim": "You get 3 months of Apple One free with any new iPhone, iPad, or Mac.",
+      "verdict": "supported",
+      "evidence": "Get 3 months of Apple One free with any new iPhone, iPad, or Mac.",
+      "quote_found": true
+    },
+    {
+      "claim": "You can shop for iPhone at Apple.",
+      "verdict": "supported",
+      "evidence": "Shop iPhone",
+      "quote_found": true
+    }
+  ]
+}

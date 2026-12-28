@@ -1,0 +1,46 @@
+{
+  "id": "panera",
+  "system": "graph",
+  "mode": "brief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 5497,
+  "output_tokens": 375,
+  "claims": [
+    {
+      "claim": "MyPanera members earn rewards toward free food (every bite brings you closer to free)",
+      "verdict": "supported",
+      "evidence": "Every bite brings you closer to FREE",
+      "quote_found": true
+    },
+    {
+      "claim": "Members earn 10 points per dollar spent",
+      "verdict": "supported",
+      "evidence": "Earn 10 points for every $1 you spend",
+      "quote_found": true
+    },
+    {
+      "claim": "New members get 500 bonus points as a first treat",
+      "verdict": "supported",
+      "evidence": "Get 500 bonus points with your first purchase.",
+      "quote_found": true
+    },
+    {
+      "claim": "The 500 bonus points offer is valid for 14 days",
+      "verdict": "supported",
+      "evidence": "Offer valid for 14 days.",
+      "quote_found": true
+    },
+    {
+      "claim": "Members get members-only perks, offers, savings, and surprises",
+      "verdict": "supported",
+      "evidence": "Enjoy members-only perks, offers, savings,and surprises.",
+      "quote_found": true
+    },
+    {
+      "claim": "The rewards program is called MyPanera and viewers can join it",
+      "verdict": "supported",
+      "evidence": "Join MyPanera",
+      "quote_found": true
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "wendys",
+  "system": "grounded",
+  "mode": "brief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 4315,
+  "output_tokens": 846,
+  "claims": [
+    {
+      "claim": "Wendy's has a new Peppermint Frosty lineup available now",
+      "verdict": "supported",
+      "evidence": "try our NEW Peppermint Frosty® lineup",
+      "quote_found": true
+    },
+    {
+      "claim": "The Frosty Key Tag costs $3",
+      "verdict": "supported",
+      "evidence": "buy a $3 Frosty® Key Tag",
+      "quote_found": true
+    },
+    {
+      "claim": "The Key Tag gets you a free Classic Jr. Frosty every day",
+      "verdict": "supported",
+      "evidence": "score a daily FREE Classic Jr. Frosty® with purchase from 11/11/26 through 12/31/27",
+      "quote_found": true
+    },
+    {
+      "claim": "90% of Key Tag proceeds benefit the Dave Thomas Foundation for Adoption",
+      "verdict": "supported",
+      "evidence": "90% of every Frosty Key Tag sold will benefit the Dave Thomas Foundation for Adoption®",
+      "quote_found": true
+    },
+    {
+      "claim": "Key Tags are available at Wendy's restaurants",
+      "verdict": "supported",
+      "evidence": "Available at participating U.S. Wendy’s® while supplies last.",
+      "quote_found": true
+    }
+  ]
+}

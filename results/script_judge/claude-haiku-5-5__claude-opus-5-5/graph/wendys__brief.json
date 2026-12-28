@@ -1,0 +1,52 @@
+{
+  "id": "wendys",
+  "system": "graph",
+  "mode": "brief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 4338,
+  "output_tokens": 525,
+  "claims": [
+    {
+      "claim": "Wendy's has a new Peppermint Frosty Swirl and Peppermint Frosty Fusion",
+      "verdict": "supported",
+      "evidence": "Meet the NEW Peppermint Frosty Swirl® and Peppermint Brownie Frosty Fusion®",
+      "quote_found": true
+    },
+    {
+      "claim": "Peppermint Frosty is available now",
+      "verdict": "supported",
+      "evidence": "try our NEW Peppermint Frosty® lineup",
+      "quote_found": true
+    },
+    {
+      "claim": "A Frosty Key Tag costs $3",
+      "verdict": "supported",
+      "evidence": "buy a $3 Frosty® Key Tag",
+      "quote_found": true
+    },
+    {
+      "claim": "The Key Tag gets you a free Classic Jr. Frosty every day with a purchase",
+      "verdict": "supported",
+      "evidence": "score a daily FREE Classic Jr. Frosty® with purchase from 11/11/26 through 12/31/27",
+      "quote_found": true
+    },
+    {
+      "claim": "90% of Key Tag sales benefit the Dave Thomas Foundation",
+      "verdict": "supported",
+      "evidence": "90% of every Frosty Key Tag sold will benefit the Dave Thomas Foundation for Adoption®",
+      "quote_found": true
+    },
+    {
+      "claim": "The offer is for a limited time only",
+      "verdict": "supported",
+      "evidence": "Limited time only participating U.S. Wendy’s®.",
+      "quote_found": true
+    },
+    {
+      "claim": "Available at Wendy's",
+      "verdict": "supported",
+      "evidence": "Available at participating U.S. Wendy’s® while supplies last.",
+      "quote_found": true
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "crocs",
+  "system": "grounded",
+  "mode": "nobrief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 5756,
+  "output_tokens": 628,
+  "claims": [
+    {
+      "claim": "Crocs is featuring new trend styles for the new year",
+      "verdict": "supported",
+      "evidence": "New Year. New Trends.",
+      "quote_found": true
+    },
+    {
+      "claim": "Crocs sells metallic-finish footwear",
+      "verdict": "supported",
+      "evidence": "Classic Tinted Metallic Clog",
+      "quote_found": true
+    },
+    {
+      "claim": "Crocs offers sparkle styles as part of its trend lineup",
+      "verdict": "supported",
+      "evidence": "Metallics, sparkle, and personality are in.",
+      "quote_found": true
+    },
+    {
+      "claim": "Crocs footwear is comfortable",
+      "verdict": "supported",
+      "evidence": "Comfort Reigns",
+      "quote_found": true
+    },
+    {
+      "claim": "Shoppers can shop a 'Trends' selection at Crocs",
+      "verdict": "supported",
+      "evidence": "Shop the Trends",
+      "quote_found": true
+    }
+  ]
+}

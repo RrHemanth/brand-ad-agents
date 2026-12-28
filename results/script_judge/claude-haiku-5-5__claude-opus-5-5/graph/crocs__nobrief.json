@@ -1,0 +1,34 @@
+{
+  "id": "crocs",
+  "system": "graph",
+  "mode": "nobrief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 5745,
+  "output_tokens": 582,
+  "claims": [
+    {
+      "claim": "Crocs offers metallic and sparkle styles as current trends",
+      "verdict": "supported",
+      "evidence": "Metallics, sparkle, and personality are in.",
+      "quote_found": true
+    },
+    {
+      "claim": "Crocs has a new trends lineup for the new year",
+      "verdict": "supported",
+      "evidence": "New Year. New Trends.",
+      "quote_found": true
+    },
+    {
+      "claim": "Crocs sells charms to personalize shoes",
+      "verdict": "supported",
+      "evidence": "Make it Yours with Jibbitz™ Charms",
+      "quote_found": true
+    },
+    {
+      "claim": "Trend styles can be shopped at Crocs (Shop the Trends)",
+      "verdict": "supported",
+      "evidence": "Shop the Trends",
+      "quote_found": true
+    }
+  ]
+}

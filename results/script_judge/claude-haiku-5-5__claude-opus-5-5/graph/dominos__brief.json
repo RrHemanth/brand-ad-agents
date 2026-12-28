@@ -1,0 +1,64 @@
+{
+  "id": "dominos",
+  "system": "graph",
+  "mode": "brief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 4332,
+  "output_tokens": 1162,
+  "claims": [
+    {
+      "claim": "Domino's has a Weeklong Carryout deal at $7.99 each",
+      "verdict": "supported",
+      "evidence": "WEEKLONG CARRYOUT\nCARRY OUT FOR JUST $7.99 EACH.",
+      "quote_found": true
+    },
+    {
+      "claim": "The New Domino with 3 toppings is part of the $7.99 carryout deal",
+      "verdict": "supported",
+      "evidence": "or the NEW Domino™ with 3 toppings",
+      "quote_found": true
+    },
+    {
+      "claim": "The New Domino comes in 6 crusts",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
+    },
+    {
+      "claim": "A Large 1-topping pizza is part of the $7.99 carryout deal",
+      "verdict": "supported",
+      "evidence": "carry out a Large 1-topping pizza on any of our 6 delicious crusts",
+      "quote_found": true
+    },
+    {
+      "claim": "8-piece wings are part of the $7.99 carryout deal",
+      "verdict": "supported",
+      "evidence": "8-piece wings or boneless chicken",
+      "quote_found": true
+    },
+    {
+      "claim": "The Perfect Combo costs $19.99",
+      "verdict": "supported",
+      "evidence": "THE PERFECT COMBO\nGET ALL OF THIS FOR JUST $19.99.",
+      "quote_found": true
+    },
+    {
+      "claim": "The Perfect Combo includes two pizzas plus two orders of bread bites",
+      "verdict": "supported",
+      "evidence": "Get two medium 1-topping pizzas or two of the NEW 1-topping Dominos. Then, throw in two orders of 16-piece bread bites",
+      "quote_found": true
+    },
+    {
+      "claim": "Prices are higher at some locations",
+      "verdict": "supported",
+      "evidence": "PRICES HIGHER FOR SOME LOCATIONS.",
+      "quote_found": true
+    },
+    {
+      "claim": "You can order carryout at Domino's",
+      "verdict": "supported",
+      "evidence": "Pizza Delivery & Carryout",
+      "quote_found": false
+    }
+  ]
+}

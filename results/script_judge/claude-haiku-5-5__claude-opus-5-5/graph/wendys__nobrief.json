@@ -1,0 +1,34 @@
+{
+  "id": "wendys",
+  "system": "graph",
+  "mode": "nobrief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 4270,
+  "output_tokens": 249,
+  "claims": [
+    {
+      "claim": "The Dave's Single Combo costs $7.99",
+      "verdict": "supported",
+      "evidence": "Score this classic combo for just $7.99",
+      "quote_found": true
+    },
+    {
+      "claim": "The combo includes a Dave's Single, a small Fry, and a small Soft Drink",
+      "verdict": "supported",
+      "evidence": "get a Dave’s Single®, a small Fry and a small Soft Drink",
+      "quote_found": true
+    },
+    {
+      "claim": "The combo deal is available to order today",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
+    },
+    {
+      "claim": "The combo can be ordered at Wendy's",
+      "verdict": "supported",
+      "evidence": "Order Now",
+      "quote_found": true
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "lego",
+  "system": "graph",
+  "mode": "brief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 7120,
+  "output_tokens": 322,
+  "claims": [
+    {
+      "claim": "LEGO has a loyalty program that members can join to unlock member benefits.",
+      "verdict": "supported",
+      "evidence": "Join our loyalty program and unlock member benefits right away!",
+      "quote_found": true
+    },
+    {
+      "claim": "Members earn points with every purchase.",
+      "verdict": "supported",
+      "evidence": "Start earning loyalty points with every purchase",
+      "quote_found": true
+    },
+    {
+      "claim": "Points can be redeemed for savings, rewards, and experiences.",
+      "verdict": "supported",
+      "evidence": "which you can redeem for savings, rewards, experiences and more",
+      "quote_found": true
+    },
+    {
+      "claim": "Member-only rewards include LEGO gear, special discounts, and LEGOLAND tickets.",
+      "verdict": "supported",
+      "evidence": "Member-only rewards\nLEGO gear, special discounts, LEGOLAND tickets and more.",
+      "quote_found": true
+    }
+  ]
+}

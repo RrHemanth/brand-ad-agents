@@ -1,0 +1,28 @@
+{
+  "id": "krispykreme",
+  "system": "grounded",
+  "mode": "brief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 5189,
+  "output_tokens": 275,
+  "claims": [
+    {
+      "claim": "Krispy Kreme has a rewards program called Krispy Kreme Rewards.",
+      "verdict": "supported",
+      "evidence": "Join Krispy Kreme Rewards for Tasty Rewards & Hot Deals",
+      "quote_found": true
+    },
+    {
+      "claim": "Members earn 10 points for every dollar spent in shop or on the app.",
+      "verdict": "supported",
+      "evidence": "you’ll earn 10 points for every $1 you spend in shop or on the app",
+      "quote_found": true
+    },
+    {
+      "claim": "Joining today gets you a free doughnut with your next purchase.",
+      "verdict": "supported",
+      "evidence": "Get a free doughnut on us with your next purchase when you join Krispy Kreme Rewards today!",
+      "quote_found": true
+    }
+  ]
+}

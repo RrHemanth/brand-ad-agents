@@ -1,0 +1,52 @@
+{
+  "id": "dyson",
+  "system": "graph",
+  "mode": "brief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 2917,
+  "output_tokens": 392,
+  "claims": [
+    {
+      "claim": "Dyson products can be bought directly from Dyson.com",
+      "verdict": "supported",
+      "evidence": "Buy from Dyson.com",
+      "quote_found": true
+    },
+    {
+      "claim": "Buy now, pay later financing is available",
+      "verdict": "supported",
+      "evidence": "Buy Now, Pay Later",
+      "quote_found": true
+    },
+    {
+      "claim": "Financing is available from 0% APR",
+      "verdict": "supported",
+      "evidence": "Financing from 0% APR",
+      "quote_found": true
+    },
+    {
+      "claim": "Free shipping on all Dyson.com orders",
+      "verdict": "supported",
+      "evidence": "Free shipping\nAll Dyson.com orders",
+      "quote_found": true
+    },
+    {
+      "claim": "Extended holiday returns are offered",
+      "verdict": "supported",
+      "evidence": "Extended holiday returns",
+      "quote_found": true
+    },
+    {
+      "claim": "Dyson offers a money-back guarantee",
+      "verdict": "supported",
+      "evidence": "Money-back guarantee",
+      "quote_found": true
+    },
+    {
+      "claim": "Best price is guaranteed",
+      "verdict": "supported",
+      "evidence": "Price match promise\nBest price guaranteed",
+      "quote_found": true
+    }
+  ]
+}

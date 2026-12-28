@@ -1,0 +1,34 @@
+{
+  "id": "panera",
+  "system": "grounded",
+  "mode": "brief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 5494,
+  "output_tokens": 265,
+  "claims": [
+    {
+      "claim": "MyPanera rewards can be redeemed for free Panera favorites",
+      "verdict": "supported",
+      "evidence": "Redeem for FREE Panera faves.",
+      "quote_found": true
+    },
+    {
+      "claim": "MyPanera members earn 10 points per dollar spent",
+      "verdict": "supported",
+      "evidence": "Earn 10 points for every $1 you spend",
+      "quote_found": true
+    },
+    {
+      "claim": "New members get 500 bonus points on their first purchase",
+      "verdict": "supported",
+      "evidence": "Get 500 bonus points with your first purchase.",
+      "quote_found": true
+    },
+    {
+      "claim": "You can join MyPanera and start earning rewards today",
+      "verdict": "supported",
+      "evidence": "Become a member and start earning rewards today.",
+      "quote_found": true
+    }
+  ]
+}

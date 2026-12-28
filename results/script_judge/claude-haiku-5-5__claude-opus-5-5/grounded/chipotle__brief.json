@@ -1,0 +1,40 @@
+{
+  "id": "chipotle",
+  "system": "grounded",
+  "mode": "brief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 5580,
+  "output_tokens": 621,
+  "claims": [
+    {
+      "claim": "Chipotle has a rewards program called Chipotle Rewards where free food adds up",
+      "verdict": "supported",
+      "evidence": "WHERE FREE CHIPOTLE KEEPS ADDING UP",
+      "quote_found": true
+    },
+    {
+      "claim": "You can sign up for Chipotle Rewards in the app",
+      "verdict": "supported",
+      "evidence": "simply sign up for the Chipotle rewards program through the app or website",
+      "quote_found": true
+    },
+    {
+      "claim": "Members earn 10 points per dollar spent",
+      "verdict": "supported",
+      "evidence": "you’ll earn reward points on every order—10 points per $1 spent",
+      "quote_found": true
+    },
+    {
+      "claim": "Points can be redeemed for a free entrée or burrito",
+      "verdict": "supported",
+      "evidence": "You can then redeem those points for free food like a Chipotle free entrée or even a Chipotle free burrito.",
+      "quote_found": true
+    },
+    {
+      "claim": "Chipotle Rewards is open to join now",
+      "verdict": "supported",
+      "evidence": "Get in now before the next drop.",
+      "quote_found": true
+    }
+  ]
+}

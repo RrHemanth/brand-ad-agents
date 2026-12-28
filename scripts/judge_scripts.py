@@ -1,4 +1,5 @@
 import json
+import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
@@ -6,20 +7,21 @@ import anthropic
 import yaml
 from dotenv import load_dotenv
 
-from brandads.claim_judge import CLAIM_JUDGE_MODEL, check_claims
+from brandads.claim_judge import CLAIM_JUDGE_MODEL, JUDGE_SUFFIX, check_claims
 from brandads.grounding import in_text, snapshot_text
 from brandads.script import SCRIPT_MODEL
 from brandads.snapshot import SNAPSHOT_DIR, load_text
 
+systems = set(sys.argv[1:])  # e.g. graph grounded; empty = all
 load_dotenv()
 client = anthropic.Anthropic()
 brands = {b["id"]: b for b in yaml.safe_load(open("evals/brands.yaml"))}
 src_root = Path("results/scripts") / SCRIPT_MODEL
-out_root = Path("results/script_judge") / SCRIPT_MODEL
+out_root = Path("results/script_judge") / (SCRIPT_MODEL + JUDGE_SUFFIX)
 
 jobs = [p for p in sorted(src_root.glob("*/*.json"))
-        if not (out_root / p.parent.name / p.name).exists()]
-print(f"{len(jobs)} scripts to judge")
+        if (not systems or p.parent.name in systems) and not (out_root / p.parent.name / p.name).exists()]
+print(f"judge: {CLAIM_JUDGE_MODEL}   {len(jobs)} scripts to judge")
 
 
 def run(path: Path) -> str:

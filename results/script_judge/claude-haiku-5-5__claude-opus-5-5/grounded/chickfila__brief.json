@@ -1,0 +1,58 @@
+{
+  "id": "chickfila",
+  "system": "grounded",
+  "mode": "brief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 4262,
+  "output_tokens": 998,
+  "claims": [
+    {
+      "claim": "Chick-fil-A's peppermint drinks and treats are available for a limited time only.",
+      "verdict": "supported",
+      "evidence": "Sip on a Peppermint Cream Cold Brew, Peppermint Chip Milkshake, Peppermint Iced Coffee and Peppermint Chip Frosted Coffee for a limited time.",
+      "quote_found": true
+    },
+    {
+      "claim": "The peppermint drinks are back (a returning seasonal offering).",
+      "verdict": "supported",
+      "evidence": "Our peppermint treats and sips are back.",
+      "quote_found": true
+    },
+    {
+      "claim": "The Peppermint Chip Milkshake is available.",
+      "verdict": "supported",
+      "evidence": "The most festive milkshake of the season is here.",
+      "quote_found": true
+    },
+    {
+      "claim": "The Peppermint Chip Milkshake is topped with a cherry.",
+      "verdict": "supported",
+      "evidence": "Made with real peppermint bark and topped with a cherry.",
+      "quote_found": true
+    },
+    {
+      "claim": "Peppermint Iced Coffee is available.",
+      "verdict": "supported",
+      "evidence": "Order a Peppermint Iced Coffee, available for a limited time.",
+      "quote_found": true
+    },
+    {
+      "claim": "The Peppermint Iced Coffee is served over ice.",
+      "verdict": "supported",
+      "evidence": "sweetened with pure cane syrup and peppermint syrup and served over ice",
+      "quote_found": true
+    },
+    {
+      "claim": "A peppermint cold brew drink is available.",
+      "verdict": "supported",
+      "evidence": "Peppermint Cream Cold Brew",
+      "quote_found": true
+    },
+    {
+      "claim": "The peppermint items can be ordered on the Chick-fil-A App, starting today.",
+      "verdict": "supported",
+      "evidence": "will be available for dine-in, pickup and delivery on the Chick-fil-A® App or online",
+      "quote_found": true
+    }
+  ]
+}

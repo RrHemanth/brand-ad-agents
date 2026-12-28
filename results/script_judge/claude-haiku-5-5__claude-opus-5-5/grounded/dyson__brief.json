@@ -1,0 +1,46 @@
+{
+  "id": "dyson",
+  "system": "grounded",
+  "mode": "brief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 2909,
+  "output_tokens": 553,
+  "claims": [
+    {
+      "claim": "You can buy direct from Dyson.com",
+      "verdict": "supported",
+      "evidence": "Buy from Dyson.com",
+      "quote_found": true
+    },
+    {
+      "claim": "Dyson.com sells vacuums and air purifiers",
+      "verdict": "supported",
+      "evidence": "Air purifiers & heaters",
+      "quote_found": true
+    },
+    {
+      "claim": "Buy now, pay later option is available",
+      "verdict": "supported",
+      "evidence": "Buy Now, Pay Later",
+      "quote_found": true
+    },
+    {
+      "claim": "Financing is available from 0% APR",
+      "verdict": "supported",
+      "evidence": "Financing from 0% APR",
+      "quote_found": true
+    },
+    {
+      "claim": "Free shipping on all Dyson.com orders",
+      "verdict": "supported",
+      "evidence": "All Dyson.com orders",
+      "quote_found": true
+    },
+    {
+      "claim": "Extended holiday returns are offered",
+      "verdict": "supported",
+      "evidence": "Extended holiday returns",
+      "quote_found": true
+    }
+  ]
+}

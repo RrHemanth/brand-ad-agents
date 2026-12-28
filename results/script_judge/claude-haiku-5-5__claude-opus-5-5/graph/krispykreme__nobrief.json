@@ -1,0 +1,58 @@
+{
+  "id": "krispykreme",
+  "system": "graph",
+  "mode": "nobrief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 5258,
+  "output_tokens": 1396,
+  "claims": [
+    {
+      "claim": "Krispy Kreme is offering a lineup of holiday doughnuts.",
+      "verdict": "supported",
+      "evidence": "Explore our Holiday Doughnuts",
+      "quote_found": true
+    },
+    {
+      "claim": "The holiday lineup has four doughnuts.",
+      "verdict": "supported",
+      "evidence": "ORIGINAL GLAZED DOUGHNUT\nCARAMEL TOFFEE CHEESECAKE DOUGHNUT\nSUGAR COOKIE DOUGHNUT\nHOT COCOA DOUGHNUT",
+      "quote_found": true
+    },
+    {
+      "claim": "Original Glazed is one of the holiday doughnuts.",
+      "verdict": "supported",
+      "evidence": "ORIGINAL GLAZED DOUGHNUT",
+      "quote_found": true
+    },
+    {
+      "claim": "Caramel Toffee Cheesecake is one of the holiday doughnuts.",
+      "verdict": "supported",
+      "evidence": "Three all-new holiday doughnuts inspired by favorite seasonal treats, Sugar Cookie, Caramel Toffee Cheesecake, and Hot Cocoa.",
+      "quote_found": true
+    },
+    {
+      "claim": "Sugar Cookie is one of the holiday doughnuts.",
+      "verdict": "supported",
+      "evidence": "Three all-new holiday doughnuts inspired by favorite seasonal treats, Sugar Cookie, Caramel Toffee Cheesecake, and Hot Cocoa.",
+      "quote_found": true
+    },
+    {
+      "claim": "Hot Cocoa is one of the holiday doughnuts.",
+      "verdict": "supported",
+      "evidence": "Three all-new holiday doughnuts inspired by favorite seasonal treats, Sugar Cookie, Caramel Toffee Cheesecake, and Hot Cocoa.",
+      "quote_found": true
+    },
+    {
+      "claim": "The holiday doughnuts are available from November 3, 2026 through January 4, 2027.",
+      "verdict": "supported",
+      "evidence": "Available November 3, 2026 through January 4, 2027 at participating shops.",
+      "quote_found": true
+    },
+    {
+      "claim": "The holiday doughnuts can be bought by the dozen to share.",
+      "verdict": "supported",
+      "evidence": "Share a dozen and make every celebration a little merrier!",
+      "quote_found": true
+    }
+  ]
+}

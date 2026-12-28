@@ -1,0 +1,40 @@
+{
+  "id": "chickfila",
+  "system": "grounded",
+  "mode": "nobrief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 4238,
+  "output_tokens": 343,
+  "claims": [
+    {
+      "claim": "Chick-fil-A offers chicken sandwiches and more for pickup or delivery.",
+      "verdict": "supported",
+      "evidence": "Delicious Chicken Sandwiches & More for Pickup or Delivery",
+      "quote_found": true
+    },
+    {
+      "claim": "Customers can order pickup of what they want, when they want.",
+      "verdict": "supported",
+      "evidence": "Pick up what you want, when you want",
+      "quote_found": true
+    },
+    {
+      "claim": "Chick-fil-A offers delivery when you need it.",
+      "verdict": "supported",
+      "evidence": "Delivery when you need it",
+      "quote_found": true
+    },
+    {
+      "claim": "Chick-fil-A offers catering for get-togethers.",
+      "verdict": "supported",
+      "evidence": "order Chick-fil-A® Catering to make get-togethers easy and guests pleased",
+      "quote_found": true
+    },
+    {
+      "claim": "Pickup, delivery, and catering orders can be placed today.",
+      "verdict": "supported",
+      "evidence": "Start a pickup order",
+      "quote_found": true
+    }
+  ]
+}

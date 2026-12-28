@@ -1,0 +1,40 @@
+{
+  "id": "redbull",
+  "system": "graph",
+  "mode": "brief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 6104,
+  "output_tokens": 371,
+  "claims": [
+    {
+      "claim": "Red Bull Winter Edition is a new product/flavor",
+      "verdict": "supported",
+      "evidence": "NEW SEASONAL FLAVOR",
+      "quote_found": true
+    },
+    {
+      "claim": "The Winter Edition flavor is Pistachio and Berries",
+      "verdict": "supported",
+      "evidence": "Red Bull Winter Edition: Pistachio & Berries Energy Drink",
+      "quote_found": false
+    },
+    {
+      "claim": "The flavor has subtle pistachio, caramel hints, and bright berries",
+      "verdict": "supported",
+      "evidence": "with the subtle taste of pistachio and hints of caramel, followed by a bright blend of berries",
+      "quote_found": true
+    },
+    {
+      "claim": "Winter Edition contains caffeine that helps you stay alert",
+      "verdict": "supported",
+      "evidence": "The Red Bull Winter Edition contains caffeine that helps to improve concentration and increase alertness.",
+      "quote_found": true
+    },
+    {
+      "claim": "Winter Edition is available both with and without sugar",
+      "verdict": "supported",
+      "evidence": "Also available without sugar",
+      "quote_found": true
+    }
+  ]
+}

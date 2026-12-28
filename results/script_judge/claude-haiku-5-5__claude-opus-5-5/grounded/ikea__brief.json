@@ -1,0 +1,52 @@
+{
+  "id": "ikea",
+  "system": "grounded",
+  "mode": "brief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 8135,
+  "output_tokens": 497,
+  "claims": [
+    {
+      "claim": "IKEA Family members save on iconic IKEA picks",
+      "verdict": "supported",
+      "evidence": "Save on iconic IKEA finds in-store and online thru 1/10",
+      "quote_found": true
+    },
+    {
+      "claim": "Save $14 on the white BILLY bookcase",
+      "verdict": "supported",
+      "evidence": "Save $14 on white BILLY bookcase (31½×11×79½\") thru 1/10*",
+      "quote_found": true
+    },
+    {
+      "claim": "Save $20 on LACK",
+      "verdict": "supported",
+      "evidence": "Save $20 on white LACK wall shelf (11¾×74¾\") thru 1/10*",
+      "quote_found": true
+    },
+    {
+      "claim": "Save $70 on the KURA reversible twin bed",
+      "verdict": "supported",
+      "evidence": "Save $70 on KURA reversible twin bed thru 1/10*",
+      "quote_found": true
+    },
+    {
+      "claim": "The savings are for IKEA Family members",
+      "verdict": "supported",
+      "evidence": "IKEA Family and Business Network member offer valid online and in-store thru 1/10/27.",
+      "quote_found": true
+    },
+    {
+      "claim": "Joining IKEA Family is free",
+      "verdict": "supported",
+      "evidence": "Join IKEA Family for free!",
+      "quote_found": true
+    },
+    {
+      "claim": "The offers run through January 10",
+      "verdict": "supported",
+      "evidence": "Price valid Nov 16, 2026 - Jan 10, 2027 or while supply lasts",
+      "quote_found": true
+    }
+  ]
+}

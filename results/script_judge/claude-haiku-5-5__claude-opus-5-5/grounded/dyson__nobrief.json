@@ -1,0 +1,40 @@
+{
+  "id": "dyson",
+  "system": "grounded",
+  "mode": "nobrief",
+  "judge": "claude-opus-5-5",
+  "input_tokens": 2874,
+  "output_tokens": 353,
+  "claims": [
+    {
+      "claim": "Dyson offers a hair care product range.",
+      "verdict": "supported",
+      "evidence": "Hair care products",
+      "quote_found": true
+    },
+    {
+      "claim": "Customers can save up to $150 across the Dyson hair care range.",
+      "verdict": "supported",
+      "evidence": "Save up to $150 across the hair care range",
+      "quote_found": true
+    },
+    {
+      "claim": "Dyson has a Plum and copper collection.",
+      "verdict": "supported",
+      "evidence": "Dyson Airwrap i.d.™ multi-styler and dryer Straight+Wavy (Plum/Copper)",
+      "quote_found": true
+    },
+    {
+      "claim": "The Plum and copper collection comes with exclusive, complimentary accessories.",
+      "verdict": "supported",
+      "evidence": "The Plum and copper collection with exclusive, complimentary accessories.",
+      "quote_found": true
+    },
+    {
+      "claim": "The products can be bought at Dyson.com.",
+      "verdict": "supported",
+      "evidence": "Buy from Dyson.com",
+      "quote_found": true
+    }
+  ]
+}
