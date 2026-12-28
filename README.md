@@ -1,6 +1,8 @@
-# brand-ad-agents
+# BrandCast: Grounded Multimodal Agents for Website-to-TV Ad Generation
 
-Give it a brand's website and an optional brief, and it makes a finished 15-second CTV ad: script, product images, voiceover, music and an end card. It takes under 3 minutes and costs about 3¢ per ad.
+**A multi-agent LangGraph pipeline that uses multimodal models to turn any brand's website into a finished 15-second TV ad, grounded in facts from the brand's own site.**
+
+Give it a brand URL and an optional brief (like "holiday sale"). It crawls the site, extracts the products and offers, builds a knowledge graph, and retrieves the facts that matter for the brief. Then a Copywriter agent and a Critic agent go back and forth on the script until every claim is supported. The final ad comes with real product images, a voiceover, music and an end card, in under 3 minutes for about 3¢.
 
 <p align="center">
   <img src="docs/ad_krispykreme.gif" width="560" alt="Krispy Kreme ad generated from krispykreme.com">
