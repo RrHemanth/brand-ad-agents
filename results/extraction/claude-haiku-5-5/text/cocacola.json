@@ -28,5 +28,29 @@
       "Fanta"
     ],
     "homepage_feature": "Promotes the Coca-Cola Holiday Caravan, which travels across North America bringing festive holiday joy, with a \"Learn More\" button."
-  }
+  },
+  "profile_raw": {
+    "summary": "Coca-Cola sells sodas, juices, teas, and bottled waters, along with promotions, sweepstakes, and brand experiences for drink fans in the United States.",
+    "slogan": null,
+    "colors": [
+      "#000000",
+      "#FFFFFF",
+      "#EEEEEE"
+    ],
+    "tone": [
+      "festive",
+      "playful",
+      "upbeat",
+      "friendly"
+    ],
+    "products": [
+      "Sprite",
+      "vitaminwater",
+      "Simply",
+      "Diet Coke",
+      "Fanta"
+    ],
+    "homepage_feature": "Promotes the Coca-Cola Holiday Caravan, which travels across North America bringing festive holiday joy, with a \"Learn More\" button."
+  },
+  "slogan_dropped": false
 }

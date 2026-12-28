@@ -27,5 +27,28 @@
       "STORKLINTA 6-drawer dresser"
     ],
     "homepage_feature": "The IKEA Winter Sale, led by a large \"Up to 50% off\" banner promoting hundreds of discounted items, with tiles for sofas and armchairs, rugs and textiles, TROFAST toy storage, and desks."
-  }
+  },
+  "profile_raw": {
+    "summary": "IKEA sells affordable home furnishings, home decor and home goods to shoppers in the US, both online and in-store.",
+    "slogan": null,
+    "colors": [
+      "#007CC1",
+      "#CC0008"
+    ],
+    "tone": [
+      "Affordable",
+      "Friendly",
+      "Practical",
+      "Value-focused"
+    ],
+    "products": [
+      "BILLY",
+      "KURA reversible twin bed",
+      "LACK wall shelf",
+      "TROFAST",
+      "STORKLINTA 6-drawer dresser"
+    ],
+    "homepage_feature": "The IKEA Winter Sale, led by a large \"Up to 50% off\" banner promoting hundreds of discounted items, with tiles for sofas and armchairs, rugs and textiles, TROFAST toy storage, and desks."
+  },
+  "slogan_dropped": false
 }

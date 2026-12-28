@@ -28,5 +28,29 @@
       "MacBook Neo"
     ],
     "homepage_feature": "Promotes the iPhone lineup with the headline \"Meet the most powerful iPhone lineup ever.\", plus Learn more and Shop iPhone buttons."
-  }
+  },
+  "profile_raw": {
+    "summary": "Apple sells consumer devices (iPhone, iPad, Mac, Apple Watch, AirPods, and home products), accessories, and services such as Apple One, Apple Card, and streaming to everyday consumers.",
+    "slogan": null,
+    "colors": [
+      "#000000",
+      "#F5F5F7",
+      "#0071E3"
+    ],
+    "tone": [
+      "Confident",
+      "Concise",
+      "Polished",
+      "Friendly"
+    ],
+    "products": [
+      "iPhone",
+      "Apple HomeView",
+      "Apple Watch Series 12",
+      "AirPods Pro 3",
+      "MacBook Neo"
+    ],
+    "homepage_feature": "Promotes the iPhone lineup with the headline \"Meet the most powerful iPhone lineup ever.\", plus Learn more and Shop iPhone buttons."
+  },
+  "slogan_dropped": false
 }

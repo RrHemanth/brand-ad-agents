@@ -29,5 +29,30 @@
       "Peppermint Cream Cold Brew"
     ],
     "homepage_feature": "Ordering options: under the headline \"It's our pleasure to serve you again soon,\" the hero promotes Order pickup, Order delivery, and Order catering, shown beside a tray of chicken bites."
-  }
+  },
+  "profile_raw": {
+    "summary": "Chick-fil-A sells chicken sandwiches, entrées, breakfast, salads, and catering, offered for pickup or delivery to customers who want quick, made-to-order meals.",
+    "slogan": null,
+    "colors": [
+      "#DD0031",
+      "#004F71",
+      "#414042"
+    ],
+    "tone": [
+      "Warm",
+      "Friendly",
+      "Festive",
+      "Straightforward"
+    ],
+    "products": [
+      "Spicy Chick-fil-A® Sauce",
+      "Chick-fil-A Chick-n-Strips®",
+      "Chick-fil-A® Chicken Sandwich",
+      "Cobb Salad",
+      "Peppermint Chip Milkshake",
+      "Peppermint Cream Cold Brew"
+    ],
+    "homepage_feature": "Ordering options: under the headline \"It's our pleasure to serve you again soon,\" the hero promotes Order pickup, Order delivery, and Order catering, shown beside a tray of chicken bites."
+  },
+  "slogan_dropped": false
 }

@@ -27,5 +27,28 @@
       "Coca-Cola"
     ],
     "homepage_feature": "The Coca-Cola Holiday Caravan, a festive section describing the caravan's North American holiday tour with a \"Learn More\" button."
-  }
+  },
+  "profile_raw": {
+    "summary": "Coca-Cola sells sodas, juices, teas, bottled waters, and other drinks to consumers who buy them in stores or online, and engages fans through promotions, sweepstakes, and loyalty rewards.",
+    "slogan": null,
+    "colors": [
+      "#000000",
+      "#FFFFFF",
+      "#EEEEEE"
+    ],
+    "tone": [
+      "festive",
+      "upbeat",
+      "friendly",
+      "playful"
+    ],
+    "products": [
+      "Simply",
+      "vitaminwater",
+      "Sprite",
+      "Coca-Cola"
+    ],
+    "homepage_feature": "The Coca-Cola Holiday Caravan, a festive section describing the caravan's North American holiday tour with a \"Learn More\" button."
+  },
+  "slogan_dropped": false
 }

@@ -28,5 +28,29 @@
       "Cobb Salad"
     ],
     "homepage_feature": "Promotes the new Spicy Chick-fil-A® Sauce and the Chick-n-Strips® meal, with an \"Order now\" button, under the headline \"Same classic. New kick.\""
-  }
+  },
+  "profile_raw": {
+    "summary": "Chick-fil-A sells chicken sandwiches, entrées, salads, breakfast, and seasonal drinks through restaurant pickup, delivery, catering, and gift cards for families and everyday diners.",
+    "slogan": null,
+    "colors": [
+      "#DD0031",
+      "#414042",
+      "#AFC9D1"
+    ],
+    "tone": [
+      "friendly",
+      "festive",
+      "warm",
+      "playful"
+    ],
+    "products": [
+      "Spicy Chick-fil-A® Sauce",
+      "Chick-fil-A® Chicken Sandwich",
+      "Peppermint Chip Milkshake",
+      "Peppermint Cream Cold Brew",
+      "Cobb Salad"
+    ],
+    "homepage_feature": "Promotes the new Spicy Chick-fil-A® Sauce and the Chick-n-Strips® meal, with an \"Order now\" button, under the headline \"Same classic. New kick.\""
+  },
+  "slogan_dropped": false
 }

@@ -28,5 +28,29 @@
       "Crocband™ Clog"
     ],
     "homepage_feature": "A \"New Year. New Trends.\" hero promoting metallic and sparkle styles with a \"Shop the Trends\" button, under the \"Comfort Reigns\" banner."
-  }
+  },
+  "profile_raw": {
+    "summary": "Crocs sells casual clogs, slides, sandals, and Jibbitz charms and accessories for women, men, and kids.",
+    "slogan": null,
+    "colors": [
+      "#7ED321",
+      "#141215",
+      "#B3CBD5"
+    ],
+    "tone": [
+      "playful",
+      "trend-driven",
+      "upbeat",
+      "bold"
+    ],
+    "products": [
+      "Unfurgettable Clog",
+      "Classic Café Slipper",
+      "Classic Fleece Lined Metallic Gems Clog",
+      "Chalet Clog",
+      "Crocband™ Clog"
+    ],
+    "homepage_feature": "A \"New Year. New Trends.\" hero promoting metallic and sparkle styles with a \"Shop the Trends\" button, under the \"Comfort Reigns\" banner."
+  },
+  "slogan_dropped": false
 }

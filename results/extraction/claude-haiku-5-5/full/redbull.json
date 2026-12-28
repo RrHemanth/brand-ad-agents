@@ -26,5 +26,27 @@
       "Red Bull Winter Edition"
     ],
     "homepage_feature": "A seasonal \"Sleigh the season\" banner promoting a holiday gift-sorting game, where players can climb a leaderboard for a chance to win a VIP experience at Red Bull Cliff Diving, with a Learn More button."
-  }
+  },
+  "profile_raw": {
+    "summary": "Red Bull sells energy drinks along with sports events, athlete stories and video content for energy-driven fans of action sports and extreme athletics.",
+    "slogan": "Red Bull gives you wiiings",
+    "colors": [
+      "#00162B",
+      "#025480"
+    ],
+    "tone": [
+      "playful",
+      "bold",
+      "energetic",
+      "inspirational"
+    ],
+    "products": [
+      "Red Bull Energy Drink",
+      "Red Bull Zero",
+      "Red Bull Sugarfree",
+      "Red Bull Winter Edition"
+    ],
+    "homepage_feature": "A seasonal \"Sleigh the season\" banner promoting a holiday gift-sorting game, where players can climb a leaderboard for a chance to win a VIP experience at Red Bull Cliff Diving, with a Learn More button."
+  },
+  "slogan_dropped": false
 }

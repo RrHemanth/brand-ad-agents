@@ -27,5 +27,28 @@
       "Spider-Man Classic Clog"
     ],
     "homepage_feature": "A \"Comfort Reigns\" hero banner promoting the New Doctor Doom Collection."
-  }
+  },
+  "profile_raw": {
+    "summary": "Crocs sells molded foam clogs, sandals, and Jibbitz charms, with seasonal and character collaborations, to shoppers looking for comfortable everyday footwear.",
+    "slogan": null,
+    "colors": [
+      "#141215",
+      "#B3CBD5"
+    ],
+    "tone": [
+      "playful",
+      "bold",
+      "comfort-focused",
+      "trend-driven"
+    ],
+    "products": [
+      "Unfurgettable Platform Clog",
+      "Chalet Clog",
+      "Crocband™ Clog",
+      "Classic Café Slipper",
+      "Spider-Man Classic Clog"
+    ],
+    "homepage_feature": "A \"Comfort Reigns\" hero banner promoting the New Doctor Doom Collection."
+  },
+  "slogan_dropped": false
 }

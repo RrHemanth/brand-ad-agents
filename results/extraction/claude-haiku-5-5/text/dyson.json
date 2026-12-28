@@ -26,5 +26,27 @@
       "Dyson Airwrap™ Origin multi-styler and dryer (Prussian Blue/Rich Copper)"
     ],
     "homepage_feature": "A hero banner, headed \"All I want is a Dyson,\" promoting up to $150 savings across the hair care range and the Plum and copper collection with complimentary accessories, with a \"Shop now\" button."
-  }
+  },
+  "profile_raw": {
+    "summary": "Dyson sells hair care, vacuums, air purifiers and heaters, and other home appliances to consumers shopping direct on Dyson.com.",
+    "slogan": null,
+    "colors": [
+      "#000000",
+      "#FFFFFF"
+    ],
+    "tone": [
+      "Confident",
+      "Premium",
+      "Reassuring"
+    ],
+    "products": [
+      "Dyson V9 Motorbar™ vacuum",
+      "Dyson Purifier Big+Quiet Formaldehyde BP03",
+      "Hushjet™ Purifier Compact",
+      "Dyson Airwrap i.d.™ multi-styler and dryer Straight+Wavy (Plum/Copper)",
+      "Dyson Airwrap™ Origin multi-styler and dryer (Prussian Blue/Rich Copper)"
+    ],
+    "homepage_feature": "A hero banner, headed \"All I want is a Dyson,\" promoting up to $150 savings across the hair care range and the Plum and copper collection with complimentary accessories, with a \"Shop now\" button."
+  },
+  "slogan_dropped": false
 }

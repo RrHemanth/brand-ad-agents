@@ -28,5 +28,29 @@
       "SOLVINDEN"
     ],
     "homepage_feature": "The IKEA Winter Sale, headlined \"Up to 50% off\" on hundreds of items, with category deals such as sofas, rugs, desks and storage, plus IKEA Family member savings."
-  }
+  },
+  "profile_raw": {
+    "summary": "IKEA sells affordable home furnishings, home decor and home goods to U.S. shoppers furnishing and organizing their homes.",
+    "slogan": null,
+    "colors": [
+      "#007CC1",
+      "#CC0008",
+      "#111111"
+    ],
+    "tone": [
+      "Affordable",
+      "Practical",
+      "Friendly",
+      "Value-focused"
+    ],
+    "products": [
+      "BILLY",
+      "BESTÅ",
+      "TROFAST",
+      "KRAMPHULT",
+      "SOLVINDEN"
+    ],
+    "homepage_feature": "The IKEA Winter Sale, headlined \"Up to 50% off\" on hundreds of items, with category deals such as sofas, rugs, desks and storage, plus IKEA Family member savings."
+  },
+  "slogan_dropped": false
 }

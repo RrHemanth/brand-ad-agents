@@ -27,5 +27,28 @@
       "Woodland Mushrooms"
     ],
     "homepage_feature": "Promotes the current sale on creative LEGO sets, pitched as gifts for every age and interest (\"Our sale is now on!\")."
-  }
+  },
+  "profile_raw": {
+    "summary": "LEGO sells building toys, sets, and gifts, including display sets and licensed themes, to kids, teens, and adults.",
+    "slogan": null,
+    "colors": [
+      "#005AD2",
+      "#FFD502"
+    ],
+    "tone": [
+      "playful",
+      "imaginative",
+      "inviting",
+      "creative"
+    ],
+    "products": [
+      "Game Boy™",
+      "Dragon Ball: Shenron & Goku",
+      "PlayStation™",
+      "Santa's Holiday Sleigh Adventure",
+      "Woodland Mushrooms"
+    ],
+    "homepage_feature": "Promotes the current sale on creative LEGO sets, pitched as gifts for every age and interest (\"Our sale is now on!\")."
+  },
+  "slogan_dropped": false
 }

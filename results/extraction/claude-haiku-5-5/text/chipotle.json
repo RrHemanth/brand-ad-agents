@@ -26,5 +26,27 @@
       "Smoked Brisket Burrito Bowl"
     ],
     "homepage_feature": "A New Year's promotion offering a $0 delivery fee with code NEWYEAR on entrées and Family Meals, with an ORDER NOW button."
-  }
+  },
+  "profile_raw": {
+    "summary": "Chipotle sells Mexican-inspired fast-casual meals (burritos, bowls, tacos, quesadillas, salads, family meals) to customers who order online or through the app, and also offers gift cards, catering, and a loyalty rewards program.",
+    "slogan": null,
+    "colors": [
+      "#451400",
+      "#AD2118",
+      "#F7F2ED"
+    ],
+    "tone": [
+      "friendly",
+      "playful",
+      "direct",
+      "upbeat"
+    ],
+    "products": [
+      "Smoked Serrano Steak Burrito Bowl",
+      "Smoked Serrano Steak Quesadilla",
+      "Smoked Brisket Burrito Bowl"
+    ],
+    "homepage_feature": "A New Year's promotion offering a $0 delivery fee with code NEWYEAR on entrées and Family Meals, with an ORDER NOW button."
+  },
+  "slogan_dropped": false
 }

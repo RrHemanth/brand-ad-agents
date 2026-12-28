@@ -28,5 +28,29 @@
       "Wendy's Kids' Meal®"
     ],
     "homepage_feature": "A $7.99 combo deal: a Dave’s Single®, a small Fry and a small Soft Drink, with an Order Now button."
-  }
+  },
+  "profile_raw": {
+    "summary": "Wendy's is a quick-service restaurant chain selling fresh, never frozen beef hamburgers, chicken, salads, Frosty desserts, breakfast, and kids' meals to value-minded fast-food customers, including through its app and delivery.",
+    "slogan": null,
+    "colors": [
+      "#123653",
+      "#CE0323",
+      "#FEE960"
+    ],
+    "tone": [
+      "playful",
+      "casual",
+      "bold",
+      "irreverent"
+    ],
+    "products": [
+      "Dave’s Single®",
+      "Frosty®",
+      "Peppermint Frosty Swirl®",
+      "Biggie Bag®",
+      "Wendy's Kids' Meal®"
+    ],
+    "homepage_feature": "A $7.99 combo deal: a Dave’s Single®, a small Fry and a small Soft Drink, with an Order Now button."
+  },
+  "slogan_dropped": false
 }

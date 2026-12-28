@@ -26,5 +26,27 @@
       "Sugarfree"
     ],
     "homepage_feature": "A \"Sleigh the season\" holiday promotion inviting visitors to play a gift-sorting game, climb the leaderboard, and win a VIP experience at Red Bull Cliff Diving."
-  }
+  },
+  "profile_raw": {
+    "summary": "Red Bull sells energy drinks, plus sports and action-sports content and events, to energetic, active consumers and fans of athletes and competitions.",
+    "slogan": "Red Bull gives you wiiings",
+    "colors": [
+      "#00162B",
+      "#FFFFFF"
+    ],
+    "tone": [
+      "energetic",
+      "bold",
+      "playful",
+      "inspiring"
+    ],
+    "products": [
+      "Winter Edition",
+      "Winter Edition Sugarfree",
+      "Zero",
+      "Sugarfree"
+    ],
+    "homepage_feature": "A \"Sleigh the season\" holiday promotion inviting visitors to play a gift-sorting game, climb the leaderboard, and win a VIP experience at Red Bull Cliff Diving."
+  },
+  "slogan_dropped": false
 }

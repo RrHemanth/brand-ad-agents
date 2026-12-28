@@ -29,5 +29,30 @@
       "Smoked Serrano Steak Quesadilla"
     ],
     "homepage_feature": "A New Year promotion, \"REAL FOOD. ZERO DELIVERY FEE.\", offering a $0 delivery fee on Family Meals and entrées with code NEWYEAR, with an Order Now button."
-  }
+  },
+  "profile_raw": {
+    "summary": "Chipotle sells Mexican-inspired made-to-order meals, including burritos, bowls, tacos, salads, and family meals, plus catering and rewards, to everyday diners, families, and group orderers.",
+    "slogan": null,
+    "colors": [
+      "#451400",
+      "#AD2118",
+      "#F7F2ED"
+    ],
+    "tone": [
+      "Warm",
+      "Direct",
+      "Upbeat",
+      "Approachable"
+    ],
+    "products": [
+      "Family Meals",
+      "Burrito",
+      "Burrito Bowl",
+      "Quesadilla",
+      "Smoked Brisket Burrito Bowl",
+      "Smoked Serrano Steak Quesadilla"
+    ],
+    "homepage_feature": "A New Year promotion, \"REAL FOOD. ZERO DELIVERY FEE.\", offering a $0 delivery fee on Family Meals and entrées with code NEWYEAR, with an Order Now button."
+  },
+  "slogan_dropped": false
 }

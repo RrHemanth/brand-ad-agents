@@ -27,5 +27,28 @@
       "Iced Tiramisu Velvet Latte"
     ],
     "homepage_feature": "A hero banner, \"It's a great day for coffee,\" with a \"Start an order\" call to action, followed by a gift card promotion (\"Perfect for every stocking\")."
-  }
+  },
+  "profile_raw": {
+    "summary": "Starbucks sells coffee, espresso and seasonal handcrafted beverages, food, gift cards and merchandise, targeting coffee drinkers who order online or in cafés and join its Rewards program.",
+    "slogan": null,
+    "colors": [
+      "#006242",
+      "#F5F1EB"
+    ],
+    "tone": [
+      "warm",
+      "festive",
+      "inviting",
+      "indulgent"
+    ],
+    "products": [
+      "Peppermint Mocha",
+      "Caramel Brulée Latte",
+      "Iced Sugar Cookie Latte",
+      "Merry Berry Frappuccino® Blended Beverage",
+      "Iced Tiramisu Velvet Latte"
+    ],
+    "homepage_feature": "A hero banner, \"It's a great day for coffee,\" with a \"Start an order\" call to action, followed by a gift card promotion (\"Perfect for every stocking\")."
+  },
+  "slogan_dropped": false
 }

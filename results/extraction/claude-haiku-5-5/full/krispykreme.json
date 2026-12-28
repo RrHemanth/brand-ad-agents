@@ -28,5 +28,29 @@
       "SUGAR COOKIE LATTE"
     ],
     "homepage_feature": "A carousel titled \"Explore our Holiday Doughnuts\" showcasing four doughnuts: Original Glazed, Caramel Toffee Cheesecake, Sugar Cookie and Hot Cocoa."
-  }
+  },
+  "profile_raw": {
+    "summary": "Krispy Kreme sells glazed and specialty doughnuts, lattes and coffee through its shops, delivery, pickup, catering and grocery channels, with a rewards program for everyday customers and fundraising groups.",
+    "slogan": null,
+    "colors": [
+      "#05693A",
+      "#C8102E",
+      "#164B37"
+    ],
+    "tone": [
+      "festive",
+      "warm",
+      "playful",
+      "inviting"
+    ],
+    "products": [
+      "ORIGINAL GLAZED DOUGHNUT",
+      "CARAMEL TOFFEE CHEESECAKE DOUGHNUT",
+      "SUGAR COOKIE DOUGHNUT",
+      "HOT COCOA DOUGHNUT",
+      "SUGAR COOKIE LATTE"
+    ],
+    "homepage_feature": "A carousel titled \"Explore our Holiday Doughnuts\" showcasing four doughnuts: Original Glazed, Caramel Toffee Cheesecake, Sugar Cookie and Hot Cocoa."
+  },
+  "slogan_dropped": false
 }

@@ -27,5 +27,28 @@
       "Oven-Baked Sandwiches"
     ],
     "homepage_feature": "A \"Start Your Order\" banner with an ORDER ONLINE button, followed by the Mix and Match deal: choose any two items for $6.99 each, including the new Domino™ personal pizza."
-  }
+  },
+  "profile_raw": {
+    "summary": "Domino's sells pizza, pasta, sandwiches, and other food for delivery and carryout to customers who order online, by app, or through its website.",
+    "slogan": null,
+    "colors": [
+      "#0077BD",
+      "#E70000"
+    ],
+    "tone": [
+      "Bold",
+      "Playful",
+      "Promotional",
+      "Direct"
+    ],
+    "products": [
+      "Domino™",
+      "Sweet Heat Smokehouse",
+      "Build Your Own Pizza",
+      "Oven-Baked Pastas",
+      "Oven-Baked Sandwiches"
+    ],
+    "homepage_feature": "A \"Start Your Order\" banner with an ORDER ONLINE button, followed by the Mix and Match deal: choose any two items for $6.99 each, including the new Domino™ personal pizza."
+  },
+  "slogan_dropped": false
 }

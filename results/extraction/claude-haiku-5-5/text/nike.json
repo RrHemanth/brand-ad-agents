@@ -8,6 +8,27 @@
   "attempts": 1,
   "profile": {
     "summary": "Nike sells athletic footwear, apparel, and accessories for running, training, basketball, and outdoor activity, aimed at athletes and everyday active shoppers.",
+    "slogan": null,
+    "colors": [
+      "#FFFFFF",
+      "#111111"
+    ],
+    "tone": [
+      "energetic",
+      "direct",
+      "aspirational",
+      "performance-focused"
+    ],
+    "products": [
+      "Air Jordan 4 “Pink Thunder”",
+      "Air Jordan 10 Retro “Sacramento”",
+      "Air Jordan 1 Retro High OG “Metal”",
+      "Tatum 5 \"Snow Fight\""
+    ],
+    "homepage_feature": "Winter Running Picks, promoting running footwear and apparel for every mile, with a Shop Nike Running call to action."
+  },
+  "profile_raw": {
+    "summary": "Nike sells athletic footwear, apparel, and accessories for running, training, basketball, and outdoor activity, aimed at athletes and everyday active shoppers.",
     "slogan": "Just Do It",
     "colors": [
       "#FFFFFF",
@@ -26,5 +47,6 @@
       "Tatum 5 \"Snow Fight\""
     ],
     "homepage_feature": "Winter Running Picks, promoting running footwear and apparel for every mile, with a Shop Nike Running call to action."
-  }
+  },
+  "slogan_dropped": true
 }

@@ -26,5 +26,27 @@
       "iPad"
     ],
     "homepage_feature": "The first main section promotes the iPhone lineup, with the headline \"Meet the most powerful iPhone lineup ever.\" and a Learn more / Shop iPhone call to action."
-  }
+  },
+  "profile_raw": {
+    "summary": "Apple sells consumer technology, including iPhone, iPad, Mac, Apple Watch, and AirPods, along with services such as Apple Card, Apple One, and streaming, to individual consumers and families.",
+    "slogan": null,
+    "colors": [
+      "#000000",
+      "#0071E3",
+      "#1D1D1F"
+    ],
+    "tone": [
+      "confident",
+      "minimal",
+      "playful"
+    ],
+    "products": [
+      "Apple Watch Series 12",
+      "AirPods Pro 3",
+      "MacBook Neo",
+      "iPad"
+    ],
+    "homepage_feature": "The first main section promotes the iPhone lineup, with the headline \"Meet the most powerful iPhone lineup ever.\" and a Learn more / Shop iPhone call to action."
+  },
+  "slogan_dropped": false
 }

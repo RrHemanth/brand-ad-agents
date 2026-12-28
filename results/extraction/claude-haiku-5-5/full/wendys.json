@@ -28,5 +28,29 @@
       "Wendy’s Kids’ Meal®"
     ],
     "homepage_feature": "A $7.99 Dave’s Single combo deal (Dave’s Single, a small Fry and a small Soft Drink), shown in a video and a headline promoting the value bundle."
-  }
+  },
+  "profile_raw": {
+    "summary": "Wendy's is a fast-food burger chain selling fresh beef hamburgers, value combo deals, Frosty treats, and kids' meals to everyday diners, with delivery and app ordering.",
+    "slogan": null,
+    "colors": [
+      "#CE0323",
+      "#FEE960",
+      "#123653"
+    ],
+    "tone": [
+      "playful",
+      "bold",
+      "value-focused",
+      "cheeky"
+    ],
+    "products": [
+      "Dave’s Single®",
+      "Dave’s Double®",
+      "Frosty®",
+      "Biggie Bag®",
+      "Wendy’s Kids’ Meal®"
+    ],
+    "homepage_feature": "A $7.99 Dave’s Single combo deal (Dave’s Single, a small Fry and a small Soft Drink), shown in a video and a headline promoting the value bundle."
+  },
+  "slogan_dropped": false
 }

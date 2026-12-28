@@ -28,5 +28,29 @@
       "Peppermint White Chocolate Mocha Latte"
     ],
     "homepage_feature": "A hero banner titled \"FROM ZZZ TO mmm\" promoting the Wake-Up BLT Asiago Everything Bagel Stack, with a \"Start an Order\" button."
-  }
+  },
+  "profile_raw": {
+    "summary": "Panera Bread sells bakery-café breakfast and lunch items, bagels, pastries, and coffee and drinks to customers who order for pickup, delivery, or catering and join its MyPanera rewards program.",
+    "slogan": null,
+    "colors": [
+      "#576C1D",
+      "#E0EB60",
+      "#F5F3E6"
+    ],
+    "tone": [
+      "Friendly",
+      "Playful",
+      "Approachable",
+      "Warm"
+    ],
+    "products": [
+      "Wake-Up BLT Asiago Everything Bagel Stack",
+      "Chipotle Chicken Egg & Avo",
+      "Island Mango Energy Refresher",
+      "Pistachio White Chocolate Mocha Latte",
+      "Peppermint White Chocolate Mocha Latte"
+    ],
+    "homepage_feature": "A hero banner titled \"FROM ZZZ TO mmm\" promoting the Wake-Up BLT Asiago Everything Bagel Stack, with a \"Start an Order\" button."
+  },
+  "slogan_dropped": false
 }

@@ -28,5 +28,29 @@
       "Yoda™ Bust"
     ],
     "homepage_feature": "A sale promotion: \"Our sale is now on!\" with LEGO sets on sale that make great gifts for every age and interest, linking to a Shop now button."
-  }
+  },
+  "profile_raw": {
+    "summary": "LEGO sells building sets, gifts, display sets and merchandise through its Official LEGO Shop online to kids, teens, adults and fans.",
+    "slogan": null,
+    "colors": [
+      "#FFD502",
+      "#005AD2",
+      "#141414"
+    ],
+    "tone": [
+      "Playful",
+      "Inclusive",
+      "Creative",
+      "Promotional"
+    ],
+    "products": [
+      "Dragon Ball: Shenron & Goku",
+      "Godzilla",
+      "Nike Air Force 1 x LEGO® Set",
+      "Iconic Trainer Moments Poké Ball",
+      "Yoda™ Bust"
+    ],
+    "homepage_feature": "A sale promotion: \"Our sale is now on!\" with LEGO sets on sale that make great gifts for every age and interest, linking to a Shop now button."
+  },
+  "slogan_dropped": false
 }

@@ -27,5 +27,28 @@
       "Dyson Purifier Big + Quiet Formaldehyde BP04 (Prussian Blue/Gold)"
     ],
     "homepage_feature": "A hero banner promoting up to $150 in savings across the hair care range, featuring the Plum and copper collection with complimentary accessories, with a Shop now button."
-  }
+  },
+  "profile_raw": {
+    "summary": "Dyson sells vacuums, hair care tools, air purifiers, oral care and lighting to consumers shopping direct on Dyson.com.",
+    "slogan": null,
+    "colors": [
+      "#000000",
+      "#FFFFFF"
+    ],
+    "tone": [
+      "Premium",
+      "Confident",
+      "Technical",
+      "Promotional"
+    ],
+    "products": [
+      "Dyson V9 Motorbar™ vacuum",
+      "Hushjet™ Purifier Compact",
+      "Dyson Airwrap i.d.™ multi-styler and dryer Straight+Wavy (Plum/Copper)",
+      "Dyson Airwrap™ Origin multi-styler and dryer (Prussian Blue/Rich Copper)",
+      "Dyson Purifier Big + Quiet Formaldehyde BP04 (Prussian Blue/Gold)"
+    ],
+    "homepage_feature": "A hero banner promoting up to $150 in savings across the hair care range, featuring the Plum and copper collection with complimentary accessories, with a Shop now button."
+  },
+  "slogan_dropped": false
 }
