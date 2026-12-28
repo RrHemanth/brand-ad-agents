@@ -1,0 +1,20 @@
+[
+  {"id": "minimal", "style": "minimal, clean, calm, premium simplicity, lots of white space",
+   "background": "white", "text_case": "none", "text_size": "m", "text_position": "center",
+   "transition": "fade", "transition_s": 0.6, "motion": "slow_zoom"},
+  {"id": "bold", "style": "bold, energetic, athletic, high-contrast, punchy and confident",
+   "background": "black", "text_case": "upper", "text_size": "xl", "text_position": "center",
+   "transition": "cut", "transition_s": 0.0, "motion": "zoom_in"},
+  {"id": "warm", "style": "warm, cozy, inviting, festive, friendly and comforting",
+   "background": "brand_secondary", "text_case": "none", "text_size": "l", "text_position": "bottom",
+   "transition": "fade", "transition_s": 0.5, "motion": "slow_pan"},
+  {"id": "playful", "style": "playful, fun, colorful, cheerful, youthful and quirky",
+   "background": "brand_primary", "text_case": "none", "text_size": "l", "text_position": "center",
+   "transition": "slide", "transition_s": 0.3, "motion": "bounce"},
+  {"id": "deal", "style": "value-focused, urgent, direct, promotional, deals and savings",
+   "background": "brand_primary", "text_case": "upper", "text_size": "xl", "text_position": "center",
+   "transition": "cut", "transition_s": 0.0, "motion": "zoom_in"},
+  {"id": "fresh", "style": "fresh, natural, wholesome, honest, healthy and authentic",
+   "background": "brand_secondary", "text_case": "none", "text_size": "l", "text_position": "bottom",
+   "transition": "fade", "transition_s": 0.4, "motion": "slow_pan"}
+]
