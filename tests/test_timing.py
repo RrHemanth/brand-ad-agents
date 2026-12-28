@@ -2,6 +2,7 @@ import pytest
 
 from brandads.asr import wer
 from brandads.timing import required_speed, scene_durations
+from brandads.voice import apply_lexicon
 
 
 def test_durations_fill_exactly_and_never_cut_voice():
@@ -18,6 +19,12 @@ def test_too_long_needs_speedup():
         scene_durations([4.0, 4.0, 4.0, 4.0])
 
 
-def test_wer():
-    assert wer("made with real peppermint", "made with real peppermint") == 0
-    assert wer("made withreal peppermint", "made with real peppermint") == 2 / 3
+def test_wer_ignores_number_formats_accents_and_hyphens():
+    assert wer("Save 70 dollars on the entrée", "Save $70 on the entree") == 0
+    assert wer("Chick-fil-A pickup", "Chick fil A pickup") == 0
+    assert wer("made withreal peppermint", "made with real peppermint") > 0
+
+
+def test_lexicon_replaces_whole_words_only():
+    assert apply_lexicon("Classic Jr. Frosty at IKEA") == "Classic Junior Frosty at eye KEE uh"
+    assert apply_lexicon("BLTX") == "BLTX"

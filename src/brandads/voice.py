@@ -1,8 +1,12 @@
+import re
 import subprocess
 import wave
 from pathlib import Path
 
+import yaml
+
 VOICE_PATH = Path("data/voices/en_US-lessac-medium.onnx")
+LEXICON = yaml.safe_load((Path(__file__).parent / "pronunciations.yaml").read_text())
 
 _voice = None
 
@@ -10,6 +14,12 @@ _voice = None
 def wav_seconds(path: Path) -> float:
     with wave.open(str(path)) as w:
         return w.getnframes() / w.getframerate()
+
+
+def apply_lexicon(text: str) -> str:
+    for word, spoken in LEXICON.items():
+        text = re.sub(rf"(?<!\w){re.escape(word)}(?!\w)", spoken, text)
+    return text
 
 
 def synth_piper(text: str, out: Path, length_scale: float = 1.0) -> Path:
@@ -34,9 +44,10 @@ def synth_say(text: str, out: Path, rate: int = 185) -> Path:
 
 
 def synth(text: str, out: Path, speed: float = 1.0) -> Path:
-    """speed > 1 talks faster. Uses Piper, falls back to macOS say."""
+    """speed > 1 talks faster. Applies the pronunciation lexicon. Uses Piper, falls back to macOS say."""
+    spoken = apply_lexicon(text)
     try:
-        return synth_piper(text, out, length_scale=1 / speed)
+        return synth_piper(spoken, out, length_scale=1 / speed)
     except Exception as e:
         print(f"piper failed ({type(e).__name__}: {e}); falling back to macOS say")
-        return synth_say(text, out, rate=int(185 * speed))
+        return synth_say(spoken, out, rate=int(185 * speed))

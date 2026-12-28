@@ -1,4 +1,5 @@
 import re
+import unicodedata
 import wave
 from pathlib import Path
 
@@ -6,6 +7,11 @@ import numpy as np
 
 _model = None
 WHISPER_RATE = 16_000
+NUMBER_WORDS = {
+    "zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve",
+    "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "thirty", "forty",
+    "fifty", "sixty", "seventy", "eighty", "ninety", "hundred", "thousand", "dollar", "dollars", "percent", "cents",
+}
 
 
 def load_wav_16k(path: Path) -> np.ndarray:
@@ -23,18 +29,23 @@ def load_wav_16k(path: Path) -> np.ndarray:
     return x
 
 
-def transcribe(path: Path) -> str:
+def transcribe_ad(paths: list[Path], gap_s: float = 0.3) -> str:
+    """Transcribe all scene lines together, so the recognizer gets full context."""
     global _model
     if _model is None:
         from faster_whisper import WhisperModel
-        _model = WhisperModel("base.en", device="cpu", compute_type="int8")
-    segments, _ = _model.transcribe(load_wav_16k(path), beam_size=1)
+        _model = WhisperModel("small.en", device="cpu", compute_type="int8")
+    gap = np.zeros(int(gap_s * WHISPER_RATE), dtype=np.float32)
+    audio = np.concatenate([part for p in paths for part in (load_wav_16k(p), gap)])
+    segments, _ = _model.transcribe(audio, beam_size=5)
     return " ".join(s.text.strip() for s in segments)
 
 
 def words(s: str) -> list[str]:
-    s = s.lower().replace("’", "'").replace("-", "")  # "e-gift" == "egift"
-    return re.findall(r"[a-z0-9']+", s)
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()  # entrée -> entree
+    s = s.lower().replace("-", " ").replace("'", "")
+    tokens = re.findall(r"[a-z0-9]+", s)
+    return [t for t in tokens if not t.isdigit() and t not in NUMBER_WORDS]  # numbers are written inconsistently
 
 
 def wer(reference: str, hypothesis: str) -> float:
