@@ -39,7 +39,7 @@ class PipelineState(AdState, total=False):
     video: str
 
 
-def make_pipeline(client: anthropic.Anthropic, checkpointer=None):
+def make_pipeline(client: anthropic.Anthropic, checkpointer=None, tracer=None):
     write, critique, needs_revision = make_nodes(client)
 
     def crawl(state: dict) -> dict:
@@ -143,7 +143,7 @@ def make_pipeline(client: anthropic.Anthropic, checkpointer=None):
     for name, fn in [("crawl", crawl), ("extract", extract_profile), ("knowledge", knowledge), ("context", context),
                      ("write", write), ("critique", critique), ("voiceover", voiceover), ("approve", approve),
                      ("render", render_video)]:
-        g.add_node(name, fn)
+        g.add_node(name, tracer.node(name, fn) if tracer else fn)
     g.add_edge(START, "crawl")
     g.add_edge("crawl", "extract")
     g.add_edge("extract", "knowledge")

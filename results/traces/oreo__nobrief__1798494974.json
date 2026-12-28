@@ -1,0 +1,355 @@
+{
+  "events": [
+    {
+      "type": "node",
+      "node": "crawl",
+      "seconds": 55.214
+    },
+    {
+      "type": "llm",
+      "node": "extract",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 7330,
+      "output_tokens": 1370,
+      "seconds": 5.686
+    },
+    {
+      "type": "node",
+      "node": "extract",
+      "seconds": 6.183
+    },
+    {
+      "type": "llm",
+      "node": "knowledge",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 1715,
+      "output_tokens": 461,
+      "seconds": 3.085
+    },
+    {
+      "type": "llm",
+      "node": "knowledge",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 1155,
+      "output_tokens": 529,
+      "seconds": 3.09
+    },
+    {
+      "type": "llm",
+      "node": "knowledge",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 1415,
+      "output_tokens": 341,
+      "seconds": 2.327
+    },
+    {
+      "type": "llm",
+      "node": "knowledge",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 1463,
+      "output_tokens": 379,
+      "seconds": 2.902
+    },
+    {
+      "type": "llm",
+      "node": "knowledge",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 1460,
+      "output_tokens": 358,
+      "seconds": 2.699
+    },
+    {
+      "type": "llm",
+      "node": "knowledge",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 1415,
+      "output_tokens": 381,
+      "seconds": 2.44
+    },
+    {
+      "type": "llm",
+      "node": "knowledge",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 1127,
+      "output_tokens": 523,
+      "seconds": 3.537
+    },
+    {
+      "type": "llm",
+      "node": "knowledge",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 1460,
+      "output_tokens": 387,
+      "seconds": 2.749
+    },
+    {
+      "type": "llm",
+      "node": "knowledge",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 1127,
+      "output_tokens": 335,
+      "seconds": 2.226
+    },
+    {
+      "type": "llm",
+      "node": "knowledge",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 1415,
+      "output_tokens": 390,
+      "seconds": 2.986
+    },
+    {
+      "type": "llm",
+      "node": "knowledge",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 1414,
+      "output_tokens": 457,
+      "seconds": 3.048
+    },
+    {
+      "type": "llm",
+      "node": "knowledge",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 1460,
+      "output_tokens": 474,
+      "seconds": 3.187
+    },
+    {
+      "type": "llm",
+      "node": "knowledge",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 1415,
+      "output_tokens": 354,
+      "seconds": 2.52
+    },
+    {
+      "type": "llm",
+      "node": "knowledge",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 1127,
+      "output_tokens": 342,
+      "seconds": 2.447
+    },
+    {
+      "type": "llm",
+      "node": "knowledge",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 1276,
+      "output_tokens": 488,
+      "seconds": 2.961
+    },
+    {
+      "type": "llm",
+      "node": "knowledge",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 1414,
+      "output_tokens": 171,
+      "seconds": 2.648
+    },
+    {
+      "type": "llm",
+      "node": "knowledge",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 1415,
+      "output_tokens": 311,
+      "seconds": 2.308
+    },
+    {
+      "type": "llm",
+      "node": "knowledge",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 1460,
+      "output_tokens": 345,
+      "seconds": 2.273
+    },
+    {
+      "type": "llm",
+      "node": "knowledge",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 1127,
+      "output_tokens": 479,
+      "seconds": 2.858
+    },
+    {
+      "type": "llm",
+      "node": "knowledge",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 1415,
+      "output_tokens": 505,
+      "seconds": 3.175
+    },
+    {
+      "type": "llm",
+      "node": "knowledge",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 1460,
+      "output_tokens": 501,
+      "seconds": 3.35
+    },
+    {
+      "type": "llm",
+      "node": "knowledge",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 1415,
+      "output_tokens": 364,
+      "seconds": 2.853
+    },
+    {
+      "type": "llm",
+      "node": "knowledge",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 1460,
+      "output_tokens": 435,
+      "seconds": 2.855
+    },
+    {
+      "type": "llm",
+      "node": "knowledge",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 1415,
+      "output_tokens": 391,
+      "seconds": 2.749
+    },
+    {
+      "type": "llm",
+      "node": "knowledge",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 1415,
+      "output_tokens": 311,
+      "seconds": 2.444
+    },
+    {
+      "type": "node",
+      "node": "knowledge",
+      "seconds": 80.162
+    },
+    {
+      "type": "node",
+      "node": "context",
+      "seconds": 0.829
+    },
+    {
+      "type": "llm",
+      "node": "write",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 4489,
+      "output_tokens": 2856,
+      "seconds": 10.939
+    },
+    {
+      "type": "llm",
+      "node": "write",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 7427,
+      "output_tokens": 978,
+      "seconds": 3.427
+    },
+    {
+      "type": "node",
+      "node": "write",
+      "seconds": 14.368
+    },
+    {
+      "type": "llm",
+      "node": "critique",
+      "model": "claude-sonnet-5-5",
+      "input_tokens": 5425,
+      "output_tokens": 625,
+      "seconds": 3.731
+    },
+    {
+      "type": "node",
+      "node": "critique",
+      "seconds": 3.737
+    },
+    {
+      "type": "node",
+      "node": "voiceover",
+      "seconds": 1.503
+    },
+    {
+      "type": "node",
+      "node": "approve",
+      "seconds": 0.0
+    },
+    {
+      "type": "node",
+      "node": "render",
+      "seconds": 8.677
+    }
+  ],
+  "summary": {
+    "crawl": {
+      "runs": 1,
+      "seconds": 55.214,
+      "calls": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost": 0.0
+    },
+    "extract": {
+      "runs": 1,
+      "seconds": 6.183,
+      "calls": 1,
+      "tokens_in": 7330,
+      "tokens_out": 1370,
+      "cost": 0.001418
+    },
+    "knowledge": {
+      "runs": 1,
+      "seconds": 80.162,
+      "calls": 25,
+      "tokens_in": 34440,
+      "tokens_out": 10012,
+      "cost": 0.008450000000000001
+    },
+    "context": {
+      "runs": 1,
+      "seconds": 0.829,
+      "calls": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost": 0.0
+    },
+    "write": {
+      "runs": 1,
+      "seconds": 14.368,
+      "calls": 2,
+      "tokens_in": 11916,
+      "tokens_out": 3834,
+      "cost": 0.0031086
+    },
+    "critique": {
+      "runs": 1,
+      "seconds": 3.737,
+      "calls": 1,
+      "tokens_in": 5425,
+      "tokens_out": 625,
+      "cost": 0.0171
+    },
+    "voiceover": {
+      "runs": 1,
+      "seconds": 1.503,
+      "calls": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost": 0.0
+    },
+    "approve": {
+      "runs": 1,
+      "seconds": 0.0,
+      "calls": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost": 0.0
+    },
+    "render": {
+      "runs": 1,
+      "seconds": 8.677,
+      "calls": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost": 0.0
+    }
+  }
+}

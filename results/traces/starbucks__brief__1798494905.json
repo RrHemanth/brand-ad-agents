@@ -1,0 +1,155 @@
+{
+  "events": [
+    {
+      "type": "node",
+      "node": "crawl",
+      "seconds": 0.0
+    },
+    {
+      "type": "node",
+      "node": "extract",
+      "seconds": 0.0
+    },
+    {
+      "type": "node",
+      "node": "knowledge",
+      "seconds": 0.0
+    },
+    {
+      "type": "node",
+      "node": "context",
+      "seconds": 39.069
+    },
+    {
+      "type": "llm",
+      "node": "write",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 3213,
+      "output_tokens": 2068,
+      "seconds": 7.956
+    },
+    {
+      "type": "llm",
+      "node": "write",
+      "model": "claude-haiku-5-5",
+      "input_tokens": 5375,
+      "output_tokens": 673,
+      "seconds": 2.206
+    },
+    {
+      "type": "node",
+      "node": "write",
+      "seconds": 10.164
+    },
+    {
+      "type": "llm",
+      "node": "critique",
+      "model": "claude-sonnet-5-5",
+      "input_tokens": 4251,
+      "output_tokens": 558,
+      "seconds": 2.831
+    },
+    {
+      "type": "llm",
+      "node": "critique",
+      "model": "claude-sonnet-5-5",
+      "input_tokens": 1030,
+      "output_tokens": 51,
+      "seconds": 1.18
+    },
+    {
+      "type": "node",
+      "node": "critique",
+      "seconds": 4.019
+    },
+    {
+      "type": "node",
+      "node": "voiceover",
+      "seconds": 1.795
+    },
+    {
+      "type": "node",
+      "node": "approve",
+      "seconds": 0.0
+    },
+    {
+      "type": "node",
+      "node": "render",
+      "seconds": 9.3
+    }
+  ],
+  "summary": {
+    "crawl": {
+      "runs": 1,
+      "seconds": 0.0,
+      "calls": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost": 0.0
+    },
+    "extract": {
+      "runs": 1,
+      "seconds": 0.0,
+      "calls": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost": 0.0
+    },
+    "knowledge": {
+      "runs": 1,
+      "seconds": 0.0,
+      "calls": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost": 0.0
+    },
+    "context": {
+      "runs": 1,
+      "seconds": 39.069,
+      "calls": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost": 0.0
+    },
+    "write": {
+      "runs": 1,
+      "seconds": 10.164,
+      "calls": 2,
+      "tokens_in": 8588,
+      "tokens_out": 2741,
+      "cost": 0.0022293
+    },
+    "critique": {
+      "runs": 1,
+      "seconds": 4.019,
+      "calls": 2,
+      "tokens_in": 5281,
+      "tokens_out": 609,
+      "cost": 0.016652
+    },
+    "voiceover": {
+      "runs": 1,
+      "seconds": 1.795,
+      "calls": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost": 0.0
+    },
+    "approve": {
+      "runs": 1,
+      "seconds": 0.0,
+      "calls": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost": 0.0
+    },
+    "render": {
+      "runs": 1,
+      "seconds": 9.3,
+      "calls": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost": 0.0
+    }
+  }
+}

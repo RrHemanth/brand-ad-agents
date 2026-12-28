@@ -10,6 +10,7 @@ from langgraph.checkpoint.sqlite import SqliteSaver
 from langgraph.types import Command
 
 from brandads.pipeline import make_pipeline
+from brandads.tracing import TracedClient, Tracer
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--brand", help="brand id from evals/brands.yaml")
@@ -23,15 +24,18 @@ args = ap.parse_args()
 
 load_dotenv()
 Path("data").mkdir(exist_ok=True)
+tracer = Tracer()
+client = TracedClient(anthropic.Anthropic(), tracer)
 
 with SqliteSaver.from_conn_string("data/checkpoints.db") as saver:
-    app = make_pipeline(anthropic.Anthropic(), checkpointer=saver)
+    app = make_pipeline(client, checkpointer=saver, tracer=tracer)
 
     if args.resume:
         run_id, initial = args.resume, None
     else:
         if args.brand:
-            b = {x["id"]: x for x in yaml.safe_load(open("evals/brands.yaml"))}[args.brand]
+            with open("evals/brands.yaml") as f:
+                b = {x["id"]: x for x in yaml.safe_load(f)}[args.brand]
             bid, name, url = b["id"], b["name"], b["url"]
         else:
             name, url = args.name, args.url
@@ -54,6 +58,7 @@ with SqliteSaver.from_conn_string("data/checkpoints.db") as saver:
                 print(f"  done: {node}")
         return None
 
+    started = time.perf_counter()
     pending = run(initial)
     while pending is not None:
         print("\nSCRIPT FOR APPROVAL")
@@ -66,3 +71,6 @@ with SqliteSaver.from_conn_string("data/checkpoints.db") as saver:
 
     final = app.get_state(config).values
     print(f"\nvideo: {final['video']}" if final.get("video") else "\nno video (script could not be made to fit)")
+    print(f"wall-clock: {time.perf_counter() - started:.1f}s")
+    tracer.print_summary()
+    tracer.save(Path("results/traces") / f"{run_id}.json")

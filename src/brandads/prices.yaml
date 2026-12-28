@@ -1,0 +1,5 @@
+# USD per million tokens, Claude API standard rates
+# https://platform.claude.com/docs/en/about-claude/pricing
+claude-haiku-5-5: {input: 0.10, output: 0.50}   # prompts up to 100k tokens
+claude-sonnet-5-5: {input: 2.00, output: 10.00}
+claude-opus-5-5: {input: 4.00, output: 20.00}
