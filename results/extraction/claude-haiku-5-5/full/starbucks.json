@@ -1,0 +1,29 @@
+{
+  "id": "starbucks",
+  "variant": "full",
+  "model": "claude-haiku-5-5",
+  "seconds": 4.6,
+  "input_tokens": 6032,
+  "output_tokens": 911,
+  "profile": {
+    "summary": "Starbucks sells coffee and holiday beverages, food, gift cards, and merchandise, with Rewards membership, to customers looking for a daily coffee break or holiday gifts.",
+    "slogan": "It's a great day for coffee",
+    "colors": [
+      "#006242",
+      "#F5F1EB"
+    ],
+    "tone": [
+      "festive",
+      "warm",
+      "inviting",
+      "cheerful"
+    ],
+    "products": [
+      "New Merry Berry Frappuccino®",
+      "Sugar Plum Cheese Danish",
+      "Snowman Cookie",
+      "Cranberry Bliss Bar®"
+    ],
+    "homepage_feature": "Gift cards for the holidays, promoting the \"Perfect for every stocking\" eGift option with a \"Send an eGift\" button."
+  }
+}

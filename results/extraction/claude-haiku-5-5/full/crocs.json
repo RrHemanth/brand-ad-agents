@@ -1,0 +1,30 @@
+{
+  "id": "crocs",
+  "variant": "full",
+  "model": "claude-haiku-5-5",
+  "seconds": 6.15,
+  "input_tokens": 7544,
+  "output_tokens": 1394,
+  "profile": {
+    "summary": "Crocs sells comfort footwear, Jibbitz™ charms, and bags and accessories to men, women, and kids who want comfortable, expressive everyday style.",
+    "slogan": "Comfort Reigns",
+    "colors": [
+      "#7ED321",
+      "#141215",
+      "#B3CBD5"
+    ],
+    "tone": [
+      "playful",
+      "bold",
+      "confident"
+    ],
+    "products": [
+      "Classic Café Slipper",
+      "Classic Fleece Lined Metallic Gems Clog",
+      "Unfurgettable Quilted Clog",
+      "Classic Lined Clog",
+      "Chalet Clog"
+    ],
+    "homepage_feature": "A hero banner titled \"New Year. New Trends.\" promoting metallics, sparkle, and personality in new styles, with a \"Shop the Trends\" button."
+  }
+}

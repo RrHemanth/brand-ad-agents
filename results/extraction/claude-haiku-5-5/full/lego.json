@@ -1,0 +1,31 @@
+{
+  "id": "lego",
+  "variant": "full",
+  "model": "claude-haiku-5-5",
+  "seconds": 5.51,
+  "input_tokens": 8925,
+  "output_tokens": 1174,
+  "profile": {
+    "summary": "LEGO sells building sets, toys, gifts, and themed merchandise to kids, teens, and adults, including fans of gaming, cars, and display sets.",
+    "slogan": null,
+    "colors": [
+      "#005AD2",
+      "#FFD502",
+      "#141414"
+    ],
+    "tone": [
+      "playful",
+      "inviting",
+      "creative",
+      "friendly"
+    ],
+    "products": [
+      "Game Boy™",
+      "Dragon Ball: Shenron & Goku",
+      "PlayStation™",
+      "Santa's Holiday Sleigh Adventure",
+      "Woodland Mushrooms"
+    ],
+    "homepage_feature": "A sale banner reading \"Our sale is now on!\" promoting creative LEGO sets on sale as gifts for every age and interest, followed by a \"Find the perfect set\" carousel of featured sets."
+  }
+}

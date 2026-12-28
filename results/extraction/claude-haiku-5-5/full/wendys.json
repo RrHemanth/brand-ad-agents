@@ -1,0 +1,32 @@
+{
+  "id": "wendys",
+  "variant": "full",
+  "model": "claude-haiku-5-5",
+  "seconds": 2.5,
+  "input_tokens": 6072,
+  "output_tokens": 417,
+  "profile": {
+    "summary": "Wendy's sells burgers, combos, Frosty desserts, and kids' meals to fast-food customers via restaurant pickup and delivery, with value deals and holiday merch.",
+    "slogan": "$7.99 FOR ALL THIS? YUP, THAT’S THE DEAL.",
+    "colors": [
+      "#CE0323",
+      "#123653",
+      "#FEE960"
+    ],
+    "tone": [
+      "playful",
+      "bold",
+      "casual",
+      "value-focused"
+    ],
+    "products": [
+      "Dave's Single",
+      "Dave's Double",
+      "Frosty",
+      "Biggie Bag",
+      "Wendy's Kids' Meal",
+      "Peppermint Frosty Swirl"
+    ],
+    "homepage_feature": "A $7.99 Dave's Single Combo Deal, promoted through a video and an Order Now button, with the tagline \"$7.99 FOR ALL THIS? YUP, THAT'S THE DEAL.\""
+  }
+}

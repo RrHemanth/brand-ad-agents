@@ -1,0 +1,31 @@
+{
+  "id": "chipotle",
+  "variant": "full",
+  "model": "claude-haiku-5-5",
+  "seconds": 5.9,
+  "input_tokens": 7344,
+  "output_tokens": 1272,
+  "profile": {
+    "summary": "Chipotle sells made-to-order Mexican-style meals, including burritos, bowls, tacos, salads, and Family Meals, to individual diners and groups through online ordering, delivery, catering, and its rewards program.",
+    "slogan": "REAL FOOD. ZERO DELIVERY FEE.",
+    "colors": [
+      "#451400",
+      "#AD2118",
+      "#F7F2ED"
+    ],
+    "tone": [
+      "Direct",
+      "Bold",
+      "Friendly",
+      "Appetizing"
+    ],
+    "products": [
+      "Family Meals",
+      "Burrito",
+      "Burrito Bowl",
+      "Quesadilla",
+      "Tacos"
+    ],
+    "homepage_feature": "A hero banner promoting ordering Family Meals or any favorite entrée with a $0 delivery fee using promo code NEWYEAR, with an ORDER NOW button."
+  }
+}

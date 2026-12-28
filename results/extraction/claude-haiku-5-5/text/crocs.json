@@ -1,0 +1,32 @@
+{
+  "id": "crocs",
+  "variant": "text",
+  "model": "claude-haiku-5-5",
+  "seconds": 5.38,
+  "input_tokens": 5848,
+  "output_tokens": 1241,
+  "profile": {
+    "summary": "Crocs sells comfort-focused clogs, slides, slippers, and Jibbitz charms, with seasonal and character collections, to shoppers who want comfortable everyday and cozy footwear.",
+    "slogan": "Comfort Reigns",
+    "colors": [
+      "#B3CBD5",
+      "#F3F2E8",
+      "#141215"
+    ],
+    "tone": [
+      "playful",
+      "comfort-focused",
+      "trend-driven",
+      "confident"
+    ],
+    "products": [
+      "Unfurgettable Clog",
+      "Classic Café Slipper",
+      "Classic Fleece Lined Metallic Gems Clog",
+      "Unfurgettable Quilted Clog",
+      "Classic Lined Clog",
+      "Classic Tinted Metallic Clog"
+    ],
+    "homepage_feature": "A \"Comfort Reigns\" hero promoting the New Doctor Doom Collection, shown above a \"New Year. New Trends.\" section that highlights metallics and sparkle styles with a Shop the Trends button."
+  }
+}

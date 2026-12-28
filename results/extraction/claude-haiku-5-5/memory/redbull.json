@@ -1,0 +1,29 @@
+{
+  "id": "redbull",
+  "variant": "memory",
+  "model": "claude-haiku-5-5",
+  "seconds": 5.08,
+  "input_tokens": 784,
+  "output_tokens": 1054,
+  "profile": {
+    "summary": "Red Bull sells energy drinks and promotes an extreme-sports, motorsport, and media lifestyle to young, active adults.",
+    "slogan": "Red Bull gives you wings.",
+    "colors": [
+      "#DB0A16",
+      "#041E42"
+    ],
+    "tone": [
+      "bold",
+      "energetic",
+      "adventurous",
+      "irreverent"
+    ],
+    "products": [
+      "Red Bull Energy Drink",
+      "Red Bull Sugarfree",
+      "Red Bull Zero",
+      "Red Bull Summer Edition"
+    ],
+    "homepage_feature": "Unknown for December 2026. Based on past pattern, likely the core Red Bull Energy Drink range, possibly paired with sports or Red Bull Media House content."
+  }
+}

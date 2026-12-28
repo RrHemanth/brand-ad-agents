@@ -1,0 +1,30 @@
+{
+  "id": "dyson",
+  "variant": "memory",
+  "model": "claude-haiku-5-5",
+  "seconds": 5.02,
+  "input_tokens": 783,
+  "output_tokens": 1007,
+  "profile": {
+    "summary": "Dyson designs and sells premium, engineered home appliances, including cordless vacuums, hair care tools, air purifiers, and fans, to consumers who want high-performance technology for everyday home care.",
+    "slogan": null,
+    "colors": [
+      "#FFD200",
+      "#1A1A1A",
+      "#8C8C8C"
+    ],
+    "tone": [
+      "innovative",
+      "technical",
+      "premium",
+      "confident"
+    ],
+    "products": [
+      "Dyson V15 Detect",
+      "Dyson Airwrap",
+      "Dyson Supersonic",
+      "Dyson Purifier Hot+Cool"
+    ],
+    "homepage_feature": "Likely a hero banner promoting Dyson's newest flagship product, probably a cordless vacuum or hair care launch, based on the pattern of its past homepages. I cannot see the site as it would look on 2026-12-28, so this is an estimate."
+  }
+}

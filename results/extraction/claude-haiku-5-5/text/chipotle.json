@@ -1,0 +1,29 @@
+{
+  "id": "chipotle",
+  "variant": "text",
+  "model": "claude-haiku-5-5",
+  "seconds": 5.6,
+  "input_tokens": 5648,
+  "output_tokens": 1238,
+  "profile": {
+    "summary": "Chipotle sells build-your-own Mexican-style meals (burritos, bowls, tacos, salads, and Family Meals) for online and app ordering, plus gift cards, Rewards memberships, and catering to diners, families, and groups.",
+    "slogan": null,
+    "colors": [
+      "#451400",
+      "#F7F2ED",
+      "#AD2118"
+    ],
+    "tone": [
+      "Direct",
+      "Warm",
+      "Playful",
+      "Promotional"
+    ],
+    "products": [
+      "Smoked Serrano Steak Burrito Bowl",
+      "Smoked Serrano Steak Quesadilla",
+      "Smoked Brisket Burrito Bowl"
+    ],
+    "homepage_feature": "A New Year delivery promotion: a $0 delivery fee on entrées and Family Meals with promo code NEWYEAR (valid 12/26-12/31/2026), with an ORDER NOW button."
+  }
+}

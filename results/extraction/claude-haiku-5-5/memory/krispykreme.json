@@ -1,0 +1,29 @@
+{
+  "id": "krispykreme",
+  "variant": "memory",
+  "model": "claude-haiku-5-5",
+  "seconds": 5.11,
+  "input_tokens": 787,
+  "output_tokens": 933,
+  "profile": {
+    "summary": "Krispy Kreme sells glazed and specialty doughnuts, coffee, and boxed assortments through its shops, drive-thru, delivery, and online ordering, aimed at casual snackers, families, and gift-givers.",
+    "slogan": null,
+    "colors": [
+      "#C8102E",
+      "#FFFFFF"
+    ],
+    "tone": [
+      "playful",
+      "nostalgic",
+      "warm",
+      "indulgent"
+    ],
+    "products": [
+      "Original Glazed",
+      "Hot Original Glazed",
+      "Chocolate Iced Glazed",
+      "Assorted Dozen"
+    ],
+    "homepage_feature": "Likely promotes the Original Glazed doughnut and online or app ordering for shop pickup and delivery, possibly with seasonal or limited-time doughnut offers."
+  }
+}

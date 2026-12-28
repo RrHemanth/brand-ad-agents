@@ -1,0 +1,29 @@
+{
+  "id": "panera",
+  "variant": "memory",
+  "model": "claude-haiku-5-5",
+  "seconds": 6.31,
+  "input_tokens": 785,
+  "output_tokens": 1275,
+  "profile": {
+    "summary": "Panera Bread is a fast-casual bakery-café chain selling fresh bread, soups, salads, sandwiches, and coffee to customers who want quick, wholesome, freshly made food (based on my general knowledge, not a snapshot of the site in December 2026).",
+    "slogan": null,
+    "colors": [
+      "#00693E",
+      "#F4EDE1"
+    ],
+    "tone": [
+      "warm",
+      "wholesome",
+      "approachable",
+      "artisanal"
+    ],
+    "products": [
+      "Broccoli Cheddar Soup",
+      "Fuji Apple Chicken Salad",
+      "Turkey Avocado BLT",
+      "You Pick Two"
+    ],
+    "homepage_feature": "Likely promotes online and app ordering or MyPanera rewards, possibly alongside a seasonal or limited-time menu item. I cannot confirm the actual December 2026 homepage."
+  }
+}

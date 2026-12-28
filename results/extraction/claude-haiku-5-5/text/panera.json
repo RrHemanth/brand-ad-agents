@@ -1,0 +1,31 @@
+{
+  "id": "panera",
+  "variant": "text",
+  "model": "claude-haiku-5-5",
+  "seconds": 6.13,
+  "input_tokens": 5584,
+  "output_tokens": 1427,
+  "profile": {
+    "summary": "Panera Bread sells breakfast, bakery, coffee, and café meals, with online ordering and a MyPanera rewards program, to customers ordering for themselves or groups.",
+    "slogan": "FLAVOR STARTS HERE",
+    "colors": [
+      "#576C1D",
+      "#F5F3E6",
+      "#FFFFFF"
+    ],
+    "tone": [
+      "playful",
+      "warm",
+      "inviting",
+      "casual"
+    ],
+    "products": [
+      "Wake-Up BLT Asiago Everything Bagel Stack",
+      "Chipotle Chicken Egg & Avo",
+      "Island Mango Energy Refresher",
+      "Pistachio White Chocolate Mocha Latte",
+      "Peppermint White Chocolate Mocha Latte"
+    ],
+    "homepage_feature": "Breakfast ordering: the Wake-Up BLT Asiago Everything Bagel Stack, with a Start an Order call to action and Rapid Pick-Up/Delivery options."
+  }
+}

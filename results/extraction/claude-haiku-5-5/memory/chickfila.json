@@ -1,0 +1,30 @@
+{
+  "id": "chickfila",
+  "variant": "memory",
+  "model": "claude-haiku-5-5",
+  "seconds": 5.36,
+  "input_tokens": 787,
+  "output_tokens": 1092,
+  "profile": {
+    "summary": "Chick-fil-A is a quick-service restaurant chain selling chicken sandwiches, nuggets, and related meals to families, busy professionals, and anyone wanting fast, friendly service through restaurants, drive-thru, and its mobile app.",
+    "slogan": "Eat Mor Chikin",
+    "colors": [
+      "#E51636",
+      "#FFFFFF"
+    ],
+    "tone": [
+      "friendly",
+      "hospitable",
+      "wholesome",
+      "polite"
+    ],
+    "products": [
+      "Chick-fil-A Chicken Sandwich",
+      "Chick-fil-A Nuggets",
+      "Waffle Potato Fries",
+      "Spicy Deluxe Sandwich",
+      "Chick-fil-A Cool Wrap"
+    ],
+    "homepage_feature": "Likely promotion of the menu and ordering options, such as mobile app ordering, rewards, or a seasonal or limited-time menu item. I cannot know the actual December 2026 homepage."
+  }
+}

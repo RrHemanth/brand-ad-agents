@@ -1,0 +1,31 @@
+{
+  "id": "wendys",
+  "variant": "memory",
+  "model": "claude-haiku-5-5",
+  "seconds": 5.53,
+  "input_tokens": 784,
+  "output_tokens": 1067,
+  "profile": {
+    "summary": "Wendy's is a quick-service hamburger chain that sells fresh, never-frozen beef burgers, chicken sandwiches, and Frosty desserts to fast-food customers looking for value and convenience.",
+    "slogan": null,
+    "colors": [
+      "#E2203B",
+      "#FFFFFF",
+      "#1A1A1A"
+    ],
+    "tone": [
+      "playful",
+      "bold",
+      "irreverent",
+      "approachable"
+    ],
+    "products": [
+      "Dave's Single",
+      "Dave's Double",
+      "Baconator",
+      "Spicy Chicken Sandwich",
+      "Frosty"
+    ],
+    "homepage_feature": "Likely promotes current limited-time menu items or app-exclusive deals. This is a guess; I cannot know what the homepage will show on 2026-12-28."
+  }
+}

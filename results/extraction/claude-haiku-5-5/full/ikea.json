@@ -1,0 +1,30 @@
+{
+  "id": "ikea",
+  "variant": "full",
+  "model": "claude-haiku-5-5",
+  "seconds": 6.28,
+  "input_tokens": 9886,
+  "output_tokens": 1168,
+  "profile": {
+    "summary": "IKEA sells affordable home furnishings and home goods to shoppers furnishing their homes, with promotions such as the Winter Sale and IKEA Family member savings.",
+    "slogan": null,
+    "colors": [
+      "#CC0008",
+      "#007CC1",
+      "#111111"
+    ],
+    "tone": [
+      "Direct",
+      "Value-driven",
+      "Warm"
+    ],
+    "products": [
+      "BILLY",
+      "LACK",
+      "KURA",
+      "TROFAST",
+      "BESTÅ"
+    ],
+    "homepage_feature": "Promotes the IKEA Winter Sale, with up to 50% off savings on hundreds of items, plus extra deals in-store."
+  }
+}

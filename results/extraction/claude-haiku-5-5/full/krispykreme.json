@@ -1,0 +1,31 @@
+{
+  "id": "krispykreme",
+  "variant": "full",
+  "model": "claude-haiku-5-5",
+  "seconds": 6.26,
+  "input_tokens": 7004,
+  "output_tokens": 1154,
+  "profile": {
+    "summary": "Krispy Kreme sells doughnuts, specialty lattes, and coffee to customers who visit its shops or order through delivery, pickup, catering, and gift cards, with a strong focus on seasonal holiday treats.",
+    "slogan": null,
+    "colors": [
+      "#05693A",
+      "#C8102E",
+      "#164B37"
+    ],
+    "tone": [
+      "festive",
+      "warm",
+      "playful",
+      "inviting"
+    ],
+    "products": [
+      "Original Glazed Doughnut",
+      "Caramel Toffee Cheesecake Doughnut",
+      "Sugar Cookie Doughnut",
+      "Hot Cocoa Doughnut",
+      "Sugar Cookie Latte"
+    ],
+    "homepage_feature": "A carousel titled \"Explore our Holiday Doughnuts\" showcasing Original Glazed, Caramel Toffee Cheesecake, Sugar Cookie, and Hot Cocoa doughnuts, with holiday seasonal badges on the seasonal flavors."
+  }
+}

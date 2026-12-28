@@ -1,0 +1,32 @@
+{
+  "id": "chickfila",
+  "variant": "text",
+  "model": "claude-haiku-5-5",
+  "seconds": 5.68,
+  "input_tokens": 4322,
+  "output_tokens": 1349,
+  "profile": {
+    "summary": "Chick-fil-A sells chicken sandwiches, breakfast, entrées, salads, and seasonal drinks, offered for pickup, delivery, and catering to customers who order food online or through its app, and also sells eGift cards and a rewards program.",
+    "slogan": null,
+    "colors": [
+      "#DD0031",
+      "#414042",
+      "#FFFFFF"
+    ],
+    "tone": [
+      "friendly",
+      "festive",
+      "warm",
+      "casual"
+    ],
+    "products": [
+      "Spicy Chick-fil-A® Sauce",
+      "Chick-fil-A Chick-n-Strips®",
+      "Peppermint Chip Milkshake",
+      "Peppermint Cream Cold Brew",
+      "Peppermint Iced Coffee",
+      "Chick-fil-A® Chicken Sandwich"
+    ],
+    "homepage_feature": "A seasonal spicy promotion for the new Spicy Chick-fil-A® Sauce paired with the Chick-fil-A Chick-n-Strips® meal, with an \"Order now\" call to action."
+  }
+}

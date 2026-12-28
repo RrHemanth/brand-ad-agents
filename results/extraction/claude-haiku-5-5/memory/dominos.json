@@ -1,0 +1,30 @@
+{
+  "id": "dominos",
+  "variant": "memory",
+  "model": "claude-haiku-5-5",
+  "seconds": 4.61,
+  "input_tokens": 783,
+  "output_tokens": 917,
+  "profile": {
+    "summary": "Domino's sells pizza, sandwiches, wings, pasta, and desserts through delivery and carryout, mainly to hungry customers who want quick, convenient, affordable meals and who order online or through the app.",
+    "slogan": null,
+    "colors": [
+      "#006491",
+      "#E31837"
+    ],
+    "tone": [
+      "playful",
+      "confident",
+      "convenient",
+      "friendly"
+    ],
+    "products": [
+      "ExtravaganZZa",
+      "MEATZZA",
+      "Handmade Pan Pizza",
+      "Stuffed Cheesy Bread",
+      "Wings"
+    ],
+    "homepage_feature": "Ordering entry point promoting current deals and a quick path to start a pizza order for delivery or carryout."
+  }
+}

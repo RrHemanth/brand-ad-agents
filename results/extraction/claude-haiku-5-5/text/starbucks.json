@@ -1,0 +1,29 @@
+{
+  "id": "starbucks",
+  "variant": "text",
+  "model": "claude-haiku-5-5",
+  "seconds": 5.25,
+  "input_tokens": 4336,
+  "output_tokens": 1187,
+  "profile": {
+    "summary": "Starbucks sells coffee, espresso and seasonal drinks, food, retail merchandise, gift cards and Rewards membership to coffee drinkers and gift shoppers.",
+    "slogan": "It's a great day for coffee",
+    "colors": [
+      "#006242",
+      "#F5F1EB"
+    ],
+    "tone": [
+      "festive",
+      "warm",
+      "playful",
+      "inviting"
+    ],
+    "products": [
+      "Merry Berry Frappuccino®",
+      "Peppermint Mocha",
+      "Caramel Brulée Latte",
+      "Iced Sugar Cookie Latte"
+    ],
+    "homepage_feature": "Holiday gift cards, promoting Starbucks gift cards as a holiday gift with an eGift option (\"Perfect for every stocking\")."
+  }
+}
