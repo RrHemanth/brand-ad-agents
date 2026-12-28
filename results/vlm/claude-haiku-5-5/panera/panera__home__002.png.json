@@ -1,0 +1,11 @@
+{
+  "id": "image:panera/home/002.png",
+  "brand": "panera",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1248,
+  "output_tokens": 181,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A pink-and-orange dragon fruit drink in a Panera cup beside a sandwich on a baguette with avocado, cheese, tomato, and chicken on brown paper."
+}

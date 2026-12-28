@@ -1,0 +1,11 @@
+{
+  "id": "image:starbucks/home/005.jpg",
+  "brand": "starbucks",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1266,
+  "output_tokens": 172,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A woman in a pink cap and white hoodie with a Starbucks teddy bear graphic walks outdoors past greenery and a wooden fence."
+}

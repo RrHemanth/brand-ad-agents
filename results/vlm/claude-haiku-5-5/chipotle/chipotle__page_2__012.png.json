@@ -1,0 +1,11 @@
+{
+  "id": "image:chipotle/page_2/012.png",
+  "brand": "chipotle",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1188,
+  "output_tokens": 146,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A single flour tortilla with grill marks and browned spots on a white background."
+}

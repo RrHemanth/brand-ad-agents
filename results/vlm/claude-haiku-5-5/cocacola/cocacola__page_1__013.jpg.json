@@ -1,0 +1,11 @@
+{
+  "id": "image:cocacola/page_1/013.jpg",
+  "brand": "cocacola",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 912,
+  "output_tokens": 147,
+  "category": "logo",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "Peace Tea logo with a yellow banner and a hand making a peace sign."
+}

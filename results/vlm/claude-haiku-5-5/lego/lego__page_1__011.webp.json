@@ -1,0 +1,11 @@
+{
+  "id": "image:lego/page_1/011.webp",
+  "brand": "lego",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1004,
+  "output_tokens": 347,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A LEGO skull-like model with glowing green eyes, a flaming candle on top, and a green glowing potion bottle on a brown base."
+}

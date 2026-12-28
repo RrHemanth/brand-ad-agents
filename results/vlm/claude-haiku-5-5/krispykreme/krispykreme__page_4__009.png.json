@@ -1,0 +1,14 @@
+{
+  "id": "image:krispykreme/page_4/009.png",
+  "brand": "krispykreme",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1309,
+  "output_tokens": 239,
+  "category": "food_drink",
+  "usable_in_video": false,
+  "products_shown": [
+    "ORIGINAL GLAZED DOUGHNUT",
+    "SUGAR COOKIE LATTE"
+  ],
+  "description": "Two Krispy Kreme doughnut boxes, one with glazed and one with chocolate-style doughnuts, plus an iced latte with whipped cream, on a white tray with green \"400 POINTS\" and \"600 POINTS\" badges."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "image:crocs/home/013.jpg",
+  "brand": "crocs",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1104,
+  "output_tokens": 448,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A pair of fuzzy taupe slippers lying on a blue carpet, surrounded by scattered small silver debris-like pieces."
+}

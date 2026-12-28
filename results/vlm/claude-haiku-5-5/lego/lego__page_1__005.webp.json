@@ -1,0 +1,11 @@
+{
+  "id": "image:lego/page_1/005.webp",
+  "brand": "lego",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1004,
+  "output_tokens": 332,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A LEGO-style Christmas candle centerpiece with a tall red candle, green pine foliage, red berries, white flowers, gold ornaments, and a red bow."
+}

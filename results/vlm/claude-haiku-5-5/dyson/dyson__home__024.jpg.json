@@ -1,0 +1,13 @@
+{
+  "id": "image:dyson/home/024.jpg",
+  "brand": "dyson",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1450,
+  "output_tokens": 394,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [
+    "Dyson Airwrap™ Origin multi-styler and dryer (Prussian Blue/Rich Copper)"
+  ],
+  "description": "A navy blue and copper Dyson Airwrap styler with its barrel and two attachments (a copper oval attachment and a black cylindrical brush) shown on a plain white background."
+}

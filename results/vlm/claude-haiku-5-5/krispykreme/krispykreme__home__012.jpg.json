@@ -1,0 +1,13 @@
+{
+  "id": "image:krispykreme/home/012.jpg",
+  "brand": "krispykreme",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1344,
+  "output_tokens": 417,
+  "category": "food_drink",
+  "usable_in_video": false,
+  "products_shown": [
+    "ORIGINAL GLAZED DOUGHNUT"
+  ],
+  "description": "A box of twelve glazed doughnuts beside Krispy Kreme fundraising boxes, with a red \"Limited Time Offer\" badge overlaid."
+}

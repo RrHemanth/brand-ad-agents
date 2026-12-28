@@ -1,0 +1,11 @@
+{
+  "id": "image:ikea/page_2/034.jpg",
+  "brand": "ikea",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1037,
+  "output_tokens": 355,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Hands unzip a gray woven fabric pouch with a black cable running out, revealing a white interior with a power strip inside."
+}

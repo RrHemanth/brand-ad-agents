@@ -1,0 +1,11 @@
+{
+  "id": "image:starbucks/page_1/008.jpg",
+  "brand": "starbucks",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1490,
+  "output_tokens": 157,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A hot chocolate in a cream mug topped with whipped cream and chocolate shavings against a red background."
+}

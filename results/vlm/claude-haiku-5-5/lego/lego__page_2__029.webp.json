@@ -1,0 +1,11 @@
+{
+  "id": "image:lego/page_2/029.webp",
+  "brand": "lego",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1019,
+  "output_tokens": 261,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A black LEGO French Bulldog model with a red collar and tag, standing on a transparent background."
+}

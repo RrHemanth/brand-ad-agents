@@ -1,0 +1,11 @@
+{
+  "id": "image:ikea/page_2/041.jpg",
+  "brand": "ikea",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1037,
+  "output_tokens": 165,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A black metal TV stand with a wall-mount bracket and a bamboo-look lower shelf on caster wheels, shown against a white background."
+}

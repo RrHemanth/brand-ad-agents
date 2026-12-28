@@ -1,0 +1,11 @@
+{
+  "id": "image:panera/home/004.png",
+  "brand": "panera",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1166,
+  "output_tokens": 265,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A woman with curly hair and closed eyes bites into a large iced cinnamon roll against a dark green background."
+}

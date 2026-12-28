@@ -1,0 +1,11 @@
+{
+  "id": "image:starbucks/page_1/004.jpg",
+  "brand": "starbucks",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1490,
+  "output_tokens": 167,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A glass mug of hot chocolate or latte topped with foam, chocolate shavings, and white sprinkles on a pale mint background."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "image:redbull/page_1/046.webp",
+  "brand": "redbull",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1118,
+  "output_tokens": 167,
+  "category": "product",
+  "usable_in_video": false,
+  "products_shown": [
+    "Red Bull Sugarfree"
+  ],
+  "description": "A pink Red Bull White Peach Sugarfree Peach Edition energy drink can against a plain background."
+}

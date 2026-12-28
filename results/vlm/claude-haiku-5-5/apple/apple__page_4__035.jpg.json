@@ -1,0 +1,11 @@
+{
+  "id": "image:apple/page_4/035.jpg",
+  "brand": "apple",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1589,
+  "output_tokens": 157,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A black Herschel-style backpack shown alone on a white background, angled to show the front pocket and shoulder straps."
+}

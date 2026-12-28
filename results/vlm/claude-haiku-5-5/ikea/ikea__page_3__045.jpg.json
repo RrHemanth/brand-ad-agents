@@ -1,0 +1,11 @@
+{
+  "id": "image:ikea/page_3/045.jpg",
+  "brand": "ikea",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1037,
+  "output_tokens": 433,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A festive holiday table setting with a glass of water, plates with a paper star decoration, wrapped candies, dried orange slices, and warm string fairy lights with gold bells."
+}

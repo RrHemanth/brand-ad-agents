@@ -1,0 +1,11 @@
+{
+  "id": "image:nike/page_3/084.jpg",
+  "brand": "nike",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1640,
+  "output_tokens": 328,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A woman with a ponytail wears a purple Nike Pro cropped tank top and black shorts while holding a dumbbell against a plain light background."
+}

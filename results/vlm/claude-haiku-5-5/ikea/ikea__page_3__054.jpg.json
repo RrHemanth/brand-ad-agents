@@ -1,0 +1,11 @@
+{
+  "id": "image:ikea/page_3/054.jpg",
+  "brand": "ikea",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1037,
+  "output_tokens": 171,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Two light wooden pine shelf or bed-part components on a white background: a flat wooden board with metal brackets and a slim wooden rail with metal fittings."
+}

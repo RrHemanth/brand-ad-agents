@@ -1,0 +1,11 @@
+{
+  "id": "image:apple/page_3/012.jpg",
+  "brand": "apple",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1589,
+  "output_tokens": 221,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A silver and black wall-mounted security camera on a plain white background, with a power cable running down from its base."
+}

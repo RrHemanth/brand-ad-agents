@@ -1,0 +1,11 @@
+{
+  "id": "image:chickfila/page_3/011.png",
+  "brand": "chickfila",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1185,
+  "output_tokens": 539,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A close-up of a sandwich on a toasted bun with grilled chicken, bacon, melted cheese, lettuce, and tomato, resting on white paper."
+}

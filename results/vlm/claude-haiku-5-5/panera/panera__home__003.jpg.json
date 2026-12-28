@@ -1,0 +1,14 @@
+{
+  "id": "image:panera/home/003.jpg",
+  "brand": "panera",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1248,
+  "output_tokens": 230,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [
+    "Pistachio White Chocolate Mocha Latte",
+    "Peppermint White Chocolate Mocha Latte"
+  ],
+  "description": "Two holiday-style drinks with whipped cream, one an iced latte topped with pistachio bits and the other a hot latte with red sprinkles, set against a teal tinsel backdrop with gift boxes."
+}

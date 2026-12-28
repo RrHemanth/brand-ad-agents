@@ -1,0 +1,13 @@
+{
+  "id": "image:krispykreme/page_4/001.webp",
+  "brand": "krispykreme",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1232,
+  "output_tokens": 400,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [
+    "ORIGINAL GLAZED DOUGHNUT"
+  ],
+  "description": "Hands reach into an open box of assorted doughnuts, including chocolate-frosted, sprinkled, pink-frosted, and plain glazed varieties."
+}

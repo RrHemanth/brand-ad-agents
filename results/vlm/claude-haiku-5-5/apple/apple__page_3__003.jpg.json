@@ -1,0 +1,11 @@
+{
+  "id": "image:apple/page_3/003.jpg",
+  "brand": "apple",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1589,
+  "output_tokens": 352,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A white cylindrical smart device with a round base and a vertical arm, photographed alone on a plain white background."
+}

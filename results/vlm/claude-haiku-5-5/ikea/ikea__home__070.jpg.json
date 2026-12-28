@@ -1,0 +1,13 @@
+{
+  "id": "image:ikea/home/070.jpg",
+  "brand": "ikea",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1037,
+  "output_tokens": 878,
+  "category": "other",
+  "usable_in_video": true,
+  "products_shown": [
+    "LACK wall shelf"
+  ],
+  "description": "A white-tiled kitchen corner with a white bar counter, two stools, jars and coffee items, a white cube shelving unit, and a wall-mounted white shelf with a plant."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "image:chickfila/page_1/003.png",
+  "brand": "chickfila",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1590,
+  "output_tokens": 496,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A tall glass of iced coffee with swirls of cream, ice cubes on top, and the Chick-fil-A logo printed on the glass, shown on a plain background."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "image:ikea/page_2/027.jpg",
+  "brand": "ikea",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1037,
+  "output_tokens": 253,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Two light blue ceramic plant pots with stacked ribbed bodies and short legs hold small green plants on a white windowsill, beside a red and blue decorative lamp and a red figurine."
+}

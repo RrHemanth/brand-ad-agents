@@ -1,0 +1,13 @@
+{
+  "id": "image:starbucks/home/003.jpg",
+  "brand": "starbucks",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1266,
+  "output_tokens": 191,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [
+    "New Merry Berry Frappuccino®"
+  ],
+  "description": "A pink-white berry-swirled blended drink in a clear cup topped with whipped cream, a red bow, and a green straw, on a red background with striped ribbon."
+}

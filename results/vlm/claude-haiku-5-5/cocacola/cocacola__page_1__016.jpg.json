@@ -1,0 +1,11 @@
+{
+  "id": "image:cocacola/page_1/016.jpg",
+  "brand": "cocacola",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 912,
+  "output_tokens": 157,
+  "category": "logo",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "The \"mr PiBB\" logo in black and gold lettering with a large gold exclamation mark, on a white background."
+}

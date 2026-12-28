@@ -1,0 +1,11 @@
+{
+  "id": "image:apple/page_4/056.jpg",
+  "brand": "apple",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1589,
+  "output_tokens": 166,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "An Aqara Climate Sensor W100 smart temperature and humidity sensor shown from the back with its fold-out stand, on a white background."
+}

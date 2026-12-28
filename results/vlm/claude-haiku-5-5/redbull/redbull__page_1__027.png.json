@@ -1,0 +1,13 @@
+{
+  "id": "image:redbull/page_1/027.png",
+  "brand": "redbull",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1118,
+  "output_tokens": 169,
+  "category": "product",
+  "usable_in_video": false,
+  "products_shown": [
+    "Red Bull Winter Edition"
+  ],
+  "description": "A green Red Bull Winter Edition Pistachio & Berries energy drink can with water droplets against a black background."
+}

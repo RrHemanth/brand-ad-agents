@@ -1,0 +1,11 @@
+{
+  "id": "image:cocacola/page_1/023.jpg",
+  "brand": "cocacola",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 912,
+  "output_tokens": 168,
+  "category": "logo",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "Tum-e Yummies logo with the tagline \"Fruit Flavored Water Drink\" and \"Positively Bold\" on a light blue background."
+}

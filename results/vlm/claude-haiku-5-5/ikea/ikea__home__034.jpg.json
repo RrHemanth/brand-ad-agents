@@ -1,0 +1,11 @@
+{
+  "id": "image:ikea/home/034.jpg",
+  "brand": "ikea",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1037,
+  "output_tokens": 336,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A glowing orange-red spherical table lamp on a styled side table beside flowers, a lemon, a drink pitcher, and a smiley-face vase, with a sofa and city lights in the background."
+}

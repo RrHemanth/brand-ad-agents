@@ -1,0 +1,11 @@
+{
+  "id": "image:chipotle/page_2/016.png",
+  "brand": "chipotle",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1188,
+  "output_tokens": 146,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A pile of seasoned, grilled chicken chunks on a black background."
+}

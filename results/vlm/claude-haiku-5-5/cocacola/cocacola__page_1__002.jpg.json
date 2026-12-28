@@ -1,0 +1,11 @@
+{
+  "id": "image:cocacola/page_1/002.jpg",
+  "brand": "cocacola",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 912,
+  "output_tokens": 258,
+  "category": "logo",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "The red \"Diet Coke\" script logo on a white background."
+}

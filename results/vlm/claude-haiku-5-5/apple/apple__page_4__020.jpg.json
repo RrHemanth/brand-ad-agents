@@ -1,0 +1,11 @@
+{
+  "id": "image:apple/page_4/020.jpg",
+  "brand": "apple",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1589,
+  "output_tokens": 247,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Two black mesh ear cushions and a curved black headband cover on a white background."
+}

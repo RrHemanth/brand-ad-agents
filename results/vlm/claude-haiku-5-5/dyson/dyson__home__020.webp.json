@@ -1,0 +1,13 @@
+{
+  "id": "image:dyson/home/020.webp",
+  "brand": "dyson",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1534,
+  "output_tokens": 332,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [
+    "Dyson Purifier Big + Quiet Formaldehyde BP04 (Prussian Blue/Gold)"
+  ],
+  "description": "A dark blue Dyson air purifier with a gold-accented tilted top sits on a dark floor in a dimly lit living room beside gray curtains and a sofa."
+}

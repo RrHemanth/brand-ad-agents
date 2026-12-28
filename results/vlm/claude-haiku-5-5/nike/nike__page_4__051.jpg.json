@@ -1,0 +1,11 @@
+{
+  "id": "image:nike/page_4/051.jpg",
+  "brand": "nike",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1640,
+  "output_tokens": 169,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A woman with red hair in a teal sports bra lifts a black medicine ball overhead with both hands, eyes lowered, during a workout."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "image:krispykreme/page_4/010.png",
+  "brand": "krispykreme",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1309,
+  "output_tokens": 533,
+  "category": "product",
+  "usable_in_video": false,
+  "products_shown": [
+    "ORIGINAL GLAZED DOUGHNUT"
+  ],
+  "description": "Two Krispy Kreme six-count doughnut boxes, one with glazed doughnuts and one with chocolate, pink-frosted and other doughnuts, with green \"800 POINTS\" and \"1200 POINTS\" badges on a cutout background."
+}

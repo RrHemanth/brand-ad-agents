@@ -1,0 +1,11 @@
+{
+  "id": "image:cocacola/page_1/014.jpg",
+  "brand": "cocacola",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 912,
+  "output_tokens": 148,
+  "category": "logo",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "Green \"FUZE\" wordmark with a registered trademark symbol on a white background."
+}

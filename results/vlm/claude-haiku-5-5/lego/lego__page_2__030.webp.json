@@ -1,0 +1,11 @@
+{
+  "id": "image:lego/page_2/030.webp",
+  "brand": "lego",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1049,
+  "output_tokens": 151,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A black LEGO Icons French Bulldog model built from bricks, shown beside its retail box."
+}

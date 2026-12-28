@@ -1,0 +1,11 @@
+{
+  "id": "image:lego/page_2/040.webp",
+  "brand": "lego",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1019,
+  "output_tokens": 306,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A LEGO build of the foxes and rabbits from Zootopia, Nick Wilde and Judy Hopps, standing beside a traffic light on a small street diorama."
+}

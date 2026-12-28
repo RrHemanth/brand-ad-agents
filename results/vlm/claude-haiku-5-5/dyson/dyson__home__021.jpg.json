@@ -1,0 +1,11 @@
+{
+  "id": "image:dyson/home/021.jpg",
+  "brand": "dyson",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1450,
+  "output_tokens": 173,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A black cylindrical air purifier with a glowing teal-blue top showing a fan-like grille, with a small Wi-Fi icon on the right, on a white background."
+}

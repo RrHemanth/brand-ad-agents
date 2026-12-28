@@ -1,0 +1,11 @@
+{
+  "id": "image:dyson/home/012.webp",
+  "brand": "dyson",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1702,
+  "output_tokens": 632,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A black stick vacuum wand with a red and blue soft-roller cleaner head on a plain light gray background."
+}

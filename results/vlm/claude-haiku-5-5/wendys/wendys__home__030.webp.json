@@ -1,0 +1,11 @@
+{
+  "id": "image:wendys/home/030.webp",
+  "brand": "wendys",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1273,
+  "output_tokens": 631,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A Wendy's meal spread on a red background with a burger, fries, a drink cup, chicken nuggets, and a paper bag."
+}

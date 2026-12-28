@@ -1,0 +1,11 @@
+{
+  "id": "image:krispykreme/page_4/003.jpg",
+  "brand": "krispykreme",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1316,
+  "output_tokens": 163,
+  "category": "text_graphic",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "A graphic on a sprinkle-covered background reading \"$1 = 10 POINTS\" in a green rounded banner."
+}

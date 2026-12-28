@@ -1,0 +1,11 @@
+{
+  "id": "image:chipotle/page_4/002.jpg",
+  "brand": "chipotle",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1359,
+  "output_tokens": 170,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A smiling man in a navy blazer and blue collared shirt stands in a restaurant-like interior with a wavy patterned wall behind him."
+}

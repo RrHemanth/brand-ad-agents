@@ -1,0 +1,13 @@
+{
+  "id": "image:dyson/home/026.webp",
+  "brand": "dyson",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1355,
+  "output_tokens": 490,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [
+    "Dyson Airwrap i.d.™ multi-styler and dryer Straight+Wavy (Plum/Copper)"
+  ],
+  "description": "A woman with long wavy brown hair poses against an olive background while holding a copper and plum Dyson Airwrap styler."
+}

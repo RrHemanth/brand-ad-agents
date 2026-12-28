@@ -1,0 +1,13 @@
+{
+  "id": "image:chickfila/page_2/007.png",
+  "brand": "chickfila",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1185,
+  "output_tokens": 515,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [
+    "Chick-fil-A Chick-n-Strips®"
+  ],
+  "description": "A white plate of scrambled eggs, shredded cheese, breaded chicken strips, and hash brown pieces, with a small cup of red dipping sauce, on a napkin against a transparent background."
+}

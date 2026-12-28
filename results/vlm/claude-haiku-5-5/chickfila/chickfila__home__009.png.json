@@ -1,0 +1,11 @@
+{
+  "id": "image:chickfila/home/009.png",
+  "brand": "chickfila",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1309,
+  "output_tokens": 153,
+  "category": "logo",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "Red Chick-fil-A cow-spot logo mark with a trademark symbol on a green background."
+}

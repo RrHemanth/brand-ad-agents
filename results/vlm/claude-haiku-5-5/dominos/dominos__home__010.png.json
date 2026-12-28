@@ -1,0 +1,13 @@
+{
+  "id": "image:dominos/home/010.png",
+  "brand": "dominos",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1144,
+  "output_tokens": 561,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [
+    "Domino™"
+  ],
+  "description": "A spread of Domino's pizza, bread twists, dessert bites, cheesy bread, pasta, and Coca-Cola and Sprite bottles on a wooden table."
+}

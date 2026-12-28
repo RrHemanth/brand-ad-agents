@@ -1,0 +1,11 @@
+{
+  "id": "image:dominos/home/003.jpg",
+  "brand": "dominos",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1240,
+  "output_tokens": 374,
+  "category": "other",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Exterior of a Domino's restaurant with illuminated Domino's signage and logo under a blue sky."
+}

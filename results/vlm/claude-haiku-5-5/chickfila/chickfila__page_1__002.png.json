@@ -1,0 +1,11 @@
+{
+  "id": "image:chickfila/page_1/002.png",
+  "brand": "chickfila",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1645,
+  "output_tokens": 173,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A pink strawberry-style milkshake topped with whipped cream and a cherry, shown on a black background with the Chick-fil-A logo on the cup."
+}

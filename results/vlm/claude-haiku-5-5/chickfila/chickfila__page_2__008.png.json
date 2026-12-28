@@ -1,0 +1,11 @@
+{
+  "id": "image:chickfila/page_2/008.png",
+  "brand": "chickfila",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1185,
+  "output_tokens": 169,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A chicken biscuit sandwich with a fried chicken filet, folded egg, and melted cheese on a white napkin against a transparent background."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "image:nike/page_1/095.jpg",
+  "brand": "nike",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1640,
+  "output_tokens": 168,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A model wearing an oversized cream full-zip funnel-neck jacket with side pockets and elastic cuffs against a plain light background."
+}

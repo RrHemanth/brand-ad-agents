@@ -1,0 +1,13 @@
+{
+  "id": "image:panera/home/001.jpg",
+  "brand": "panera",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1474,
+  "output_tokens": 447,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [
+    "Wake-Up BLT Asiago Everything Bagel Stack"
+  ],
+  "description": "A person holds a close-up of a toasted everything bagel sandwich with egg, bacon, tomato, and arugula while taking a bite."
+}

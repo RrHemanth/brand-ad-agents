@@ -1,0 +1,11 @@
+{
+  "id": "image:wendys/page_2/009.webp",
+  "brand": "wendys",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1273,
+  "output_tokens": 248,
+  "category": "text_graphic",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "Cartoon illustration of a red crayon character punching, with a crayon and large \"SUPER BRIGHT! RED\" text on a black background."
+}

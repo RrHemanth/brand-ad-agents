@@ -1,0 +1,11 @@
+{
+  "id": "image:wendys/page_1/004.webp",
+  "brand": "wendys",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1273,
+  "output_tokens": 500,
+  "category": "lifestyle",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "Three friends laugh and eat Wendy's food at a wooden table, under a large \"Wendy's Shop\" text overlay."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "image:chipotle/page_4/003.jpg",
+  "brand": "chipotle",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1359,
+  "output_tokens": 175,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A smiling woman with shoulder-length auburn hair and a dark green sweater poses in a restaurant dining room with wooden chairs and tables behind her."
+}

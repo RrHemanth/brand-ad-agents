@@ -1,0 +1,11 @@
+{
+  "id": "image:ikea/home/069.jpg",
+  "brand": "ikea",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1082,
+  "output_tokens": 402,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A styled interior corner with an orange tufted swivel lounge chair, a round globe lamp on a small side table, a floor lamp, and a metal cube on wheels on a rug."
+}

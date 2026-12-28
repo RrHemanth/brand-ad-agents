@@ -1,0 +1,11 @@
+{
+  "id": "image:lego/home/022.webp",
+  "brand": "lego",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1160,
+  "output_tokens": 422,
+  "category": "lifestyle",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "A child sits at a table from above, playing with a large pile of colorful LEGO bricks, on a yellow LEGO Classic web banner with a \"classic\" logo and green brick decorations."
+}

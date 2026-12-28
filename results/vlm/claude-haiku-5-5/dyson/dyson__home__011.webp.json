@@ -1,0 +1,11 @@
+{
+  "id": "image:dyson/home/011.webp",
+  "brand": "dyson",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1702,
+  "output_tokens": 150,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A pink and black hair straightener with copper-coloured plates shown against a plain light grey background."
+}

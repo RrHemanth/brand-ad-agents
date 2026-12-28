@@ -1,0 +1,13 @@
+{
+  "id": "image:chipotle/page_2/019.png",
+  "brand": "chipotle",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1051,
+  "output_tokens": 293,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [
+    "Burrito"
+  ],
+  "description": "A foil-wrapped burrito partly unwrapped to show fillings, with tortilla chips on parchment beside it, against a plain background."
+}

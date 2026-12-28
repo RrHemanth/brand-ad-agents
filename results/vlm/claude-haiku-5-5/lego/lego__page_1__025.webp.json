@@ -1,0 +1,11 @@
+{
+  "id": "image:lego/page_1/025.webp",
+  "brand": "lego",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1049,
+  "output_tokens": 399,
+  "category": "product",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "LEGO Love Letters set (40867) shown with its box and the built flower-covered \"LOVE\" letters on a composite background with blue and white patches."
+}

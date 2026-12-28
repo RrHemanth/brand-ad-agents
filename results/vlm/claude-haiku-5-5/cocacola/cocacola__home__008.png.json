@@ -1,0 +1,11 @@
+{
+  "id": "image:cocacola/home/008.png",
+  "brand": "cocacola",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1285,
+  "output_tokens": 299,
+  "category": "text_graphic",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "A red \"ANNUAL PASS\" card for World of Coca-Cola Atlanta overlays a vault door, with two people looking at lockers in the background."
+}

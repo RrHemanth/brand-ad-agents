@@ -1,0 +1,11 @@
+{
+  "id": "image:wendys/home/025.webp",
+  "brand": "wendys",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1381,
+  "output_tokens": 239,
+  "category": "text_graphic",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "Black promotional graphic with Crayola logo, colorful crayons, shooting stars, and large \"SUPER BRIGHT!\" text."
+}

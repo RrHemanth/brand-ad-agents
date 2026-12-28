@@ -1,0 +1,11 @@
+{
+  "id": "image:nike/page_2/082.jpg",
+  "brand": "nike",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1640,
+  "output_tokens": 317,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A woman in a studio setting wears an all-black training outfit with a seamless sports bra, high-waisted leggings, arm sleeves, and black sneakers while holding a black water bottle."
+}

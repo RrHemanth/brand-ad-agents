@@ -1,0 +1,13 @@
+{
+  "id": "image:krispykreme/home/011.jpg",
+  "brand": "krispykreme",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1276,
+  "output_tokens": 658,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [
+    "SUGAR COOKIE LATTE"
+  ],
+  "description": "Three whipped-cream-topped sprinkled lattes in hot mug and iced/frozen glasses on a green background with cookie crumbs and a red \"try them hot, iced or frozen!\" badge."
+}

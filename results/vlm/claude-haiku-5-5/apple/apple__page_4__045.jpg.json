@@ -1,0 +1,11 @@
+{
+  "id": "image:apple/page_4/045.jpg",
+  "brand": "apple",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1589,
+  "output_tokens": 300,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A black Logitech wireless presenter remote with a large round top pad, two navigation buttons, a status light, and an attached lanyard strap, shown on a white background."
+}

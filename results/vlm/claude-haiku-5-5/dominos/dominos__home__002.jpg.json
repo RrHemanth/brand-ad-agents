@@ -1,0 +1,11 @@
+{
+  "id": "image:dominos/home/002.jpg",
+  "brand": "dominos",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1296,
+  "output_tokens": 395,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Several Domino's pizzas in branded boxes on a table, with stacked plates, a dipping sauce cup, and a napkin."
+}

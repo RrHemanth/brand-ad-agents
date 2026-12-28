@@ -1,0 +1,11 @@
+{
+  "id": "image:lego/home/017.webp",
+  "brand": "lego",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1553,
+  "output_tokens": 238,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A LEGO Ninjago City Gardens building set with minifigures, displayed on a wooden table outdoors with greenery in the background."
+}

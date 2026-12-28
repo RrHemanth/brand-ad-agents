@@ -1,0 +1,11 @@
+{
+  "id": "image:starbucks/home/002.jpg",
+  "brand": "starbucks",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1266,
+  "output_tokens": 198,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Three Starbucks holiday drinks in festive cups on a red background: an iced caramel drink with sprinkles, a red cup with whipped cream and chocolate shavings, and a green cup with whipped cream and toffee bits."
+}

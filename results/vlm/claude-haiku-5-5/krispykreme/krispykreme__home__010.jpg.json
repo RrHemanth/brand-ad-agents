@@ -1,0 +1,15 @@
+{
+  "id": "image:krispykreme/home/010.jpg",
+  "brand": "krispykreme",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1276,
+  "output_tokens": 727,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [
+    "SUGAR COOKIE DOUGHNUT",
+    "HOT COCOA DOUGHNUT",
+    "CARAMEL TOFFEE CHEESECAKE DOUGHNUT"
+  ],
+  "description": "Three decorated doughnuts on a teal background with green circles: a sprinkled crumb-topped ring, a chocolate-frosted doughnut with marshmallow bits, and a bitten caramel-nut doughnut with chocolate drizzle."
+}

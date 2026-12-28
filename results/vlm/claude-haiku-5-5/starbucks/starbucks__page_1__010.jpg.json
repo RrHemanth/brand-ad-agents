@@ -1,0 +1,11 @@
+{
+  "id": "image:starbucks/page_1/010.jpg",
+  "brand": "starbucks",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1490,
+  "output_tokens": 163,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A green iced drink with ice, a teal straw, and red-pink boba pearls settled at the bottom of a clear glass."
+}

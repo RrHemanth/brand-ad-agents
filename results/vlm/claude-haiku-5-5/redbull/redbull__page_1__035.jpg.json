@@ -1,0 +1,11 @@
+{
+  "id": "image:redbull/page_1/035.jpg",
+  "brand": "redbull",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1342,
+  "output_tokens": 170,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Skiers and snowboarders ride a snowy Red Bull branded park with jumps and spectators watching from the sidelines under pine trees."
+}

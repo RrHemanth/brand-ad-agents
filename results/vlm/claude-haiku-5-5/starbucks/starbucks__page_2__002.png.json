@@ -1,0 +1,11 @@
+{
+  "id": "image:starbucks/page_2/002.png",
+  "brand": "starbucks",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 962,
+  "output_tokens": 214,
+  "category": "logo",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "A simple line-art icon of a takeaway coffee cup with a lid and circular emblem on a dark green background."
+}

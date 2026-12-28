@@ -1,0 +1,11 @@
+{
+  "id": "image:dyson/home/013.webp",
+  "brand": "dyson",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1702,
+  "output_tokens": 157,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Close-up of a clear-housed electric toothbrush head with blue and green bristle tufts against a light grey background."
+}

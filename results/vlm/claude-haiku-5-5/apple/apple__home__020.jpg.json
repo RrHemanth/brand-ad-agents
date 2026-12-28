@@ -1,0 +1,11 @@
+{
+  "id": "image:apple/home/020.jpg",
+  "brand": "apple",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1225,
+  "output_tokens": 430,
+  "category": "text_graphic",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "Apple TV promotional banner for \"Margo's Got Money Troubles\" showing a woman lying on a red floor beside a laptop, baby bottles, and silver gloves, with large green title text."
+}

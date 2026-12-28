@@ -1,0 +1,13 @@
+{
+  "id": "image:apple/page_4/001.jpg",
+  "brand": "apple",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1589,
+  "output_tokens": 160,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [
+    "iPhone"
+  ],
+  "description": "A purple glitter-textured iPhone case on an iPhone with a silver camera module, shown against a white background."
+}

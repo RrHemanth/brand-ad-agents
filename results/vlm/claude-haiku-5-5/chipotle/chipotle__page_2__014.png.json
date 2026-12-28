@@ -1,0 +1,11 @@
+{
+  "id": "image:chipotle/page_2/014.png",
+  "brand": "chipotle",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1188,
+  "output_tokens": 157,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A tall plastic cup of iced pink-orange drink with ice cubes on top, shown on a white background."
+}

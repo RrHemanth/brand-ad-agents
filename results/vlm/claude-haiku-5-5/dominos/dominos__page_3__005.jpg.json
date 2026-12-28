@@ -1,0 +1,11 @@
+{
+  "id": "image:dominos/page_3/005.jpg",
+  "brand": "dominos",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1184,
+  "output_tokens": 329,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A hand lifts a slice of pepperoni pizza from an open Domino's box, with another pizza in a box behind it."
+}

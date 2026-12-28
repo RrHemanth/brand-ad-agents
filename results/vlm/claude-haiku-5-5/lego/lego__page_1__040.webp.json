@@ -1,0 +1,11 @@
+{
+  "id": "image:lego/page_1/040.webp",
+  "brand": "lego",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1049,
+  "output_tokens": 168,
+  "category": "product",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "LEGO Chinese God of Wealth set shown with its red and gold box and the assembled brick model on a dark red background, with a small parts piece below."
+}

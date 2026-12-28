@@ -1,0 +1,11 @@
+{
+  "id": "image:chipotle/page_4/005.jpg",
+  "brand": "chipotle",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1252,
+  "output_tokens": 163,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A smiling middle-aged man with graying hair in a dark blazer and light blue collared shirt against a dark teal background."
+}

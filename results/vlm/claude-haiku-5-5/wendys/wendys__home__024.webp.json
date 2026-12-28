@@ -1,0 +1,11 @@
+{
+  "id": "image:wendys/home/024.webp",
+  "brand": "wendys",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1354,
+  "output_tokens": 568,
+  "category": "product",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "Wendy's promotional shot of two new frozen cup desserts, a BIGGIE cap, and a 2027 ornament on a yellow and white background, with a large red \"NEW\" banner."
+}

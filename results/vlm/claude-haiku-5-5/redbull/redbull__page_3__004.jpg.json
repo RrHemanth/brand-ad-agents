@@ -1,0 +1,11 @@
+{
+  "id": "image:redbull/page_3/004.jpg",
+  "brand": "redbull",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1235,
+  "output_tokens": 180,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A smiling girl in a star-print bikini top and red shorts stands on a surfboard in turquoise water, with Honolulu high-rises and Diamond Head in the background."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "image:chipotle/page_4/001.jpg",
+  "brand": "chipotle",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1107,
+  "output_tokens": 353,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [
+    "Burrito Bowl"
+  ],
+  "description": "A gloved worker in an apron spoons guacamole onto a bowl filled with salsa, sour cream, and other toppings, with serving trays in the background."
+}

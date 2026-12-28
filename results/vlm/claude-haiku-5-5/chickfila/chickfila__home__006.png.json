@@ -1,0 +1,13 @@
+{
+  "id": "image:chickfila/home/006.png",
+  "brand": "chickfila",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1320,
+  "output_tokens": 188,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [
+    "Chick-fil-A® Chicken Sandwich"
+  ],
+  "description": "Two hands hold up fried chicken sandwiches with pickles on toasted buns, over a red-and-white Chick-fil-A bag."
+}

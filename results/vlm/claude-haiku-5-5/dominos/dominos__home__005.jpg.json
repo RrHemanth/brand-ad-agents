@@ -1,0 +1,11 @@
+{
+  "id": "image:dominos/home/005.jpg",
+  "brand": "dominos",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1352,
+  "output_tokens": 448,
+  "category": "other",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Exterior of a Domino's restaurant at dusk, showing the illuminated Domino's signage, red awnings, and a pick-up window sign."
+}

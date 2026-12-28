@@ -1,0 +1,11 @@
+{
+  "id": "image:lego/page_2/018.webp",
+  "brand": "lego",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1034,
+  "output_tokens": 298,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "LEGO model of the Tramp and Lady dogs from Disney's Lady and the Tramp sharing spaghetti at a checkered-tablecloth table, on a cutout background."
+}

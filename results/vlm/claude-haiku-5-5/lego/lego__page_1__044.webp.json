@@ -1,0 +1,11 @@
+{
+  "id": "image:lego/page_1/044.webp",
+  "brand": "lego",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1049,
+  "output_tokens": 322,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A smiling man with gray hair sits at a round table in a cozy room, working on a large brown LEGO model with orange dragon wings."
+}

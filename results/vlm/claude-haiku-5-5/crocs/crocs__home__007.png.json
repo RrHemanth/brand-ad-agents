@@ -1,0 +1,11 @@
+{
+  "id": "image:crocs/home/007.png",
+  "brand": "crocs",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1440,
+  "output_tokens": 395,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Two white Crocs clogs decorated with food-themed Jibbitz charms, worn by a person with orange ribbed socks, against a light background."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "image:dyson/home/025.webp",
+  "brand": "dyson",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1355,
+  "output_tokens": 699,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [
+    "Dyson V9 Motorbar™ vacuum"
+  ],
+  "description": "A worker in a high-visibility vest examines a cordless Dyson vacuum at a workbench lined with tools on a pegboard, with a Dyson purifier box in the foreground."
+}

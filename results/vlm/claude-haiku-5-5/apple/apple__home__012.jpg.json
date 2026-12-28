@@ -1,0 +1,11 @@
+{
+  "id": "image:apple/home/012.jpg",
+  "brand": "apple",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1169,
+  "output_tokens": 160,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A silver Apple Card titanium credit card floating at an angle on a light gray background, with a cardholder name and chip visible."
+}

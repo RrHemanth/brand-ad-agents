@@ -1,0 +1,11 @@
+{
+  "id": "image:ikea/page_2/036.jpg",
+  "brand": "ikea",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1037,
+  "output_tokens": 147,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Close-up of orange and white striped duvet cover and pillowcases on a bed."
+}

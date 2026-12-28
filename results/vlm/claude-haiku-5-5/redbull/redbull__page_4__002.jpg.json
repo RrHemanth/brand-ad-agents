@@ -1,0 +1,11 @@
+{
+  "id": "image:redbull/page_4/002.jpg",
+  "brand": "redbull",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1342,
+  "output_tokens": 164,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A rider performs a jump off a red sandstone cliff while a large crowd watches from the hillside below in a desert canyon."
+}

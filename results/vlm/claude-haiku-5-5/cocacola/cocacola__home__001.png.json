@@ -1,0 +1,11 @@
+{
+  "id": "image:cocacola/home/001.png",
+  "brand": "cocacola",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1155,
+  "output_tokens": 566,
+  "category": "other",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A red and white Coca-Cola holiday truck with gift-wrap graphics on its trailer, against a plain red background with open space on the left."
+}

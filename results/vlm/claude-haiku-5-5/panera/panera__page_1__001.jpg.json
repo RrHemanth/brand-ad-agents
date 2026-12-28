@@ -1,0 +1,11 @@
+{
+  "id": "image:panera/page_1/001.jpg",
+  "brand": "panera",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1188,
+  "output_tokens": 403,
+  "category": "other",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "Olive-green background with faint decorative illustrations of baguettes, a bagel, a muffin, and an apple, with no products or text."
+}

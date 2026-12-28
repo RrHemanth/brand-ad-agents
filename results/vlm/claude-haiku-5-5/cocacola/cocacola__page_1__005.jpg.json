@@ -1,0 +1,11 @@
+{
+  "id": "image:cocacola/page_1/005.jpg",
+  "brand": "cocacola",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 912,
+  "output_tokens": 154,
+  "category": "logo",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "The Smartwater logo in blue text with a small \"Glaceau\" wordmark above it on a white background."
+}

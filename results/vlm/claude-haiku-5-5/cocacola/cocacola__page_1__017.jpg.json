@@ -1,0 +1,11 @@
+{
+  "id": "image:cocacola/page_1/017.jpg",
+  "brand": "cocacola",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 912,
+  "output_tokens": 234,
+  "category": "logo",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "The Gold Peak \"Real Brewed Tea\" logo in gold lettering on a white background."
+}

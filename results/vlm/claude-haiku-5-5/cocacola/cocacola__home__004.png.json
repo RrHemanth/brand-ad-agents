@@ -1,0 +1,14 @@
+{
+  "id": "image:cocacola/home/004.png",
+  "brand": "cocacola",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1379,
+  "output_tokens": 600,
+  "category": "product",
+  "usable_in_video": false,
+  "products_shown": [
+    "Sprite",
+    "Coca-Cola"
+  ],
+  "description": "Five bottles (Fanta, Coca-Cola Zero Sugar, Coca-Cola, Diet Coke, Sprite) on a snowy wooden deck in a winter park, with the headline \"A full year of favorites could be yours.\""
+}

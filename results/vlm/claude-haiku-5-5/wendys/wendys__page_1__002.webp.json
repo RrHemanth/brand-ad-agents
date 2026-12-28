@@ -1,0 +1,11 @@
+{
+  "id": "image:wendys/page_1/002.webp",
+  "brand": "wendys",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1273,
+  "output_tokens": 173,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Two Wendy's cups of cookie-crumble and strawberry-swirl frozen dessert topped with whipped cream and red sauce on a red background."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "image:cocacola/page_1/012.jpg",
+  "brand": "cocacola",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 912,
+  "output_tokens": 152,
+  "category": "logo",
+  "usable_in_video": false,
+  "products_shown": [
+    "Simply"
+  ],
+  "description": "Green script \"Simply\" wordmark with a registered trademark symbol on a white background."
+}

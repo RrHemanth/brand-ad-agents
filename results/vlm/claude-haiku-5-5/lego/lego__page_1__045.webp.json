@@ -1,0 +1,11 @@
+{
+  "id": "image:lego/page_1/045.webp",
+  "brand": "lego",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1049,
+  "output_tokens": 269,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A girl in a blue beanie and purple sweater with braids smiles at a LEGO Minecraft iron golem figure on a pink block against a teal background."
+}

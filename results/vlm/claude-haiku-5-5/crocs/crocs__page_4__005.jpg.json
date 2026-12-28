@@ -1,0 +1,13 @@
+{
+  "id": "image:crocs/page_4/005.jpg",
+  "brand": "crocs",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1608,
+  "output_tokens": 686,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [
+    "Classic Café Slipper"
+  ],
+  "description": "A person sits on a pink textured ottoman wearing brown fur-lined Crocs slippers with charms and pearls, paired with blue-and-beige socks, beside a blue curtain on a wood floor."
+}

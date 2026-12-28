@@ -1,0 +1,11 @@
+{
+  "id": "image:crocs/page_1/003.jpg",
+  "brand": "crocs",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1608,
+  "output_tokens": 409,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A pair of green camouflage-print clogs with white soles and charms attached, displayed on a dark grey angular backdrop."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "image:apple/page_4/043.jpg",
+  "brand": "apple",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1589,
+  "output_tokens": 164,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A white compact travel charger with folding plug prongs and a retractable USB-C cable wrapped around its body, shown on a plain white background."
+}

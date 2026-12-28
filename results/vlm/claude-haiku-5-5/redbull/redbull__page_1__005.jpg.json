@@ -1,0 +1,11 @@
+{
+  "id": "image:redbull/page_1/005.jpg",
+  "brand": "redbull",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1342,
+  "output_tokens": 162,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A triathlete in a teal racing kit and Red Bull visor rides a white road bike along a tree-lined park road."
+}

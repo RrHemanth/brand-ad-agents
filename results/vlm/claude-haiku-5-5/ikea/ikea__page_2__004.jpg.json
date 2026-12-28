@@ -1,0 +1,11 @@
+{
+  "id": "image:ikea/page_2/004.jpg",
+  "brand": "ikea",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 933,
+  "output_tokens": 469,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Styled shelf scene with stacked books, orange books, a cream donut-shaped vase, a red figurine, a blue ribbed planter with a succulent, and a green vase beside a framed print."
+}

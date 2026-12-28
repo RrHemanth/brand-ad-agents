@@ -1,0 +1,11 @@
+{
+  "id": "image:chickfila/page_3/010.png",
+  "brand": "chickfila",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1185,
+  "output_tokens": 527,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A grilled chicken sandwich with lettuce and tomato on a seeded bun, resting on a white napkin against a transparent background."
+}

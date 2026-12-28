@@ -1,0 +1,11 @@
+{
+  "id": "image:lego/page_1/026.webp",
+  "brand": "lego",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1019,
+  "output_tokens": 241,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A LEGO flower bouquet arrangement in a white vase, with red, orange, yellow, and purple blooms and green leaves on a plain background."
+}

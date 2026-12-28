@@ -1,0 +1,11 @@
+{
+  "id": "image:redbull/page_3/001.jpg",
+  "brand": "redbull",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1426,
+  "output_tokens": 155,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A surfer crouches low on a surfboard inside a hollow, turquoise barrel wave."
+}

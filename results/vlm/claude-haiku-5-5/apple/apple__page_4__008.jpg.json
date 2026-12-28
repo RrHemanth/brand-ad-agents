@@ -1,0 +1,11 @@
+{
+  "id": "image:apple/page_4/008.jpg",
+  "brand": "apple",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1589,
+  "output_tokens": 258,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Silver over-ear headphones with a white headband, shown separated on a plain white background, one earcup front-facing and the other turned sideways."
+}

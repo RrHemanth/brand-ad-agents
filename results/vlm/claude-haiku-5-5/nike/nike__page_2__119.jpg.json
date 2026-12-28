@@ -1,0 +1,11 @@
+{
+  "id": "image:nike/page_2/119.jpg",
+  "brand": "nike",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1640,
+  "output_tokens": 287,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A model wearing a burgundy oversized Nike hoodie with a small white Swoosh, wraparound sport sunglasses, and white earphones against a plain light background."
+}

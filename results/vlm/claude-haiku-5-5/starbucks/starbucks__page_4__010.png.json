@@ -1,0 +1,11 @@
+{
+  "id": "image:starbucks/page_4/010.png",
+  "brand": "starbucks",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1378,
+  "output_tokens": 340,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Iced coffee and a hot coffee cup in a cardboard carrier, a breakfast egg and cheese sandwich in a wrapper, and a green phone on a wooden table."
+}

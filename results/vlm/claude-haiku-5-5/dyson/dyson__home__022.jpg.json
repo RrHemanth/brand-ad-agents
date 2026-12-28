@@ -1,0 +1,13 @@
+{
+  "id": "image:dyson/home/022.jpg",
+  "brand": "dyson",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1450,
+  "output_tokens": 325,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [
+    "Dyson Purifier Big + Quiet Formaldehyde BP04 (Prussian Blue/Gold)"
+  ],
+  "description": "A Dyson air purifier with a blue top bowl and a gold perforated mesh body, shown isolated on a white background."
+}

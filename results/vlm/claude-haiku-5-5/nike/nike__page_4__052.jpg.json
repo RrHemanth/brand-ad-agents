@@ -1,0 +1,11 @@
+{
+  "id": "image:nike/page_4/052.jpg",
+  "brand": "nike",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1640,
+  "output_tokens": 168,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A woman in a teal short-sleeve Nike top and black Pro shorts holds a barbell across her shoulders against a plain light background."
+}

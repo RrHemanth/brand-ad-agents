@@ -1,0 +1,11 @@
+{
+  "id": "image:dominos/page_3/004.jpg",
+  "brand": "dominos",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1184,
+  "output_tokens": 323,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A hand lifts a slice from a jalapeño pizza on a table with other pizzas, bread bites, and a cup of parmesan."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "image:starbucks/home/004.jpg",
+  "brand": "starbucks",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1266,
+  "output_tokens": 612,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [
+    "Snowman Cookie",
+    "Cranberry Bliss Bar®",
+    "Sugar Plum Cheese Danish"
+  ],
+  "description": "Close-up on a red background of a snowman-shaped sugar cookie on a metal tray beside a cranberry bliss bar, with a cheese danish topped with red fruit filling on a scalloped paper doily in the foreground."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "image:chipotle/home/004.png",
+  "brand": "chipotle",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1313,
+  "output_tokens": 376,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [
+    "Burrito",
+    "Burrito Bowl"
+  ],
+  "description": "Cut-out photo of a burrito wrapped in foil, a taco, a bowl of salad with chicken and beans, and a small cup of seasoned meat on a white background."
+}

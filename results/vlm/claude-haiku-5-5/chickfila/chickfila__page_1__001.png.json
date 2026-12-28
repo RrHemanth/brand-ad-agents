@@ -1,0 +1,11 @@
+{
+  "id": "image:chickfila/page_1/001.png",
+  "brand": "chickfila",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1533,
+  "output_tokens": 661,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Four Chick-fil-A drinks in a row on a black background with red ribbon: two iced coffee drinks with cream swirls, and two pink milkshakes, one topped with whipped cream and a cherry."
+}

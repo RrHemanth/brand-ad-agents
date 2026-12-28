@@ -1,0 +1,11 @@
+{
+  "id": "image:chickfila/home/005.jpg",
+  "brand": "chickfila",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1266,
+  "output_tokens": 177,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A cup of creamy soup or dip topped with tortilla strips in a Chick-fil-A branded cup, set on a wooden slice with small festive decorative trees."
+}

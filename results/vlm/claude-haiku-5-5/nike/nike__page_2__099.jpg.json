@@ -1,0 +1,11 @@
+{
+  "id": "image:nike/page_2/099.jpg",
+  "brand": "nike",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1640,
+  "output_tokens": 166,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A woman with her hair in a ponytail, arms raised behind her head, wearing a black racerback sports bra with a cutout back."
+}

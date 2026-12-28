@@ -1,0 +1,11 @@
+{
+  "id": "image:ikea/home/027.jpg",
+  "brand": "ikea",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1037,
+  "output_tokens": 319,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Open kitchen sink cupboard with wire pull-out racks holding cleaning bottles, a sponge, towels, and a brush, under a light wood cabinet."
+}

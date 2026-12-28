@@ -1,0 +1,13 @@
+{
+  "id": "image:apple/page_1/002.jpg",
+  "brand": "apple",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1589,
+  "output_tokens": 162,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [
+    "iPhone"
+  ],
+  "description": "Front and back of a blue iPhone with dual rear cameras and an Apple logo, shown on a plain white background."
+}

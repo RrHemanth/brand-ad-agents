@@ -1,0 +1,13 @@
+{
+  "id": "image:cocacola/page_1/003.jpg",
+  "brand": "cocacola",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 912,
+  "output_tokens": 143,
+  "category": "logo",
+  "usable_in_video": false,
+  "products_shown": [
+    "Sprite"
+  ],
+  "description": "Green Sprite wordmark logo on a white background."
+}

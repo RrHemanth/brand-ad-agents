@@ -1,0 +1,13 @@
+{
+  "id": "image:ikea/page_3/024.jpg",
+  "brand": "ikea",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1037,
+  "output_tokens": 257,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [
+    "BILLY"
+  ],
+  "description": "A tall white bookcase with glass doors on a plain light background, shown alone as a product photo."
+}

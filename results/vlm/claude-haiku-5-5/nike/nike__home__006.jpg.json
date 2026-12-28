@@ -1,0 +1,11 @@
+{
+  "id": "image:nike/home/006.jpg",
+  "brand": "nike",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1192,
+  "output_tokens": 258,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A person in red Nike training shoes and a white sock lifts a black dumbbell in a dark gym."
+}

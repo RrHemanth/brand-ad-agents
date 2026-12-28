@@ -1,0 +1,11 @@
+{
+  "id": "image:ikea/home/010.jpg",
+  "brand": "ikea",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1112,
+  "output_tokens": 473,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A sage-green kitchen with a dark tiled backsplash, stainless steel dishwasher and hood, and a striped rug in a styled room setting."
+}

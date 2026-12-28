@@ -1,0 +1,11 @@
+{
+  "id": "image:redbull/page_3/012.jpg",
+  "brand": "redbull",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1370,
+  "output_tokens": 174,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A smiling athlete draped in an American flag is lifted on shoulders by men in masks, holding a surfboard aloft and pointing skyward by the water."
+}

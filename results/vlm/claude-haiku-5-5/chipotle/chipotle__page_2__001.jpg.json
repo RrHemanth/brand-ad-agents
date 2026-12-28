@@ -1,0 +1,11 @@
+{
+  "id": "image:chipotle/page_2/001.jpg",
+  "brand": "chipotle",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1247,
+  "output_tokens": 414,
+  "category": "other",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "A phone displaying the Chipotle Rewards app screen, surrounded by tortilla chips and a bowl of guacamole on a light background with faded \"Chipotle Rewards\" text."
+}

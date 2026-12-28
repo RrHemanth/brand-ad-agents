@@ -1,0 +1,11 @@
+{
+  "id": "image:ikea/home/067.jpg",
+  "brand": "ikea",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1082,
+  "output_tokens": 530,
+  "category": "other",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A styled corner of a room with wall shelves holding mugs, bowls, and tea items, a dark kettle and a glowing round lamp on a wooden surface."
+}

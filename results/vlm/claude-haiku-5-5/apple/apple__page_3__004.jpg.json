@@ -1,0 +1,11 @@
+{
+  "id": "image:apple/page_3/004.jpg",
+  "brand": "apple",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1589,
+  "output_tokens": 449,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A slim silver and black wall-mounted video doorbell camera with a wide-angle lens and an oval button, shown against a plain white background."
+}

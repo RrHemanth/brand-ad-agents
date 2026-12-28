@@ -1,0 +1,11 @@
+{
+  "id": "image:redbull/page_1/009.jpg",
+  "brand": "redbull",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1342,
+  "output_tokens": 170,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A rider in black gear performs a wheelie on a yellow bike along a waterfront promenade with the Golden Gate Bridge in the background."
+}

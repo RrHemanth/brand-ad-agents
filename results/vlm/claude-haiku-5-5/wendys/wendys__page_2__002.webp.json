@@ -1,0 +1,13 @@
+{
+  "id": "image:wendys/page_2/002.webp",
+  "brand": "wendys",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1489,
+  "output_tokens": 233,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [
+    "Wendy's Kids' Meal®"
+  ],
+  "description": "A four-panel grid of Wendy's kids' meal options on colored backgrounds, showing chicken nuggets with apple slices and Honest Kids juice, chicken strips with fries and a drink, a hamburger with fries and a drink, and a hamburger with apple slices and a bottled water."
+}

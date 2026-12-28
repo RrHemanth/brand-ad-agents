@@ -1,0 +1,11 @@
+{
+  "id": "image:dominos/home/008.jpg",
+  "brand": "dominos",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 941,
+  "output_tokens": 164,
+  "category": "logo",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "St. Jude Children's Research Hospital logo with a red silhouette of a child and the tagline \"Finding cures. Saving children.\""
+}

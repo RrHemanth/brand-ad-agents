@@ -1,0 +1,11 @@
+{
+  "id": "image:apple/page_4/018.jpg",
+  "brand": "apple",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1589,
+  "output_tokens": 163,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A man with curly hair in a tan coat walks along a sunlit street while wearing dark over-ear Beats headphones."
+}

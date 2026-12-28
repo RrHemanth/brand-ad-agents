@@ -1,0 +1,11 @@
+{
+  "id": "image:chipotle/home/001.png",
+  "brand": "chipotle",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1313,
+  "output_tokens": 189,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A spread of Chipotle ingredients in black containers and red cups, including chicken, rice, beans, lettuce, cheese, salsa, guacamole, tortillas, chips, and plastic forks."
+}

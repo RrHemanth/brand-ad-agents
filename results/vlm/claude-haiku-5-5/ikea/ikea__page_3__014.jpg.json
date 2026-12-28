@@ -1,0 +1,13 @@
+{
+  "id": "image:ikea/page_3/014.jpg",
+  "brand": "ikea",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1037,
+  "output_tokens": 151,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [
+    "TROFAST"
+  ],
+  "description": "White TROFAST storage frame with three white and pink bins on a plain white background."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "image:nike/page_2/028.jpg",
+  "brand": "nike",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1640,
+  "output_tokens": 241,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A woman wearing an oversized black hooded puffer jacket and over-ear headphones poses against a plain light gray background."
+}

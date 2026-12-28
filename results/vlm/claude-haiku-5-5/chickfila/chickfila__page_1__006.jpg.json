@@ -1,0 +1,11 @@
+{
+  "id": "image:chickfila/page_1/006.jpg",
+  "brand": "chickfila",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1309,
+  "output_tokens": 463,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Four Chick-fil-A branded cups of iced coffee drinks and milkshakes, including one strawberry-style shake topped with whipped cream and a cherry, set against a bokeh background with red ribbon."
+}

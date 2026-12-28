@@ -1,0 +1,11 @@
+{
+  "id": "image:apple/page_4/015.jpg",
+  "brand": "apple",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1589,
+  "output_tokens": 155,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Two views of a cream-colored over-ear Beats headphone on a white background, showing the front and side profiles."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "image:redbull/page_1/055.webp",
+  "brand": "redbull",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1118,
+  "output_tokens": 554,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [
+    "Red Bull Energy Drink"
+  ],
+  "description": "A single blue Red Bull Sea Blue Edition Juneberry energy drink can against a transparent background."
+}

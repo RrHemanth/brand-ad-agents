@@ -1,0 +1,11 @@
+{
+  "id": "image:chipotle/page_3/002.jpg",
+  "brand": "chipotle",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1359,
+  "output_tokens": 393,
+  "category": "other",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "A tilted phone mockup displays the Chipotle Rewards app splash screen with a green zigzag pattern, set against a faded \"CHIPOTLE REWARDS\" background with a blank white panel."
+}

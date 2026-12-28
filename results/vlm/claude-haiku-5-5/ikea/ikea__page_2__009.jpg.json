@@ -1,0 +1,11 @@
+{
+  "id": "image:ikea/page_2/009.jpg",
+  "brand": "ikea",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 933,
+  "output_tokens": 175,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Flat-lay of a set of taupe non-stick pots and pans with olive-green handles, surrounded by mushrooms, onions, and a red onion on a pink background."
+}

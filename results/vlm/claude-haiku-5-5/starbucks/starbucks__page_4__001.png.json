@@ -1,0 +1,11 @@
+{
+  "id": "image:starbucks/page_4/001.png",
+  "brand": "starbucks",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1434,
+  "output_tokens": 165,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A hand holds a clear cup of iced coffee with a Starbucks logo while milk is poured over the ice from a pitcher."
+}

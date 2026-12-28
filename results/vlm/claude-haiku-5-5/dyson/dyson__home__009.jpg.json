@@ -1,0 +1,11 @@
+{
+  "id": "image:dyson/home/009.jpg",
+  "brand": "dyson",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1198,
+  "output_tokens": 524,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A woman in a gold satin dress poses against a dark brown backdrop, holding a copper-colored hair styling tool over her shoulder."
+}

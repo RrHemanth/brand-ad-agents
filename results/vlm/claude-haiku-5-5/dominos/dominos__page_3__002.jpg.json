@@ -1,0 +1,11 @@
+{
+  "id": "image:dominos/page_3/002.jpg",
+  "brand": "dominos",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1156,
+  "output_tokens": 402,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Two loaded Domino's pizzas in branded boxes on a table, with stacked plates and promo cards nearby."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "image:cocacola/page_1/001.jpg",
+  "brand": "cocacola",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 912,
+  "output_tokens": 372,
+  "category": "logo",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "The red Coca-Cola script wordmark on a white background."
+}

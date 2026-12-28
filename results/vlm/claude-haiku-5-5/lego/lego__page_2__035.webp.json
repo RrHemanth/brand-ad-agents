@@ -1,0 +1,11 @@
+{
+  "id": "image:lego/page_2/035.webp",
+  "brand": "lego",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1049,
+  "output_tokens": 386,
+  "category": "product",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "LEGO Harry Potter Hogwarts Express set box and the built red steam train model with platform scene, on a transparent background with web UI bars."
+}

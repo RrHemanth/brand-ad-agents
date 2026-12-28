@@ -1,0 +1,11 @@
+{
+  "id": "image:wendys/home/031.webp",
+  "brand": "wendys",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1354,
+  "output_tokens": 269,
+  "category": "other",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "A phone screenshot of the Wendy's app showing nutrition and allergen details for the 10 PC. Chicken Nuggets entree, over a blurred restaurant background."
+}

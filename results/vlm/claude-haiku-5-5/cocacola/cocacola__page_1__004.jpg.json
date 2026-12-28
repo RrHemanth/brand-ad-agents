@@ -1,0 +1,11 @@
+{
+  "id": "image:cocacola/page_1/004.jpg",
+  "brand": "cocacola",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 912,
+  "output_tokens": 149,
+  "category": "logo",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "White FANTA wordmark on a blue angular background, with a registered trademark symbol."
+}

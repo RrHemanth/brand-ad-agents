@@ -1,0 +1,13 @@
+{
+  "id": "image:cocacola/home/006.png",
+  "brand": "cocacola",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1463,
+  "output_tokens": 174,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [
+    "Coca-Cola"
+  ],
+  "description": "A woman in a red shirt drinks from a Coca-Cola glass bottle while cheering fans with confetti stand behind her."
+}

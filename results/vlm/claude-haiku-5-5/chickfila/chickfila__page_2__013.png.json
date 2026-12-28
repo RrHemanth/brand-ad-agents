@@ -1,0 +1,11 @@
+{
+  "id": "image:chickfila/page_2/013.png",
+  "brand": "chickfila",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1185,
+  "output_tokens": 173,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A close-up of a breakfast sandwich with a sausage patty, folded egg, and melted cheese on a toasted English muffin, resting on white paper."
+}

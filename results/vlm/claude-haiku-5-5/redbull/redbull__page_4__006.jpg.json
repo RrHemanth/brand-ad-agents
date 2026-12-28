@@ -1,0 +1,11 @@
+{
+  "id": "image:redbull/page_4/006.jpg",
+  "brand": "redbull",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1342,
+  "output_tokens": 390,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Three riders stand on a podium at the Red Bull Rampage event, holding trophies while a crowd watches from below."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "image:dominos/home/004.jpg",
+  "brand": "dominos",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1240,
+  "output_tokens": 191,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Close-up of several pizzas, a plate of garlic-parmesan bites, and a bowl of pull-apart bread bites with dipping sauce, with a hand lifting a jalapeño pizza slice."
+}

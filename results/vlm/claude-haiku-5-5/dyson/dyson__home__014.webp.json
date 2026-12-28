@@ -1,0 +1,11 @@
+{
+  "id": "image:dyson/home/014.webp",
+  "brand": "dyson",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1702,
+  "output_tokens": 783,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Close-up of a black and teal cylindrical air purifier tower with a glowing teal ring top and a small AQ display on the front, against a plain light background."
+}

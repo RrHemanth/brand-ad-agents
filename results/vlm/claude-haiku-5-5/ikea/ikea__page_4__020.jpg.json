@@ -1,0 +1,11 @@
+{
+  "id": "image:ikea/page_4/020.jpg",
+  "brand": "ikea",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1037,
+  "output_tokens": 162,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Flower-shaped sponges with green scouring pads and pink, white, and yellow foam layers, stacked on a plain light background."
+}

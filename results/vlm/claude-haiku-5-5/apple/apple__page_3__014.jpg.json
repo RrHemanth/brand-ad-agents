@@ -1,0 +1,11 @@
+{
+  "id": "image:apple/page_3/014.jpg",
+  "brand": "apple",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1589,
+  "output_tokens": 231,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A silver and black wall-mounted outdoor security camera with a floodlight, shown on a plain white background."
+}

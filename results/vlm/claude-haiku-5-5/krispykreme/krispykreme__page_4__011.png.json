@@ -1,0 +1,13 @@
+{
+  "id": "image:krispykreme/page_4/011.png",
+  "brand": "krispykreme",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1309,
+  "output_tokens": 777,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [
+    "ORIGINAL GLAZED DOUGHNUT"
+  ],
+  "description": "Two open Krispy Kreme doughnut boxes on a white background, filled with glazed, chocolate, sprinkle, and pink-frosted doughnuts, with green \"1400 POINTS\" and \"1700 POINTS\" badges."
+}

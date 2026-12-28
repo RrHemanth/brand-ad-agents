@@ -1,0 +1,11 @@
+{
+  "id": "image:dyson/home/019.webp",
+  "brand": "dyson",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1534,
+  "output_tokens": 429,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A woman in grey leggings and a white top, barefoot, vacuums a light grey carpet with a cordless stick vacuum in a bright living room."
+}

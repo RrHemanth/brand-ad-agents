@@ -1,0 +1,11 @@
+{
+  "id": "image:apple/page_4/040.jpg",
+  "brand": "apple",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1589,
+  "output_tokens": 345,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A black braided USB-C to USB-C cable with CalDigit 240W and Thunderbolt 5 markings, shown on a white background."
+}

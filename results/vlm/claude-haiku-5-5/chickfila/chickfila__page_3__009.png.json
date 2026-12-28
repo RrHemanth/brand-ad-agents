@@ -1,0 +1,13 @@
+{
+  "id": "image:chickfila/page_3/009.png",
+  "brand": "chickfila",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1185,
+  "output_tokens": 176,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [
+    "Chick-fil-A Chick-n-Strips®"
+  ],
+  "description": "Two breaded fried chicken strips resting on white paper atop a black plate, shown against a transparent background."
+}

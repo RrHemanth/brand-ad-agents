@@ -1,0 +1,11 @@
+{
+  "id": "image:ikea/home/005.jpg",
+  "brand": "ikea",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1112,
+  "output_tokens": 308,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A styled dining room corner with a white glass-door display cabinet holding dishes and glassware, a round table with rattan chairs, and a woven rug."
+}

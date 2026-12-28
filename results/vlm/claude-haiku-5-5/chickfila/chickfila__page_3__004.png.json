@@ -1,0 +1,13 @@
+{
+  "id": "image:chickfila/page_3/004.png",
+  "brand": "chickfila",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1185,
+  "output_tokens": 176,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [
+    "Chick-fil-A® Chicken Sandwich"
+  ],
+  "description": "A fried chicken sandwich with pickles on a toasted bun, sitting on white paper against a green background."
+}

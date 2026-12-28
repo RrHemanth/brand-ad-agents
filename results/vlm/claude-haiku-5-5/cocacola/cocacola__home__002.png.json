@@ -1,0 +1,13 @@
+{
+  "id": "image:cocacola/home/002.png",
+  "brand": "cocacola",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1155,
+  "output_tokens": 387,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [
+    "Simply"
+  ],
+  "description": "Three Simply juice bottles (Cranberry Cocktail, Apple, Orange) with holiday decorations on a green background with a red ribbon."
+}

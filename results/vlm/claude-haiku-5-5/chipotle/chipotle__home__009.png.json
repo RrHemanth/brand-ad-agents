@@ -1,0 +1,11 @@
+{
+  "id": "image:chipotle/home/009.png",
+  "brand": "chipotle",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1259,
+  "output_tokens": 155,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A bowl of guacamole with tortilla chips arranged on a white plate, on a transparent background."
+}

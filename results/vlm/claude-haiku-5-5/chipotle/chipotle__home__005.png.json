@@ -1,0 +1,13 @@
+{
+  "id": "image:chipotle/home/005.png",
+  "brand": "chipotle",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1259,
+  "output_tokens": 277,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [
+    "Quesadilla"
+  ],
+  "description": "Overhead view of a quesadilla kit in a compartmentalized tray with pico de gallo, sour cream, and guacamole beside grilled quesadilla wedges."
+}

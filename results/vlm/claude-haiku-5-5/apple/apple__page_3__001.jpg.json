@@ -1,0 +1,11 @@
+{
+  "id": "image:apple/page_3/001.jpg",
+  "brand": "apple",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1589,
+  "output_tokens": 460,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A white indoor security camera with a black lens on a round base, shown against a plain white background."
+}

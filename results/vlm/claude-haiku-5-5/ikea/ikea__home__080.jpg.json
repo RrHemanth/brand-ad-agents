@@ -1,0 +1,11 @@
+{
+  "id": "image:ikea/home/080.jpg",
+  "brand": "ikea",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1298,
+  "output_tokens": 315,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A light oak-finish three-drawer dresser in a bright room, with the bottom drawer pulled open to show folded clothes."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "image:ikea/home/074.jpg",
+  "brand": "ikea",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1296,
+  "output_tokens": 389,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A woman and a man carry a white cube-style shelf unit with two drawers across a city street crosswalk."
+}

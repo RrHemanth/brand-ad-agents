@@ -1,0 +1,11 @@
+{
+  "id": "image:ikea/home/028.jpg",
+  "brand": "ikea",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1037,
+  "output_tokens": 240,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A stacked group of woven baskets and storage containers in natural and patterned rattan-style materials against a textured brown wall."
+}

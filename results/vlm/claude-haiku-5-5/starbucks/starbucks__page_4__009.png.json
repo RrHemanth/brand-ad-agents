@@ -1,0 +1,11 @@
+{
+  "id": "image:starbucks/page_4/009.png",
+  "brand": "starbucks",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 962,
+  "output_tokens": 143,
+  "category": "other",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "A black-and-white QR code on a white rounded background, with no products visible."
+}

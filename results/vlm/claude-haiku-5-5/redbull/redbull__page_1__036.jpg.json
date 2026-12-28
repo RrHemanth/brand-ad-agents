@@ -1,0 +1,11 @@
+{
+  "id": "image:redbull/page_1/036.jpg",
+  "brand": "redbull",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1342,
+  "output_tokens": 164,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A group of people posing together in a brick-walled venue with speakers, DJ equipment, and Red Bull branding in the background."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "image:cocacola/page_1/010.jpg",
+  "brand": "cocacola",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 912,
+  "output_tokens": 166,
+  "category": "logo",
+  "usable_in_video": false,
+  "products_shown": [
+    "vitaminwater"
+  ],
+  "description": "Black vitaminwater logo with the Glacéau branding above the word and a registered trademark symbol, on a white background."
+}

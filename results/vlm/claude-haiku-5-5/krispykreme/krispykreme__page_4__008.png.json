@@ -1,0 +1,13 @@
+{
+  "id": "image:krispykreme/page_4/008.png",
+  "brand": "krispykreme",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1309,
+  "output_tokens": 433,
+  "category": "food_drink",
+  "usable_in_video": false,
+  "products_shown": [
+    "ORIGINAL GLAZED DOUGHNUT"
+  ],
+  "description": "Krispy Kreme doughnut dots, iced coffee, hot coffee, and several doughnuts on a white surface, with green \"350/250/150 POINTS\" badges overlaid."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "image:wendys/page_2/005.webp",
+  "brand": "wendys",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1273,
+  "output_tokens": 189,
+  "category": "text_graphic",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "Cartoon blue cloud superhero with a cape and a \"B\" emblem flexing, beside a \"SUPER BRIGHT! BLUE\" title and a blue crayon graphic on a black background."
+}

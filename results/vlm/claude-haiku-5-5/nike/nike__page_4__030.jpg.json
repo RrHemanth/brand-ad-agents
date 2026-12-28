@@ -1,0 +1,11 @@
+{
+  "id": "image:nike/page_4/030.jpg",
+  "brand": "nike",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1640,
+  "output_tokens": 335,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A person in beige sweats and cream sneakers carries a dark green Nike tote bag by its straps against a plain light background."
+}

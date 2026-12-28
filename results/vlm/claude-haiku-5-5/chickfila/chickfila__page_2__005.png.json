@@ -1,0 +1,11 @@
+{
+  "id": "image:chickfila/page_2/005.png",
+  "brand": "chickfila",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1185,
+  "output_tokens": 167,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A grilled chicken breakfast sandwich with egg, melted cheese, and an English muffin, on a piece of wrapping paper."
+}

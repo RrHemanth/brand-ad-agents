@@ -1,0 +1,11 @@
+{
+  "id": "image:krispykreme/home/008.png",
+  "brand": "krispykreme",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1316,
+  "output_tokens": 183,
+  "category": "product",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "Two Krispy Kreme gift cards, a green-and-white $5 Bonus eGift card and a red \"Happy Holidays!\" card, resting on a snowy mound against a blue sky."
+}

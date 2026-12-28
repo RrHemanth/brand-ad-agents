@@ -1,0 +1,11 @@
+{
+  "id": "image:redbull/page_3/014.jpg",
+  "brand": "redbull",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1342,
+  "output_tokens": 167,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A surfer rides inside the hollow barrel of a large blue wave at sunrise or sunset, with clouds and spray in the background."
+}

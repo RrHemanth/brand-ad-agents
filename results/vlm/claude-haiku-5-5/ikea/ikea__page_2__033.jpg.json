@@ -1,0 +1,11 @@
+{
+  "id": "image:ikea/page_2/033.jpg",
+  "brand": "ikea",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1037,
+  "output_tokens": 152,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A grey upholstered padded accessory with a black metal wire hanger frame, shown against a white background."
+}

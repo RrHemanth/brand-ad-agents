@@ -1,0 +1,11 @@
+{
+  "id": "image:chickfila/page_2/016.png",
+  "brand": "chickfila",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1185,
+  "output_tokens": 163,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A glass cup of fresh fruit with strawberries, blueberries, orange segments, and apple chunks on a napkin."
+}

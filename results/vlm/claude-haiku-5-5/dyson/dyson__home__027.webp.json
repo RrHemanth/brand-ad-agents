@@ -1,0 +1,11 @@
+{
+  "id": "image:dyson/home/027.webp",
+  "brand": "dyson",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1355,
+  "output_tokens": 559,
+  "category": "text_graphic",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "Dark promotional banner with Affirm and Afterpay logos in the center, flanked by cropped close-ups of a gold Dyson product on the left and a hair dryer with a clear back on the right."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "image:nike/page_3/070.jpg",
+  "brand": "nike",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1640,
+  "output_tokens": 253,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A woman in a purple ribbed Nike racing singlet and matching shorts crouches with her hands clasped, looking off to the side against a light background."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "image:krispykreme/home/009.jpg",
+  "brand": "krispykreme",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1428,
+  "output_tokens": 198,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [
+    "ORIGINAL GLAZED DOUGHNUT"
+  ],
+  "description": "A box of Krispy Kreme Rudolph-themed holiday doughnuts with festive frosting, sprinkles, and decorations on a snowy backdrop."
+}

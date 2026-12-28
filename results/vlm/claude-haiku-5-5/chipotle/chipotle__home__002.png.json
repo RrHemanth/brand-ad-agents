@@ -1,0 +1,13 @@
+{
+  "id": "image:chipotle/home/002.png",
+  "brand": "chipotle",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1359,
+  "output_tokens": 281,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [
+    "Burrito"
+  ],
+  "description": "A foil-wrapped burrito partly unwrapped to show rice, beans, chicken, and peppers against a green background."
+}

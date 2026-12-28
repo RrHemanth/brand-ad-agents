@@ -1,0 +1,11 @@
+{
+  "id": "image:apple/page_3/022.jpg",
+  "brand": "apple",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1589,
+  "output_tokens": 174,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A white smart home thermostat wiring interface module with R, G, Y, W terminal buttons and colored wires, alongside a flat oval cover plate, on a white background."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "image:starbucks/page_4/008.png",
+  "brand": "starbucks",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1350,
+  "output_tokens": 170,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A young man in a cream jacket with a brown collar sips from a plastic Starbucks cup while seated in a wooden-paneled cafe."
+}

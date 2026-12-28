@@ -1,0 +1,11 @@
+{
+  "id": "image:chipotle/page_2/008.png",
+  "brand": "chipotle",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1169,
+  "output_tokens": 279,
+  "category": "logo",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "A gold-and-red rewards badge icon showing a chip bag, a chip, and a salsa cup with a chili logo, labeled \"50 PTS\"."
+}

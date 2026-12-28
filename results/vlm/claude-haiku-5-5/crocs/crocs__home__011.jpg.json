@@ -1,0 +1,11 @@
+{
+  "id": "image:crocs/home/011.jpg",
+  "brand": "crocs",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1280,
+  "output_tokens": 161,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A black Crocs cosmetic pouch decorated with colorful Jibbitz charms, shown on a plain light gray background."
+}

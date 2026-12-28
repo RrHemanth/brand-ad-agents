@@ -1,0 +1,11 @@
+{
+  "id": "image:nike/page_1/066.jpg",
+  "brand": "nike",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1640,
+  "output_tokens": 157,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Two pairs of cream and beige Nike crew socks with embroidered Nike script logos, shown on a light background."
+}

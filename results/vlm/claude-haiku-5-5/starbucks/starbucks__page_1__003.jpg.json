@@ -1,0 +1,11 @@
+{
+  "id": "image:starbucks/page_1/003.jpg",
+  "brand": "starbucks",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1490,
+  "output_tokens": 169,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A glass mug of hot chocolate-style drink topped with whipped cream, cookie crumbs, and white sprinkles on a beige background."
+}

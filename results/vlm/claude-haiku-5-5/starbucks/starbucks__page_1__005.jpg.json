@@ -1,0 +1,11 @@
+{
+  "id": "image:starbucks/page_1/005.jpg",
+  "brand": "starbucks",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1490,
+  "output_tokens": 158,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "An iced brown drink in a tall glass topped with white foam and chocolate shavings with white sprinkles."
+}

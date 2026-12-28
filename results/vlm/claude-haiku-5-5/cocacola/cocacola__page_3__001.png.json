@@ -1,0 +1,14 @@
+{
+  "id": "image:cocacola/page_3/001.png",
+  "brand": "cocacola",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1239,
+  "output_tokens": 538,
+  "category": "text_graphic",
+  "usable_in_video": false,
+  "products_shown": [
+    "Sprite",
+    "Coca-Cola"
+  ],
+  "description": "Winter park scene with Fanta, Coca-Cola, Diet Coke, and Sprite bottles on a snowy wooden table, with large overlaid text reading \"A full year of favorites could be yours.\""
+}

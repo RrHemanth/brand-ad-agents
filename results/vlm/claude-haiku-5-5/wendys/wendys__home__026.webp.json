@@ -1,0 +1,11 @@
+{
+  "id": "image:wendys/home/026.webp",
+  "brand": "wendys",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1262,
+  "output_tokens": 329,
+  "category": "text_graphic",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "Promotional art for the \"WendyQuest: Legend of the Four Corner Stones\" game, showing a red-haired cartoon character over a forest scene with large title text, beside a blank navy panel."
+}

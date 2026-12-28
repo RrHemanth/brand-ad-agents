@@ -1,0 +1,13 @@
+{
+  "id": "image:redbull/page_1/048.webp",
+  "brand": "redbull",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1118,
+  "output_tokens": 555,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [
+    "Red Bull Sugarfree"
+  ],
+  "description": "A 250 ml blue Red Bull Sea Blue Edition Sugarfree Juneberry energy drink can against a transparent background."
+}

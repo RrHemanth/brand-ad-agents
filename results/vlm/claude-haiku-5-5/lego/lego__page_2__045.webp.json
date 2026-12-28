@@ -1,0 +1,11 @@
+{
+  "id": "image:lego/page_2/045.webp",
+  "brand": "lego",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1049,
+  "output_tokens": 256,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Several small LEGO animal builds (a cat, bunny, cow, flamingo, chick, and others) displayed on a wooden shelf in a styled room."
+}

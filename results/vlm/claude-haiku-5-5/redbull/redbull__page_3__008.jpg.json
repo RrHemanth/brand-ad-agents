@@ -1,0 +1,11 @@
+{
+  "id": "image:redbull/page_3/008.jpg",
+  "brand": "redbull",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1342,
+  "output_tokens": 245,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A laughing woman in sunglasses and a black top sits on a camel on a sandy beach, with waves and people in the background."
+}

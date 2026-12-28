@@ -1,0 +1,11 @@
+{
+  "id": "image:cocacola/home/003.png",
+  "brand": "cocacola",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1155,
+  "output_tokens": 419,
+  "category": "text_graphic",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "Red promotional banner with gift boxes, a Coca-Cola logo on a white box, and a \"Welcome to Alaska\" postcard showing an aurora over people."
+}

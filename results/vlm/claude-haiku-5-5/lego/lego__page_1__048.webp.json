@@ -1,0 +1,11 @@
+{
+  "id": "image:lego/page_1/048.webp",
+  "brand": "lego",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1049,
+  "output_tokens": 254,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A LEGO DUPLO set with a Bluey ice cream stand, an orange car, and two Bluey figures on a light blue background."
+}

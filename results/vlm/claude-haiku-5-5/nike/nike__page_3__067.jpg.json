@@ -1,0 +1,11 @@
+{
+  "id": "image:nike/page_3/067.jpg",
+  "brand": "nike",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1640,
+  "output_tokens": 337,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A model with red hair wears an oversized lavender fleece hoodie with a small white Swoosh on the chest, hands in the front pocket, against a plain light background."
+}

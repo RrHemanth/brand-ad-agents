@@ -1,0 +1,11 @@
+{
+  "id": "image:chipotle/page_2/015.png",
+  "brand": "chipotle",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1503,
+  "output_tokens": 160,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Overhead view of a white bowl filled with fresh guacamole, with small pieces of red onion, on a black background."
+}

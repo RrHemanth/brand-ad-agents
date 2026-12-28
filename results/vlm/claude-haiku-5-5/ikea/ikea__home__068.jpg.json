@@ -1,0 +1,11 @@
+{
+  "id": "image:ikea/home/068.jpg",
+  "brand": "ikea",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1082,
+  "output_tokens": 304,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A warmly lit living room corner with a glowing orange mushroom lamp and ball lamp, a sofa with a checkered throw, and a potted palm."
+}

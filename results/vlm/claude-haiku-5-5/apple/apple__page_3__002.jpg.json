@@ -1,0 +1,11 @@
+{
+  "id": "image:apple/page_3/002.jpg",
+  "brand": "apple",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1589,
+  "output_tokens": 371,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A white and black indoor camera with a round lens head on a curved arm and a flat white base, shown against a plain white background."
+}

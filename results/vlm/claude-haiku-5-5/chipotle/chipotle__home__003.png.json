@@ -1,0 +1,13 @@
+{
+  "id": "image:chipotle/home/003.png",
+  "brand": "chipotle",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1359,
+  "output_tokens": 353,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [
+    "Burrito Bowl"
+  ],
+  "description": "A cutout photo of a burrito bowl with white rice, black beans, grilled chicken, peppers, onions, lettuce, and a large scoop of guacamole on a black background."
+}

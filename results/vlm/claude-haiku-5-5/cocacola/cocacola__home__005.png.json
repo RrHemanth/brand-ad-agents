@@ -1,0 +1,13 @@
+{
+  "id": "image:cocacola/home/005.png",
+  "brand": "cocacola",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1463,
+  "output_tokens": 177,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [
+    "Coca-Cola"
+  ],
+  "description": "Group of friends in red sports jerseys and a red bucket hat cheering, with a woman in front drinking from a Coca-Cola can."
+}

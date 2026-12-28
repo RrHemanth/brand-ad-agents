@@ -1,0 +1,11 @@
+{
+  "id": "image:redbull/page_1/008.jpg",
+  "brand": "redbull",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1342,
+  "output_tokens": 174,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A bearded man wearing a blue padded rugby headguard with a Red Bull logo and a white t-shirt, posed against a blurred outdoor background."
+}

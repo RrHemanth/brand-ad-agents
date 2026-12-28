@@ -1,0 +1,11 @@
+{
+  "id": "image:wendys/page_2/008.webp",
+  "brand": "wendys",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1273,
+  "output_tokens": 172,
+  "category": "text_graphic",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "Illustrated graphic of a green robot-like mascot with a crayon and the words \"SUPER BRIGHT! GREEN\" on a black background."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "image:chickfila/page_1/004.png",
+  "brand": "chickfila",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1590,
+  "output_tokens": 480,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A tan, speckled milkshake in a clear cup with the Chick-fil-A logo, shown on a white cutout background."
+}

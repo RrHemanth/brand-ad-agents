@@ -1,0 +1,13 @@
+{
+  "id": "image:chickfila/page_3/007.png",
+  "brand": "chickfila",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1185,
+  "output_tokens": 450,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [
+    "Chick-fil-A® Chicken Sandwich"
+  ],
+  "description": "A breaded chicken sandwich with melted cheese, lettuce, and tomato on a toasted bun, resting on a white napkin against a plain green background."
+}

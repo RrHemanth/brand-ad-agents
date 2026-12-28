@@ -1,0 +1,11 @@
+{
+  "id": "image:chipotle/home/008.png",
+  "brand": "chipotle",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1275,
+  "output_tokens": 185,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Overhead view of a cream compartment tray holding pico de gallo, shredded cheese, grilled mushrooms or vegetables, and two crispy corn tortilla shells on a black background."
+}

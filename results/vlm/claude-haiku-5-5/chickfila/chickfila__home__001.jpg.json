@@ -1,0 +1,11 @@
+{
+  "id": "image:chickfila/home/001.jpg",
+  "brand": "chickfila",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1407,
+  "output_tokens": 168,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A tray of fried chicken nuggets with a cup of dipping sauce on a white plate, decorated with red ribbon and silver bells."
+}

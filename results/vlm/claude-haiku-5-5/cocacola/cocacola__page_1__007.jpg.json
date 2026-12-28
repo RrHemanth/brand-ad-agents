@@ -1,0 +1,11 @@
+{
+  "id": "image:cocacola/page_1/007.jpg",
+  "brand": "cocacola",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 912,
+  "output_tokens": 153,
+  "category": "logo",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "Barq's logo in black script lettering with a illustration of red barrels and green leaves beneath it."
+}

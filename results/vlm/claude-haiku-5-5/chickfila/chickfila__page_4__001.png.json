@@ -1,0 +1,11 @@
+{
+  "id": "image:chickfila/page_4/001.png",
+  "brand": "chickfila",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1590,
+  "output_tokens": 769,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A white bowl of mixed greens topped with breaded chicken pieces, halved hard-boiled eggs, cherry tomatoes, and shredded cheese, set on a white napkin against a transparent background."
+}

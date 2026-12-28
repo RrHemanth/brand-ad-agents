@@ -1,0 +1,11 @@
+{
+  "id": "image:starbucks/page_1/001.jpg",
+  "brand": "starbucks",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1490,
+  "output_tokens": 510,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A whipped-cream-topped drink with a berry swirl in a clear cup, a green straw, and a red bow on a red background with a striped ribbon."
+}

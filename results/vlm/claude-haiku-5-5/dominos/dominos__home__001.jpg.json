@@ -1,0 +1,13 @@
+{
+  "id": "image:dominos/home/001.jpg",
+  "brand": "dominos",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1128,
+  "output_tokens": 163,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [
+    "Domino™"
+  ],
+  "description": "Several Domino's pizzas, bread bites, and wings with dipping sauce spread across a wooden table."
+}

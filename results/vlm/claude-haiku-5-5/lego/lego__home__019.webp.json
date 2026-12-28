@@ -1,0 +1,11 @@
+{
+  "id": "image:lego/home/019.webp",
+  "brand": "lego",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1553,
+  "output_tokens": 282,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A LEGO Hogwarts-style Great Hall set with minifigures, shown on a wooden table with a blurred green plant in the background."
+}

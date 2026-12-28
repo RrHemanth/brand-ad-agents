@@ -1,0 +1,11 @@
+{
+  "id": "image:lego/page_1/042.webp",
+  "brand": "lego",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1049,
+  "output_tokens": 308,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A large LEGO Ninjago city-style building model displayed on a carved wooden cabinet beside a globe and a potted fern."
+}

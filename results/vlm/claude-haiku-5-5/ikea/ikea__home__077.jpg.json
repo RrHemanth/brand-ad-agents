@@ -1,0 +1,11 @@
+{
+  "id": "image:ikea/home/077.jpg",
+  "brand": "ikea",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1112,
+  "output_tokens": 145,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A single browned meatball speared on a silver fork against a plain white background."
+}

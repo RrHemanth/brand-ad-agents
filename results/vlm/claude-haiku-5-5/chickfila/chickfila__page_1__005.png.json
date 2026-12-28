@@ -1,0 +1,11 @@
+{
+  "id": "image:chickfila/page_1/005.png",
+  "brand": "chickfila",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1590,
+  "output_tokens": 315,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "An iced coffee drink with cream swirls in a clear glass, topped with ice and marked with the Chick-fil-A logo, on a white background."
+}

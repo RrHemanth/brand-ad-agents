@@ -1,0 +1,11 @@
+{
+  "id": "image:lego/page_1/041.webp",
+  "brand": "lego",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1049,
+  "output_tokens": 384,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A small LEGO build with a yellow hot air balloon, blue flower-shaped elements, and figures on a green base, displayed on a clear acrylic cube in a colorful room."
+}

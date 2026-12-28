@@ -1,0 +1,11 @@
+{
+  "id": "image:chickfila/page_2/011.png",
+  "brand": "chickfila",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1185,
+  "output_tokens": 180,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A breakfast sandwich with a fried chicken patty, scrambled egg, and melted cheese on a toasted English muffin, shown on a white napkin against a transparent background."
+}

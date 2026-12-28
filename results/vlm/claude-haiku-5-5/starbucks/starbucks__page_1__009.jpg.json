@@ -1,0 +1,11 @@
+{
+  "id": "image:starbucks/page_1/009.jpg",
+  "brand": "starbucks",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1490,
+  "output_tokens": 152,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A mug of whipped-cream-topped espresso drink with toffee bits against a red background."
+}

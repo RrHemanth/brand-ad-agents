@@ -1,0 +1,11 @@
+{
+  "id": "image:starbucks/page_1/002.jpg",
+  "brand": "starbucks",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1490,
+  "output_tokens": 169,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A tall glass of iced matcha latte with milk foam topped with crushed chocolate-like crumble, on a beige background with a reflection below."
+}

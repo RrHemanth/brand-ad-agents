@@ -1,0 +1,11 @@
+{
+  "id": "image:starbucks/page_1/007.jpg",
+  "brand": "starbucks",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1490,
+  "output_tokens": 153,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A glass mug of latte topped with cinnamon-dusted foam on a glossy red background."
+}

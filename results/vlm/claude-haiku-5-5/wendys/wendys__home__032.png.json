@@ -1,0 +1,11 @@
+{
+  "id": "image:wendys/home/032.png",
+  "brand": "wendys",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1122,
+  "output_tokens": 157,
+  "category": "logo",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "The Wendy's logo: a red-haired girl with pigtails and blue bows inside a circle on a white background."
+}

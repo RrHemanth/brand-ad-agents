@@ -1,0 +1,13 @@
+{
+  "id": "image:krispykreme/home/014.png",
+  "brand": "krispykreme",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1108,
+  "output_tokens": 187,
+  "category": "other",
+  "usable_in_video": false,
+  "products_shown": [
+    "ORIGINAL GLAZED DOUGHNUT"
+  ],
+  "description": "Screenshot of the Krispy Kreme Rewards app showing 150 points and redeemable items like an Original Glazed Doughnut."
+}

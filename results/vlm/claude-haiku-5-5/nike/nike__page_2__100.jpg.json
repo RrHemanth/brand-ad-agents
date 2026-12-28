@@ -1,0 +1,11 @@
+{
+  "id": "image:nike/page_2/100.jpg",
+  "brand": "nike",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1640,
+  "output_tokens": 362,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Back view of a woman with braided hair and arms raised overhead, wearing a blue sports bra with a cutout racerback against a plain light background."
+}

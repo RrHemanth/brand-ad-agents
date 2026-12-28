@@ -1,0 +1,13 @@
+{
+  "id": "image:dominos/page_2/013.jpg",
+  "brand": "dominos",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1184,
+  "output_tokens": 202,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [
+    "Domino™"
+  ],
+  "description": "A spread of Domino's pizzas (pepperoni with jalapeños, sausage pizza, a pan-style slice being pulled), chocolate lava-style desserts, and bread bites on a wooden table with branded boxes."
+}

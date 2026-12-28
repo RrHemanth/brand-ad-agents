@@ -1,0 +1,11 @@
+{
+  "id": "image:apple/page_4/030.jpg",
+  "brand": "apple",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1589,
+  "output_tokens": 364,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A black padded laptop sleeve with a silver laptop partially slid into it, shown on a white background."
+}

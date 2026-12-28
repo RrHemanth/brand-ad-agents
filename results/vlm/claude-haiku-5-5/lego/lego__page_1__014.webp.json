@@ -1,0 +1,11 @@
+{
+  "id": "image:lego/page_1/014.webp",
+  "brand": "lego",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1049,
+  "output_tokens": 344,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "LEGO Travel Suitcase DOTS set shown with its box, plus a built yellow suitcase, camera, burger, toothbrush, and passport pieces on a white background."
+}

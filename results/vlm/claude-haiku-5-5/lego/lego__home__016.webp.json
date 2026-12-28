@@ -1,0 +1,11 @@
+{
+  "id": "image:lego/home/016.webp",
+  "brand": "lego",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1553,
+  "output_tokens": 358,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A tan LEGO build of a large turbofan jet engine rising from a rocky desert-style base, with a small minifigure and a grey vehicle piece on a marble ledge."
+}

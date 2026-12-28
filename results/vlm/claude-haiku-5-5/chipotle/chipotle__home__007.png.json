@@ -1,0 +1,11 @@
+{
+  "id": "image:chipotle/home/007.png",
+  "brand": "chipotle",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1259,
+  "output_tokens": 158,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Three soft tacos with chicken, pico de gallo, lettuce, corn, and crema on a black background."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "image:chipotle/home/011.jpg",
+  "brand": "chipotle",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1107,
+  "output_tokens": 365,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [
+    "Burrito Bowl"
+  ],
+  "description": "A person holding a game controller sits on a couch beside a table with a Chipotle-style burrito bowl topped with guacamole, a foil-wrapped burrito, chips, and salsa cups."
+}

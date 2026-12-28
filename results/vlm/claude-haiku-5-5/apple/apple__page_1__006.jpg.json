@@ -1,0 +1,15 @@
+{
+  "id": "image:apple/page_1/006.jpg",
+  "brand": "apple",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1309,
+  "output_tokens": 724,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [
+    "iPhone",
+    "Apple Watch Series 12",
+    "AirPods Pro 3"
+  ],
+  "description": "A lineup of Apple devices, including a laptop, tablet, iPhone, Apple Watch, and AirPods case, with a red Apple logo tile in front."
+}

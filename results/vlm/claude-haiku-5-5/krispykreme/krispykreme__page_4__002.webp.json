@@ -1,0 +1,11 @@
+{
+  "id": "image:krispykreme/page_4/002.webp",
+  "brand": "krispykreme",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1190,
+  "output_tokens": 162,
+  "category": "logo",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "Krispy Kreme Rewards logo with the red doughnut icon and red script wordmark above green \"REWARDS\" text."
+}

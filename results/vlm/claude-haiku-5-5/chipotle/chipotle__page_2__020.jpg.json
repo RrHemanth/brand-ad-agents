@@ -1,0 +1,13 @@
+{
+  "id": "image:chipotle/page_2/020.jpg",
+  "brand": "chipotle",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1163,
+  "output_tokens": 407,
+  "category": "other",
+  "usable_in_video": false,
+  "products_shown": [
+    "Burrito"
+  ],
+  "description": "A phone displaying the Chipotle app rewards screen (450 points, earn extra points offers) leaning against a foil-wrapped burrito."
+}

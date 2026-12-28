@@ -1,0 +1,11 @@
+{
+  "id": "image:nike/page_1/022.jpg",
+  "brand": "nike",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1640,
+  "output_tokens": 162,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A woman models a black and cream sherpa-style Nike zip jacket over a grey hoodie against a plain light background."
+}

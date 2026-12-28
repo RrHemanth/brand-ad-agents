@@ -1,0 +1,11 @@
+{
+  "id": "image:apple/page_4/037.jpg",
+  "brand": "apple",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1589,
+  "output_tokens": 318,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A black backpack with its top open, showing a white tablet and cream over-ear headphones tucked inside."
+}

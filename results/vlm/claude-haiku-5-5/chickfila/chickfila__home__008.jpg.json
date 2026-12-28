@@ -1,0 +1,11 @@
+{
+  "id": "image:chickfila/home/008.jpg",
+  "brand": "chickfila",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1436,
+  "output_tokens": 181,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A young girl and a woman sit at a wooden table holding chocolate chip cookies, sharing a playful moment with a plate of cookies and a glass of lemonade nearby."
+}

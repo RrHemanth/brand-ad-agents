@@ -1,0 +1,11 @@
+{
+  "id": "image:lego/page_1/015.webp",
+  "brand": "lego",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1004,
+  "output_tokens": 457,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "LEGO Minecraft figures, including Alex holding a diamond sword, a Wither skeleton, and a Blaze, posed beside a nether-brick structure on a transparent background."
+}

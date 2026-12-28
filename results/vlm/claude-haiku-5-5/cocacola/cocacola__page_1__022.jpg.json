@@ -1,0 +1,11 @@
+{
+  "id": "image:cocacola/page_1/022.jpg",
+  "brand": "cocacola",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 912,
+  "output_tokens": 141,
+  "category": "logo",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "Red Topo Chico script wordmark logo on a white background."
+}

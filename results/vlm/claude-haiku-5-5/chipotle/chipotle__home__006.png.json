@@ -1,0 +1,11 @@
+{
+  "id": "image:chipotle/home/006.png",
+  "brand": "chipotle",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1259,
+  "output_tokens": 358,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A bowl of salad with grilled chicken pieces, romaine lettuce, red peppers, red onion, diced tomato, and shredded cheese, shown on a transparent background."
+}

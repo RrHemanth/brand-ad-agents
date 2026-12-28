@@ -1,0 +1,11 @@
+{
+  "id": "image:cocacola/page_1/015.jpg",
+  "brand": "cocacola",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 912,
+  "output_tokens": 161,
+  "category": "logo",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "The Honest Kids logo, with black \"Honest\" script, a leaf accent, and green \"KIDS\" text on a white background."
+}

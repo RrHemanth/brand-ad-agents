@@ -1,0 +1,11 @@
+{
+  "id": "image:starbucks/home/001.jpg",
+  "brand": "starbucks",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1266,
+  "output_tokens": 262,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A holiday-themed Starbucks gift card with a green Christmas tree and pink stars, tied with a green and white striped ribbon bow on a red background."
+}

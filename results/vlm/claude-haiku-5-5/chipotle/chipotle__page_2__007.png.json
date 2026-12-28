@@ -1,0 +1,13 @@
+{
+  "id": "image:chipotle/page_2/007.png",
+  "brand": "chipotle",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1555,
+  "output_tokens": 475,
+  "category": "logo",
+  "usable_in_video": false,
+  "products_shown": [
+    "Burrito"
+  ],
+  "description": "A sticker-style icon of a foil-wrapped burrito with a tan border and white outline on a black background."
+}

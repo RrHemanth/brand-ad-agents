@@ -1,0 +1,13 @@
+{
+  "id": "image:wendys/page_1/003.webp",
+  "brand": "wendys",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1273,
+  "output_tokens": 519,
+  "category": "other",
+  "usable_in_video": false,
+  "products_shown": [
+    "Frosty®"
+  ],
+  "description": "Illustrated yellow Wendy's cup topped with a Frosty swirl and the Wendy's logo, with \"2027\" printed on a red ticket-style background."
+}

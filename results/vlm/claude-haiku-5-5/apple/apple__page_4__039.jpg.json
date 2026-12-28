@@ -1,0 +1,11 @@
+{
+  "id": "image:apple/page_4/039.jpg",
+  "brand": "apple",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1589,
+  "output_tokens": 331,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A coiled black braided USB-C cable with \"CalDigit 240W\" printed on the connector bodies, shown on a white background."
+}

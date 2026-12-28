@@ -1,0 +1,11 @@
+{
+  "id": "image:chickfila/page_3/008.png",
+  "brand": "chickfila",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1185,
+  "output_tokens": 176,
+  "category": "food_drink",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "Two halves of a chicken wrap with lettuce, cheese, and shredded chicken on a white paper wrapper, with a small cup of green sauce beside it."
+}

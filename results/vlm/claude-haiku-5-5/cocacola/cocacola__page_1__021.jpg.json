@@ -1,0 +1,11 @@
+{
+  "id": "image:cocacola/page_1/021.jpg",
+  "brand": "cocacola",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 912,
+  "output_tokens": 169,
+  "category": "logo",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "Black-and-white Seagram's logo with a heraldic crest featuring an S shield flanked by two rampant animals above the stylized wordmark."
+}

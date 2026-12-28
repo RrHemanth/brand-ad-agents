@@ -1,0 +1,11 @@
+{
+  "id": "image:redbull/home/005.webp",
+  "brand": "redbull",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1202,
+  "output_tokens": 184,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A snowboarder with dreadlocks and sunglasses performs an airborne trick over a snowy slope, with a Red Bull branded board and Red Bull logos visible in the scene."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "image:lego/page_1/046.webp",
+  "brand": "lego",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1049,
+  "output_tokens": 242,
+  "category": "product",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A red and black LEGO Technic motocross motorcycle model with the number 22 decal, displayed on a white table in a bright room."
+}

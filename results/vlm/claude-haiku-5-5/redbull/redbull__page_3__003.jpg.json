@@ -1,0 +1,11 @@
+{
+  "id": "image:redbull/page_3/003.jpg",
+  "brand": "redbull",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1342,
+  "output_tokens": 179,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A surfer in a black wetsuit and red-orange vest sits on a white surfboard with a small Red Bull logo near a breaking wave, with a city skyline behind."
+}

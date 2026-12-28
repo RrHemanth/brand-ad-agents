@@ -1,0 +1,11 @@
+{
+  "id": "image:crocs/home/025.png",
+  "brand": "crocs",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1400,
+  "output_tokens": 150,
+  "category": "logo",
+  "usable_in_video": false,
+  "products_shown": [],
+  "description": "The yellow and blue Pokémon logo with a trademark symbol on a transparent background."
+}

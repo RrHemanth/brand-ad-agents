@@ -1,0 +1,13 @@
+{
+  "id": "image:ikea/page_3/021.jpg",
+  "brand": "ikea",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1037,
+  "output_tokens": 578,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [
+    "BILLY"
+  ],
+  "description": "A styled home office corner with a tall white bookcase, a white desk with a wooden top, a white desk chair, a black clamp lamp, and a potted plant."
+}

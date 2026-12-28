@@ -1,0 +1,11 @@
+{
+  "id": "image:ikea/home/084.jpg",
+  "brand": "ikea",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1400,
+  "output_tokens": 371,
+  "category": "lifestyle",
+  "usable_in_video": true,
+  "products_shown": [],
+  "description": "A black metal side table with a tray and tablet stand sits beside a beige sofa in a warmly lit living room."
+}
