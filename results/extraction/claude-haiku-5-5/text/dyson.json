@@ -2,29 +2,29 @@
   "id": "dyson",
   "variant": "text",
   "model": "claude-haiku-5-5",
-  "seconds": 3.83,
-  "input_tokens": 2981,
-  "output_tokens": 931,
+  "seconds": 4.91,
+  "input_tokens": 3124,
+  "output_tokens": 1186,
+  "attempts": 1,
   "profile": {
-    "summary": "Dyson sells hair care, vacuums, air purifiers and heaters, and related home appliances to consumers shopping directly on Dyson.com.",
-    "slogan": "All I want is a Dyson",
+    "summary": "Dyson sells hair care, vacuums, air purifiers and heaters, and other home appliances to consumers shopping direct on Dyson.com.",
+    "slogan": null,
     "colors": [
       "#000000",
       "#FFFFFF"
     ],
     "tone": [
-      "Premium",
       "Confident",
-      "Technical",
-      "Promotional"
+      "Premium",
+      "Reassuring"
     ],
     "products": [
       "Dyson V9 Motorbar™ vacuum",
       "Dyson Purifier Big+Quiet Formaldehyde BP03",
       "Hushjet™ Purifier Compact",
-      "Dyson Airwrap i.d.™ multi-styler and dryer",
-      "Dyson Airwrap™ Origin multi-styler and dryer"
+      "Dyson Airwrap i.d.™ multi-styler and dryer Straight+Wavy (Plum/Copper)",
+      "Dyson Airwrap™ Origin multi-styler and dryer (Prussian Blue/Rich Copper)"
     ],
-    "homepage_feature": "A hair care promotion: \"Save up to $150 across the hair care range,\" with the Plum and copper collection offering exclusive, complimentary accessories, and a \"Shop now\" button."
+    "homepage_feature": "A hero banner, headed \"All I want is a Dyson,\" promoting up to $150 savings across the hair care range and the Plum and copper collection with complimentary accessories, with a \"Shop now\" button."
   }
 }

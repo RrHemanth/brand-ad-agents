@@ -2,22 +2,23 @@
   "id": "krispykreme",
   "variant": "text",
   "model": "claude-haiku-5-5",
-  "seconds": 5.12,
-  "input_tokens": 5308,
-  "output_tokens": 1213,
+  "seconds": 5.08,
+  "input_tokens": 5451,
+  "output_tokens": 1082,
+  "attempts": 1,
   "profile": {
-    "summary": "Krispy Kreme sells doughnuts, coffee and latte drinks, gift cards, and fundraising products to everyday customers, rewards members, and schools, charities, and teams.",
+    "summary": "Krispy Kreme sells doughnuts, lattes and coffee through its shops, app, and grocery channels, along with gift cards, fundraising kits, and a rewards program aimed at everyday treat buyers and groups.",
     "slogan": null,
     "colors": [
       "#05693A",
-      "#164B37",
-      "#C8102E"
+      "#C8102E",
+      "#164B37"
     ],
     "tone": [
-      "festive",
-      "warm",
-      "playful",
-      "indulgent"
+      "Festive",
+      "Playful",
+      "Warm",
+      "Inviting"
     ],
     "products": [
       "ORIGINAL GLAZED DOUGHNUT",
@@ -26,6 +27,6 @@
       "HOT COCOA DOUGHNUT",
       "SUGAR COOKIE LATTE"
     ],
-    "homepage_feature": "Explore our Holiday Doughnuts: a holiday doughnut lineup (Original Glazed, Caramel Toffee Cheesecake, Sugar Cookie, Hot Cocoa) plus the Sugar Cookie Latte family, with a call to send an eGift."
+    "homepage_feature": "Explore our Holiday Doughnuts: a seasonal lineup led by the Original Glazed, Caramel Toffee Cheesecake, Sugar Cookie, and Hot Cocoa doughnuts, plus Sugar Cookie Latte variants."
   }
 }

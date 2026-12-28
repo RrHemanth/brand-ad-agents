@@ -2,30 +2,31 @@
   "id": "apple",
   "variant": "full",
   "model": "claude-haiku-5-5",
-  "seconds": 5.63,
-  "input_tokens": 8138,
-  "output_tokens": 1279,
+  "seconds": 4.15,
+  "input_tokens": 8281,
+  "output_tokens": 906,
+  "attempts": 1,
   "profile": {
-    "summary": "Apple sells consumer electronics and services, including iPhone, iPad, Mac, Apple Watch, AirPods, and home devices, to people shopping for personal and home technology.",
+    "summary": "Apple sells consumer devices (iPhone, iPad, Mac, Apple Watch, AirPods, and home products), accessories, and services such as Apple One, Apple Card, and streaming to everyday consumers.",
     "slogan": null,
     "colors": [
       "#000000",
-      "#0071E3",
-      "#1D1D1F"
+      "#F5F5F7",
+      "#0071E3"
     ],
     "tone": [
-      "Minimal",
       "Confident",
-      "Polished"
+      "Concise",
+      "Polished",
+      "Friendly"
     ],
     "products": [
       "iPhone",
       "Apple HomeView",
       "Apple Watch Series 12",
       "AirPods Pro 3",
-      "iPad",
       "MacBook Neo"
     ],
-    "homepage_feature": "The first main section promotes the iPhone lineup, with the headline \"Meet the most powerful iPhone lineup ever.\" and Learn more and Shop iPhone buttons."
+    "homepage_feature": "Promotes the iPhone lineup with the headline \"Meet the most powerful iPhone lineup ever.\", plus Learn more and Shop iPhone buttons."
   }
 }

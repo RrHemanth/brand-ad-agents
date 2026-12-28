@@ -2,11 +2,12 @@
   "id": "apple",
   "variant": "memory",
   "model": "claude-haiku-5-5",
-  "seconds": 4.3,
-  "input_tokens": 782,
-  "output_tokens": 921,
+  "seconds": 4.28,
+  "input_tokens": 943,
+  "output_tokens": 873,
+  "attempts": 1,
   "profile": {
-    "summary": "Apple sells consumer electronics, software, and services, including iPhone, Mac, iPad, Apple Watch, and AirPods, to consumers and creative professionals. (Based on my training knowledge, not the site as it will appear on 2026-12-28.)",
+    "summary": "Apple sells consumer electronics, software, and services (iPhone, Mac, iPad, Apple Watch, AirPods, and Apple services) to a broad mainstream and premium consumer audience.",
     "slogan": null,
     "colors": [
       "#000000",
@@ -20,12 +21,12 @@
       "aspirational"
     ],
     "products": [
-      "iPhone 16 Pro",
+      "iPhone 17 Pro",
       "MacBook Air",
       "iPad Pro",
-      "Apple Watch Series 10",
-      "AirPods Pro"
+      "Apple Watch Series 11",
+      "AirPods Pro 3"
     ],
-    "homepage_feature": "Typically a full-width hero banner promoting Apple's newest flagship product, usually the latest iPhone, with links to buy or learn more."
+    "homepage_feature": "Likely a full-width hero promoting the newest iPhone, with a large product image and buy/learn-more links, as Apple's homepage typically leads with its latest flagship launch or holiday promotion."
   }
 }

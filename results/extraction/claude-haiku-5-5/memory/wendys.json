@@ -2,30 +2,30 @@
   "id": "wendys",
   "variant": "memory",
   "model": "claude-haiku-5-5",
-  "seconds": 5.53,
-  "input_tokens": 784,
-  "output_tokens": 1067,
+  "seconds": 6.27,
+  "input_tokens": 945,
+  "output_tokens": 1271,
+  "attempts": 1,
   "profile": {
-    "summary": "Wendy's is a quick-service hamburger chain that sells fresh, never-frozen beef burgers, chicken sandwiches, and Frosty desserts to fast-food customers looking for value and convenience.",
-    "slogan": null,
+    "summary": "Wendy's is a quick-service hamburger chain that sells fresh-beef burgers, chicken sandwiches, and Frosty desserts to fast-food customers, families, and value-seeking diners.",
+    "slogan": "Quality Is Our Recipe",
     "colors": [
-      "#E2203B",
+      "#E2203A",
       "#FFFFFF",
-      "#1A1A1A"
+      "#000000"
     ],
     "tone": [
       "playful",
       "bold",
-      "irreverent",
-      "approachable"
+      "confident",
+      "friendly"
     ],
     "products": [
       "Dave's Single",
-      "Dave's Double",
       "Baconator",
       "Spicy Chicken Sandwich",
       "Frosty"
     ],
-    "homepage_feature": "Likely promotes current limited-time menu items or app-exclusive deals. This is a guess; I cannot know what the homepage will show on 2026-12-28."
+    "homepage_feature": "Unknown from my knowledge. Likely a current promotion, a new or featured menu item, or an app/deals offer, since Wendy's homepages usually lead with a limited-time item or value deal. This is a prediction, not a known page state."
   }
 }

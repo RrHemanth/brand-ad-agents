@@ -2,11 +2,12 @@
   "id": "dominos",
   "variant": "memory",
   "model": "claude-haiku-5-5",
-  "seconds": 4.61,
-  "input_tokens": 783,
-  "output_tokens": 917,
+  "seconds": 4.43,
+  "input_tokens": 944,
+  "output_tokens": 891,
+  "attempts": 1,
   "profile": {
-    "summary": "Domino's sells pizza, sandwiches, wings, pasta, and desserts through delivery and carryout, mainly to hungry customers who want quick, convenient, affordable meals and who order online or through the app.",
+    "summary": "Domino's sells delivery and carryout pizza, plus pasta, wings, sandwiches, and desserts, mainly to value-minded consumers who order online or via the app.",
     "slogan": null,
     "colors": [
       "#006491",
@@ -15,16 +16,16 @@
     "tone": [
       "playful",
       "confident",
-      "convenient",
-      "friendly"
+      "casual",
+      "approachable"
     ],
     "products": [
       "ExtravaganZZa",
       "MEATZZA",
-      "Handmade Pan Pizza",
-      "Stuffed Cheesy Bread",
-      "Wings"
+      "Pacific Veggie",
+      "Philly Cheese Steak",
+      "Parmesan Bread Bites"
     ],
-    "homepage_feature": "Ordering entry point promoting current deals and a quick path to start a pizza order for delivery or carryout."
+    "homepage_feature": "Likely a featured pizza deal or bundle with a prominent call to action to order online or through the app. This is a projection, since I cannot see the site as it will look in December 2026."
   }
 }

@@ -2,29 +2,30 @@
   "id": "ikea",
   "variant": "memory",
   "model": "claude-haiku-5-5",
-  "seconds": 5.72,
-  "input_tokens": 783,
-  "output_tokens": 1080,
+  "seconds": 5.29,
+  "input_tokens": 944,
+  "output_tokens": 1004,
+  "attempts": 1,
   "profile": {
-    "summary": "IKEA sells affordable, well-designed flat-pack furniture, home furnishings, and home accessories to households worldwide who want practical everyday solutions for their homes.",
-    "slogan": "Live well, for less",
+    "summary": "IKEA sells affordable, flat-pack furniture, home furnishings, and home accessories to households looking to furnish or improve their homes.",
+    "slogan": null,
     "colors": [
-      "#0051BA",
+      "#0058A3",
       "#FFDA1A"
     ],
     "tone": [
       "friendly",
       "practical",
-      "inclusive",
-      "affordable"
+      "approachable",
+      "optimistic"
     ],
     "products": [
       "KALLAX",
       "BILLY",
       "MALM",
       "POÄNG",
-      "FRAKTA"
+      "KIVIK"
     ],
-    "homepage_feature": "Seasonal promotions and new collections, likely featuring winter and holiday home products, with shop-by-room navigation and low-price offers. This is a projection, since I cannot see the site as it will look in December 2026."
+    "homepage_feature": "Unknown for 28 December 2026. Likely a seasonal or holiday-related promotion, or a featured new collection or sale, but I cannot confirm this from my knowledge."
   }
 }

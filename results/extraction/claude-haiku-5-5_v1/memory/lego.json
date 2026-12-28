@@ -1,0 +1,31 @@
+{
+  "id": "lego",
+  "variant": "memory",
+  "model": "claude-haiku-5-5",
+  "seconds": 4.91,
+  "input_tokens": 783,
+  "output_tokens": 933,
+  "profile": {
+    "summary": "LEGO sells construction toy sets and building systems to children, families, and adult fans who enjoy creative building, licensed themes, and collectible sets.",
+    "slogan": null,
+    "colors": [
+      "#D01012",
+      "#FFD500",
+      "#006CB7"
+    ],
+    "tone": [
+      "playful",
+      "imaginative",
+      "inclusive",
+      "encouraging"
+    ],
+    "products": [
+      "LEGO Icons",
+      "LEGO Technic",
+      "LEGO Star Wars",
+      "LEGO Super Mario",
+      "LEGO Botanical Collection"
+    ],
+    "homepage_feature": "Likely promotes new set releases and featured themes, such as LEGO Icons and licensed franchise sets, with links into shopping and building instructions. This is a projection from my existing knowledge, not a view of the live site."
+  }
+}

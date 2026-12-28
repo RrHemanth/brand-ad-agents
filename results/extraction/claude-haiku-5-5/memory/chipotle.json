@@ -2,29 +2,31 @@
   "id": "chipotle",
   "variant": "memory",
   "model": "claude-haiku-5-5",
-  "seconds": 4.82,
-  "input_tokens": 784,
-  "output_tokens": 991,
+  "seconds": 5.66,
+  "input_tokens": 945,
+  "output_tokens": 1205,
+  "attempts": 1,
   "profile": {
-    "summary": "Chipotle Mexican Grill is a fast-casual restaurant chain selling customizable burritos, bowls, tacos, and salads to everyday diners who want fresh, better-sourced fast food.",
-    "slogan": "Food with Integrity",
+    "summary": "Chipotle Mexican Grill is a fast-casual restaurant chain selling customizable burritos, bowls, tacos, and salads to customers who want fresh, made-to-order food.",
+    "slogan": "Food With Integrity",
     "colors": [
       "#A81612",
-      "#441500"
+      "#2D2A26",
+      "#F5EFE6"
     ],
     "tone": [
-      "bold",
-      "playful",
-      "values-driven",
-      "casual"
+      "Casual",
+      "Playful",
+      "Bold",
+      "Approachable"
     ],
     "products": [
       "Burrito",
       "Burrito Bowl",
       "Tacos",
       "Quesadilla",
-      "Chips & Guacamole"
+      "Salad"
     ],
-    "homepage_feature": "Likely promotes online ordering and the Chipotle app or rewards program, possibly alongside a limited-time menu item. This is a guess; I don't know the site's state on 2026-12-28."
+    "homepage_feature": "Likely promotes online ordering and the Chipotle app or rewards program, or a limited-time menu item. I can't confirm the December 2026 homepage, so this is a prediction."
   }
 }

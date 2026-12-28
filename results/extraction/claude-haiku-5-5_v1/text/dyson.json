@@ -1,0 +1,30 @@
+{
+  "id": "dyson",
+  "variant": "text",
+  "model": "claude-haiku-5-5",
+  "seconds": 3.83,
+  "input_tokens": 2981,
+  "output_tokens": 931,
+  "profile": {
+    "summary": "Dyson sells hair care, vacuums, air purifiers and heaters, and related home appliances to consumers shopping directly on Dyson.com.",
+    "slogan": "All I want is a Dyson",
+    "colors": [
+      "#000000",
+      "#FFFFFF"
+    ],
+    "tone": [
+      "Premium",
+      "Confident",
+      "Technical",
+      "Promotional"
+    ],
+    "products": [
+      "Dyson V9 Motorbar™ vacuum",
+      "Dyson Purifier Big+Quiet Formaldehyde BP03",
+      "Hushjet™ Purifier Compact",
+      "Dyson Airwrap i.d.™ multi-styler and dryer",
+      "Dyson Airwrap™ Origin multi-styler and dryer"
+    ],
+    "homepage_feature": "A hair care promotion: \"Save up to $150 across the hair care range,\" with the Plum and copper collection offering exclusive, complimentary accessories, and a \"Shop now\" button."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "redbull",
+  "variant": "full",
+  "model": "claude-haiku-5-5",
+  "seconds": 6.59,
+  "input_tokens": 7861,
+  "output_tokens": 1368,
+  "profile": {
+    "summary": "Red Bull sells energy drinks and sports-and-culture content, including events, stories, athletes, and Red Bull TV, to energy drink consumers and action sports fans.",
+    "slogan": "Red Bull gives you wiiings",
+    "colors": [
+      "#00162B",
+      "#025480"
+    ],
+    "tone": [
+      "energetic",
+      "playful",
+      "bold",
+      "adventurous"
+    ],
+    "products": [
+      "Red Bull Energy Drink",
+      "Zero",
+      "Sugarfree",
+      "Winter Edition"
+    ],
+    "homepage_feature": "A holiday promotion, \"Sleigh the season,\" inviting visitors to play a gift-sorting game, climb the leaderboard, and win a VIP experience at Red Bull Cliff Diving, with a Learn More button."
+  }
+}

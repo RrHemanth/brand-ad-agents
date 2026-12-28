@@ -2,12 +2,13 @@
   "id": "starbucks",
   "variant": "full",
   "model": "claude-haiku-5-5",
-  "seconds": 4.6,
-  "input_tokens": 6032,
-  "output_tokens": 911,
+  "seconds": 5.22,
+  "input_tokens": 6175,
+  "output_tokens": 1127,
+  "attempts": 1,
   "profile": {
-    "summary": "Starbucks sells coffee and holiday beverages, food, gift cards, and merchandise, with Rewards membership, to customers looking for a daily coffee break or holiday gifts.",
-    "slogan": "It's a great day for coffee",
+    "summary": "Starbucks sells coffee, handcrafted beverages, seasonal food, and merchandise through its cafés, rewards program, and online shop, aimed at everyday coffee drinkers and gift shoppers.",
+    "slogan": null,
     "colors": [
       "#006242",
       "#F5F1EB"
@@ -24,6 +25,6 @@
       "Snowman Cookie",
       "Cranberry Bliss Bar®"
     ],
-    "homepage_feature": "Gift cards for the holidays, promoting the \"Perfect for every stocking\" eGift option with a \"Send an eGift\" button."
+    "homepage_feature": "Starbucks gift cards, promoted as a holiday gifting option with an eGift send link (\"Perfect for every stocking\")."
   }
 }

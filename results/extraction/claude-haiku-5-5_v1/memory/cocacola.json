@@ -1,0 +1,31 @@
+{
+  "id": "cocacola",
+  "variant": "memory",
+  "model": "claude-haiku-5-5",
+  "seconds": 4.03,
+  "input_tokens": 786,
+  "output_tokens": 840,
+  "profile": {
+    "summary": "Coca-Cola sells carbonated soft drinks and other non-alcoholic beverages to consumers worldwide, including mainstream and low- or no-sugar variants.",
+    "slogan": "Taste the Feeling",
+    "colors": [
+      "#F40009",
+      "#FFFFFF",
+      "#000000"
+    ],
+    "tone": [
+      "optimistic",
+      "playful",
+      "refreshing",
+      "inclusive"
+    ],
+    "products": [
+      "Coca-Cola",
+      "Diet Coke",
+      "Coca-Cola Zero Sugar",
+      "Sprite",
+      "Fanta"
+    ],
+    "homepage_feature": "Projected, not observed: likely a hero campaign for the flagship Coca-Cola beverage or a seasonal/holiday promotion, since the site has historically led with product and campaign content."
+  }
+}

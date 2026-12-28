@@ -1,0 +1,30 @@
+{
+  "id": "dominos",
+  "variant": "full",
+  "model": "claude-haiku-5-5",
+  "seconds": 6.54,
+  "input_tokens": 6080,
+  "output_tokens": 1375,
+  "attempts": 1,
+  "profile": {
+    "summary": "Domino's sells pizza for delivery and carryout, plus pasta, wings, and other menu items, to customers who order online and look for deals and rewards.",
+    "slogan": null,
+    "colors": [
+      "#0077BD",
+      "#E70000"
+    ],
+    "tone": [
+      "Playful",
+      "Promotional",
+      "Friendly",
+      "Direct"
+    ],
+    "products": [
+      "Sweet Heat Smokehouse",
+      "Domino™",
+      "Specialty Pizzas",
+      "Build Your Own Pizza"
+    ],
+    "homepage_feature": "A \"START YOUR ORDER\" section with an ORDER ONLINE button, above a hero banner promoting the Mix and Match deal: choose any two for $6.99 each."
+  }
+}

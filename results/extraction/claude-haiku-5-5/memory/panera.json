@@ -2,28 +2,31 @@
   "id": "panera",
   "variant": "memory",
   "model": "claude-haiku-5-5",
-  "seconds": 6.31,
-  "input_tokens": 785,
-  "output_tokens": 1275,
+  "seconds": 6.49,
+  "input_tokens": 946,
+  "output_tokens": 1264,
+  "attempts": 1,
   "profile": {
-    "summary": "Panera Bread is a fast-casual bakery-café chain selling fresh bread, soups, salads, sandwiches, and coffee to customers who want quick, wholesome, freshly made food (based on my general knowledge, not a snapshot of the site in December 2026).",
-    "slogan": null,
+    "summary": "Panera Bread is a fast-casual bakery-cafe chain selling soups, salads, sandwiches, and bakery items to customers who want fresh, convenient, and relatively wholesome food, both in restaurants and through its digital ordering and subscription offerings.",
+    "slogan": "Food as it should be",
     "colors": [
       "#00693E",
-      "#F4EDE1"
+      "#F5EFE0",
+      "#4A2C1D"
     ],
     "tone": [
       "warm",
       "wholesome",
       "approachable",
-      "artisanal"
+      "unpretentious"
     ],
     "products": [
       "Broccoli Cheddar Soup",
       "Fuji Apple Chicken Salad",
-      "Turkey Avocado BLT",
-      "You Pick Two"
+      "Mac & Cheese",
+      "Chipotle Chicken Avocado Melt",
+      "Sierra Turkey Sandwich"
     ],
-    "homepage_feature": "Likely promotes online and app ordering or MyPanera rewards, possibly alongside a seasonal or limited-time menu item. I cannot confirm the actual December 2026 homepage."
+    "homepage_feature": "Likely a seasonal promotion for the winter holiday menu (such as festive bakery or soup-and-sandwich bundles) or a rewards/subscription offer, though I cannot know the exact December 28, 2026 homepage content."
   }
 }

@@ -2,30 +2,32 @@
   "id": "chickfila",
   "variant": "full",
   "model": "claude-haiku-5-5",
-  "seconds": 2.01,
-  "input_tokens": 6018,
-  "output_tokens": 407,
+  "seconds": 6.91,
+  "input_tokens": 6161,
+  "output_tokens": 1536,
+  "attempts": 1,
   "profile": {
-    "summary": "Chick-fil-A sells chicken sandwiches, meals, catering, and seasonal drinks to customers ordering for pickup, delivery, or catering.",
-    "slogan": "See you tomorrow",
+    "summary": "Chick-fil-A sells chicken sandwiches, entrées, breakfast, salads, and catering, offered for pickup or delivery to customers who want quick, made-to-order meals.",
+    "slogan": null,
     "colors": [
       "#DD0031",
       "#004F71",
       "#414042"
     ],
     "tone": [
-      "warm",
-      "festive",
-      "friendly",
-      "inviting"
+      "Warm",
+      "Friendly",
+      "Festive",
+      "Straightforward"
     ],
     "products": [
       "Spicy Chick-fil-A® Sauce",
+      "Chick-fil-A Chick-n-Strips®",
+      "Chick-fil-A® Chicken Sandwich",
+      "Cobb Salad",
       "Peppermint Chip Milkshake",
-      "Peppermint Cream Cold Brew",
-      "Choose Chick-fil-A® Catering",
-      "Chick-fil-A® Chicken Sandwich"
+      "Peppermint Cream Cold Brew"
     ],
-    "homepage_feature": "Order pickup, delivery, or catering, with a promotion for the Spicy Chick-fil-A® Sauce and Chick-n-Strips® meal under the \"See you tomorrow\" headline."
+    "homepage_feature": "Ordering options: under the headline \"It's our pleasure to serve you again soon,\" the hero promotes Order pickup, Order delivery, and Order catering, shown beside a tray of chicken bites."
   }
 }

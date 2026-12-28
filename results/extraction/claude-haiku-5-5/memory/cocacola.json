@@ -2,12 +2,13 @@
   "id": "cocacola",
   "variant": "memory",
   "model": "claude-haiku-5-5",
-  "seconds": 4.03,
-  "input_tokens": 786,
-  "output_tokens": 840,
+  "seconds": 4.5,
+  "input_tokens": 947,
+  "output_tokens": 978,
+  "attempts": 1,
   "profile": {
-    "summary": "Coca-Cola sells carbonated soft drinks and other non-alcoholic beverages to consumers worldwide, including mainstream and low- or no-sugar variants.",
-    "slogan": "Taste the Feeling",
+    "summary": "Coca-Cola makes and markets nonalcoholic sparkling soft drinks and other beverages for a broad, global consumer audience of all ages.",
+    "slogan": null,
     "colors": [
       "#F40009",
       "#FFFFFF",
@@ -15,17 +16,17 @@
     ],
     "tone": [
       "optimistic",
-      "playful",
-      "refreshing",
-      "inclusive"
+      "joyful",
+      "friendly",
+      "classic"
     ],
     "products": [
       "Coca-Cola",
-      "Diet Coke",
       "Coca-Cola Zero Sugar",
+      "Diet Coke",
       "Sprite",
       "Fanta"
     ],
-    "homepage_feature": "Projected, not observed: likely a hero campaign for the flagship Coca-Cola beverage or a seasonal/holiday promotion, since the site has historically led with product and campaign content."
+    "homepage_feature": "Uncertain. A December 2026 homepage would most likely feature a holiday or festive seasonal campaign promoting Coca-Cola, but I have no knowledge of the actual page on that date."
   }
 }

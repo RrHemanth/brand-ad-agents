@@ -2,31 +2,31 @@
   "id": "panera",
   "variant": "full",
   "model": "claude-haiku-5-5",
-  "seconds": 2.14,
-  "input_tokens": 7392,
-  "output_tokens": 447,
+  "seconds": 4.25,
+  "input_tokens": 7535,
+  "output_tokens": 1051,
+  "attempts": 1,
   "profile": {
-    "summary": "Panera Bread sells bakery-café breakfast, bagels, sandwiches, soups, salads, and coffee, with ordering, catering, gift cards, and MyPanera rewards offered to everyday customers.",
-    "slogan": "Every bite brings you closer to FREE",
+    "summary": "Panera Bread sells bakery-café breakfast and lunch items, bagels, pastries, and coffee and drinks to customers who order for pickup, delivery, or catering and join its MyPanera rewards program.",
+    "slogan": null,
     "colors": [
       "#576C1D",
       "#E0EB60",
       "#F5F3E6"
     ],
     "tone": [
-      "Warm",
       "Friendly",
-      "Inviting",
-      "Playful"
+      "Playful",
+      "Approachable",
+      "Warm"
     ],
     "products": [
       "Wake-Up BLT Asiago Everything Bagel Stack",
       "Chipotle Chicken Egg & Avo",
       "Island Mango Energy Refresher",
       "Pistachio White Chocolate Mocha Latte",
-      "You Pick Two®",
-      "PB&J Cookie 4-Pack"
+      "Peppermint White Chocolate Mocha Latte"
     ],
-    "homepage_feature": "A \"FROM ZZZ TO mmm\" promotion for the Wake-Up BLT Asiago Everything Bagel Stack, with a \"Start an Order\" button."
+    "homepage_feature": "A hero banner titled \"FROM ZZZ TO mmm\" promoting the Wake-Up BLT Asiago Everything Bagel Stack, with a \"Start an Order\" button."
   }
 }

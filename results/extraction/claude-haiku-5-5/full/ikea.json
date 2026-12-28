@@ -2,29 +2,30 @@
   "id": "ikea",
   "variant": "full",
   "model": "claude-haiku-5-5",
-  "seconds": 6.28,
-  "input_tokens": 9886,
-  "output_tokens": 1168,
+  "seconds": 6.14,
+  "input_tokens": 10029,
+  "output_tokens": 1063,
+  "attempts": 1,
   "profile": {
-    "summary": "IKEA sells affordable home furnishings and home goods to shoppers furnishing their homes, with promotions such as the Winter Sale and IKEA Family member savings.",
+    "summary": "IKEA sells affordable home furnishings, home decor and home goods to shoppers in the US, both online and in-store.",
     "slogan": null,
     "colors": [
-      "#CC0008",
       "#007CC1",
-      "#111111"
+      "#CC0008"
     ],
     "tone": [
-      "Direct",
-      "Value-driven",
-      "Warm"
+      "Affordable",
+      "Friendly",
+      "Practical",
+      "Value-focused"
     ],
     "products": [
       "BILLY",
-      "LACK",
-      "KURA",
+      "KURA reversible twin bed",
+      "LACK wall shelf",
       "TROFAST",
-      "BESTÅ"
+      "STORKLINTA 6-drawer dresser"
     ],
-    "homepage_feature": "Promotes the IKEA Winter Sale, with up to 50% off savings on hundreds of items, plus extra deals in-store."
+    "homepage_feature": "The IKEA Winter Sale, led by a large \"Up to 50% off\" banner promoting hundreds of discounted items, with tiles for sofas and armchairs, rugs and textiles, TROFAST toy storage, and desks."
   }
 }

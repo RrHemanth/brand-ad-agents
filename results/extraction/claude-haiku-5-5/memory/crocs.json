@@ -2,29 +2,29 @@
   "id": "crocs",
   "variant": "memory",
   "model": "claude-haiku-5-5",
-  "seconds": 5.06,
-  "input_tokens": 783,
-  "output_tokens": 950,
+  "seconds": 5.47,
+  "input_tokens": 944,
+  "output_tokens": 1068,
+  "attempts": 1,
   "profile": {
-    "summary": "Crocs sells casual footwear, including its signature clogs and sandals, plus Jibbitz charms, to a broad consumer audience, from kids and families to fashion-forward adults.",
+    "summary": "Crocs sells casual clogs and sandals, plus related footwear and accessories, to a broad consumer audience looking for comfortable, expressive everyday shoes.",
     "slogan": null,
     "colors": [
       "#000000",
-      "#00A651",
-      "#FFFFFF"
+      "#00A651"
     ],
     "tone": [
       "playful",
       "bold",
-      "inclusive",
-      "irreverent"
+      "comfortable",
+      "expressive"
     ],
     "products": [
       "Classic Clog",
+      "Classic Platform Clog",
       "Crocband Clog",
-      "Brooklyn Low Wedge",
-      "Jibbitz Charms"
+      "Bayaband Clog"
     ],
-    "homepage_feature": "Likely seasonal new arrivals and collaboration or limited-edition drops, promoted as the main hero banner. This is a guess, since I cannot see the site as it will look in December 2026."
+    "homepage_feature": "Likely a holiday gifting or seasonal promotion (late December), featuring new arrivals and featured clog styles. This is a projection, not something I can verify for that date."
   }
 }

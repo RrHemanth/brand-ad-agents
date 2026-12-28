@@ -1,0 +1,29 @@
+{
+  "id": "nike",
+  "variant": "memory",
+  "model": "claude-haiku-5-5",
+  "seconds": 4.21,
+  "input_tokens": 782,
+  "output_tokens": 807,
+  "profile": {
+    "summary": "Nike sells athletic footwear, apparel, and equipment to athletes and sports fans, as well as everyday consumers who want performance-inspired sneakers and clothing.",
+    "slogan": "Just Do It",
+    "colors": [
+      "#111111",
+      "#FFFFFF"
+    ],
+    "tone": [
+      "bold",
+      "motivational",
+      "athletic",
+      "confident"
+    ],
+    "products": [
+      "Air Force 1",
+      "Air Jordan 1",
+      "Air Max 90",
+      "Pegasus"
+    ],
+    "homepage_feature": "Likely a full-width hero campaign promoting new seasonal releases and featured athletes, with links to new arrivals and key product categories. This is an inference from Nike's long-standing homepage pattern, not a record of the page on 2026-12-28."
+  }
+}

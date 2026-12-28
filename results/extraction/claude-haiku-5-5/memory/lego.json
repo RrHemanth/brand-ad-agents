@@ -2,30 +2,30 @@
   "id": "lego",
   "variant": "memory",
   "model": "claude-haiku-5-5",
-  "seconds": 4.91,
-  "input_tokens": 783,
-  "output_tokens": 933,
+  "seconds": 4.74,
+  "input_tokens": 944,
+  "output_tokens": 908,
+  "attempts": 1,
   "profile": {
-    "summary": "LEGO sells construction toy sets and building systems to children, families, and adult fans who enjoy creative building, licensed themes, and collectible sets.",
+    "summary": "LEGO sells construction toy sets and building-based play experiences to children, families, and adult fans of the brick.",
     "slogan": null,
     "colors": [
       "#D01012",
-      "#FFD500",
-      "#006CB7"
+      "#FFCD00",
+      "#0055BF"
     ],
     "tone": [
       "playful",
       "imaginative",
-      "inclusive",
-      "encouraging"
+      "family-friendly",
+      "creative"
     ],
     "products": [
       "LEGO Icons",
       "LEGO Technic",
       "LEGO Star Wars",
-      "LEGO Super Mario",
-      "LEGO Botanical Collection"
+      "LEGO City"
     ],
-    "homepage_feature": "Likely promotes new set releases and featured themes, such as LEGO Icons and licensed franchise sets, with links into shopping and building instructions. This is a projection from my existing knowledge, not a view of the live site."
+    "homepage_feature": "Likely a holiday gifting promotion featuring popular LEGO sets for the season. This is an estimate, since I cannot know the site's actual December 2026 layout."
   }
 }

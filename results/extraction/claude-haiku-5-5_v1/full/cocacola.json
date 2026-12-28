@@ -1,0 +1,31 @@
+{
+  "id": "cocacola",
+  "variant": "full",
+  "model": "claude-haiku-5-5",
+  "seconds": 5.17,
+  "input_tokens": 6072,
+  "output_tokens": 1175,
+  "profile": {
+    "summary": "Coca-Cola sells a wide range of sodas, juices, teas, and bottled waters, plus promotions and experiences, to consumers who want to find, buy, and enjoy its drinks.",
+    "slogan": null,
+    "colors": [
+      "#000000",
+      "#FFFFFF",
+      "#EEEEEE"
+    ],
+    "tone": [
+      "festive",
+      "upbeat",
+      "friendly",
+      "playful"
+    ],
+    "products": [
+      "Coca-Cola",
+      "Diet Coke",
+      "Sprite",
+      "vitaminwater",
+      "Simply"
+    ],
+    "homepage_feature": "Promotes the Coca-Cola Holiday Caravan, a holiday tour across North America, with a Learn More link. The hero carousel also features the Alaska holiday wheel sweepstakes."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "wendys",
+  "variant": "text",
+  "model": "claude-haiku-5-5",
+  "seconds": 5.73,
+  "input_tokens": 4376,
+  "output_tokens": 1347,
+  "profile": {
+    "summary": "Wendy's is a fast-food restaurant chain selling fresh, never frozen beef hamburgers, combo deals, Frosty desserts, kids' meals, and breakfast items to value-minded everyday customers, with app ordering and delivery.",
+    "slogan": "Home of Fresh, Never Frozen Beef Since 1969",
+    "colors": [
+      "#CE0323",
+      "#123653",
+      "#FEE960"
+    ],
+    "tone": [
+      "playful",
+      "cheeky",
+      "casual",
+      "value-focused"
+    ],
+    "products": [
+      "Dave's Single®",
+      "Dave's Double®",
+      "Frosty®",
+      "Peppermint Frosty Swirl®",
+      "Biggie Bag®",
+      "Wendy's Kids' Meal®"
+    ],
+    "homepage_feature": "A $7.99 combo deal (\"$7.99 FOR ALL THIS? YUP, THAT'S THE DEAL.\") featuring a Dave's Single®, a small Fry, and a small Soft Drink, with an Order Now button."
+  }
+}

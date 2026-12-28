@@ -2,18 +2,19 @@
   "id": "redbull",
   "variant": "memory",
   "model": "claude-haiku-5-5",
-  "seconds": 5.08,
-  "input_tokens": 784,
-  "output_tokens": 1054,
+  "seconds": 5.94,
+  "input_tokens": 945,
+  "output_tokens": 1182,
+  "attempts": 1,
   "profile": {
-    "summary": "Red Bull sells energy drinks and promotes an extreme-sports, motorsport, and media lifestyle to young, active adults.",
-    "slogan": "Red Bull gives you wings.",
+    "summary": "Red Bull sells energy drinks and related products to young adults and active consumers, supported by sports, music, and extreme-sports media and events.",
+    "slogan": "Red Bull gives you wings",
     "colors": [
       "#DB0A16",
-      "#041E42"
+      "#1F2D5C"
     ],
     "tone": [
-      "bold",
+      "Bold",
       "energetic",
       "adventurous",
       "irreverent"
@@ -21,9 +22,8 @@
     "products": [
       "Red Bull Energy Drink",
       "Red Bull Sugarfree",
-      "Red Bull Zero",
-      "Red Bull Summer Edition"
+      "Red Bull Editions"
     ],
-    "homepage_feature": "Unknown for December 2026. Based on past pattern, likely the core Red Bull Energy Drink range, possibly paired with sports or Red Bull Media House content."
+    "homepage_feature": "Likely a feature spotlighting Red Bull's sports, athletes, or events content (such as motorsport, extreme sports, or music), since that is the brand's usual homepage focus. This is an estimate, not a confirmed view of the 2026 site."
   }
 }

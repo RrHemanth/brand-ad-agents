@@ -2,11 +2,12 @@
   "id": "cocacola",
   "variant": "text",
   "model": "claude-haiku-5-5",
-  "seconds": 4.82,
-  "input_tokens": 4376,
-  "output_tokens": 1082,
+  "seconds": 4.71,
+  "input_tokens": 4519,
+  "output_tokens": 1105,
+  "attempts": 1,
   "profile": {
-    "summary": "Coca-Cola sells sodas, juices, teas, waters, and other drinks, and offers sweepstakes, promotions, and brand experiences to consumers, particularly fans and shoppers in the US.",
+    "summary": "Coca-Cola sells sodas, juices, teas, and bottled waters, along with promotions, sweepstakes, and brand experiences for drink fans in the United States.",
     "slogan": null,
     "colors": [
       "#000000",
@@ -17,16 +18,15 @@
       "festive",
       "playful",
       "upbeat",
-      "inviting"
+      "friendly"
     ],
     "products": [
-      "Coca-Cola",
-      "Diet Coke",
       "Sprite",
-      "Fanta",
       "vitaminwater",
-      "Simply"
+      "Simply",
+      "Diet Coke",
+      "Fanta"
     ],
-    "homepage_feature": "The Coca-Cola Holiday Caravan, a festive tour across North America, with a Learn More link."
+    "homepage_feature": "Promotes the Coca-Cola Holiday Caravan, which travels across North America bringing festive holiday joy, with a \"Learn More\" button."
   }
 }

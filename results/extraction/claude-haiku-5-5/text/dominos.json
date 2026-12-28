@@ -2,30 +2,30 @@
   "id": "dominos",
   "variant": "text",
   "model": "claude-haiku-5-5",
-  "seconds": 5.99,
-  "input_tokens": 4384,
-  "output_tokens": 1363,
+  "seconds": 5.85,
+  "input_tokens": 4527,
+  "output_tokens": 1370,
   "attempts": 1,
   "profile": {
-    "summary": "Domino's sells pizza, pasta, sandwiches, wings, and desserts through online ordering, delivery, and carryout for customers who want fast, hot food at home or on the go.",
+    "summary": "Domino's sells pizza, pasta, wings, and more through online ordering, delivery, and carryout, aimed at everyday customers looking for quick food and deals.",
     "slogan": null,
     "colors": [
       "#0077BD",
-      "#E70000"
+      "#E70000",
+      "#FEFAF6"
     ],
     "tone": [
-      "confident",
-      "friendly",
-      "enthusiastic",
-      "playful"
+      "Friendly",
+      "Direct",
+      "Value-focused"
     ],
     "products": [
-      "BUILD YOUR OWN DOMINO™",
+      "Domino™",
+      "Sweet Heat Smokehouse",
       "SPECIALTY PIZZAS",
       "OVEN-BAKED PASTAS",
-      "OVEN-BAKED SANDWICHES",
-      "BREADS"
+      "OVEN-BAKED SANDWICHES"
     ],
-    "homepage_feature": "A St. Jude Children's Research Hospital donation campaign, the 2026 St. Jude Thanks and Giving campaign, with a donation tracker showing 44% toward an $18 million goal, led by the headline \"The greatest gift is time.\""
+    "homepage_feature": "A St. Jude Children's Research Hospital donation campaign (\"The greatest gift is time\") with a donation tracker showing 44% toward an $18 million goal, alongside a prompt to join Domino's Rewards."
   }
 }

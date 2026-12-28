@@ -2,11 +2,12 @@
   "id": "ikea",
   "variant": "text",
   "model": "claude-haiku-5-5",
-  "seconds": 6.66,
-  "input_tokens": 8190,
-  "output_tokens": 1451,
+  "seconds": 4.99,
+  "input_tokens": 8333,
+  "output_tokens": 912,
+  "attempts": 1,
   "profile": {
-    "summary": "IKEA sells affordable home furnishings, home decor, and home goods, both online and in-store, to shoppers in the USA.",
+    "summary": "IKEA sells affordable home furnishings, home decor and home goods to U.S. shoppers furnishing and organizing their homes.",
     "slogan": null,
     "colors": [
       "#007CC1",
@@ -14,17 +15,18 @@
       "#111111"
     ],
     "tone": [
-      "value-focused",
-      "practical",
-      "friendly",
-      "inviting"
+      "Affordable",
+      "Practical",
+      "Friendly",
+      "Value-focused"
     ],
     "products": [
-      "TROFAST Storage combination with boxes, room divider/light white stained pine white, 36 5/8x17 3/8x35 7/8 \"",
-      "BESTÅ Storage combination with doors, white/Björköviken oak veneer, 47 1/4x16 1/2x76 \"",
-      "KRAMPHULT Armrest tray, white/metal",
-      "SOLVINDEN LED portable lamp, battery operated outdoor/orange"
+      "BILLY",
+      "BESTÅ",
+      "TROFAST",
+      "KRAMPHULT",
+      "SOLVINDEN"
     ],
-    "homepage_feature": "The IKEA Winter Sale, headlined by \"Up to 50% off\" savings on hundreds of items, with extra deals in-store and IKEA Family member discounts."
+    "homepage_feature": "The IKEA Winter Sale, headlined \"Up to 50% off\" on hundreds of items, with category deals such as sofas, rugs, desks and storage, plus IKEA Family member savings."
   }
 }

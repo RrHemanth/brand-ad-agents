@@ -2,30 +2,29 @@
   "id": "apple",
   "variant": "text",
   "model": "claude-haiku-5-5",
-  "seconds": 4.75,
-  "input_tokens": 6442,
-  "output_tokens": 1033,
+  "seconds": 4.05,
+  "input_tokens": 6585,
+  "output_tokens": 965,
+  "attempts": 1,
   "profile": {
-    "summary": "Apple sells consumer hardware (iPhone, iPad, Mac, Apple Watch, AirPods, Apple Home accessories), plus services such as Apple Card, Apple Upgrade, and streaming entertainment, to individual shoppers.",
+    "summary": "Apple sells consumer technology, including iPhone, iPad, Mac, Apple Watch, and AirPods, along with services such as Apple Card, Apple One, and streaming, to individual consumers and families.",
     "slogan": null,
     "colors": [
       "#000000",
-      "#F5F5F7",
-      "#0071E3"
+      "#0071E3",
+      "#1D1D1F"
     ],
     "tone": [
-      "concise",
       "confident",
-      "friendly",
-      "minimal"
+      "minimal",
+      "playful"
     ],
     "products": [
-      "iPhone",
       "Apple Watch Series 12",
       "AirPods Pro 3",
-      "iPad",
-      "MacBook Neo"
+      "MacBook Neo",
+      "iPad"
     ],
-    "homepage_feature": "Promotes the iPhone lineup, with the line \"Meet the most powerful iPhone lineup ever.\" and a \"Shop iPhone\" link, plus an offer of 3 months of Apple One free with any new iPhone, iPad, or Mac."
+    "homepage_feature": "The first main section promotes the iPhone lineup, with the headline \"Meet the most powerful iPhone lineup ever.\" and a Learn more / Shop iPhone call to action."
   }
 }

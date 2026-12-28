@@ -1,0 +1,31 @@
+{
+  "id": "starbucks",
+  "variant": "memory",
+  "model": "claude-haiku-5-5",
+  "seconds": 4.19,
+  "input_tokens": 784,
+  "output_tokens": 838,
+  "profile": {
+    "summary": "Starbucks sells coffee, tea, and cold and blended beverages, plus food and merchandise, through its cafés and app, to coffee drinkers and loyalty members on the go.",
+    "slogan": null,
+    "colors": [
+      "#006241",
+      "#1E3932",
+      "#D4E9E2"
+    ],
+    "tone": [
+      "warm",
+      "welcoming",
+      "inspiring",
+      "approachable"
+    ],
+    "products": [
+      "Pike Place Roast",
+      "Caramel Macchiato",
+      "Cold Brew",
+      "Iced Brown Sugar Oatmilk Shaken Espresso",
+      "Frappuccino"
+    ],
+    "homepage_feature": "Likely a seasonal or limited-time menu promotion, such as winter holiday drinks or a New Year offer, with a prompt to order or join Starbucks Rewards. This is a guess; I cannot see the site as it will look on 2026-12-28."
+  }
+}

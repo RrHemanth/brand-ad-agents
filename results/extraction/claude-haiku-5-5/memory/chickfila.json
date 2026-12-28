@@ -2,29 +2,31 @@
   "id": "chickfila",
   "variant": "memory",
   "model": "claude-haiku-5-5",
-  "seconds": 5.36,
-  "input_tokens": 787,
-  "output_tokens": 1092,
+  "seconds": 4.99,
+  "input_tokens": 948,
+  "output_tokens": 1106,
+  "attempts": 1,
   "profile": {
-    "summary": "Chick-fil-A is a quick-service restaurant chain selling chicken sandwiches, nuggets, and related meals to families, busy professionals, and anyone wanting fast, friendly service through restaurants, drive-thru, and its mobile app.",
-    "slogan": "Eat Mor Chikin",
+    "summary": "Chick-fil-A is a quick-service restaurant chain selling chicken sandwiches, nuggets, and related meals to families and fast-food customers.",
+    "slogan": null,
     "colors": [
       "#E51636",
       "#FFFFFF"
     ],
     "tone": [
       "friendly",
-      "hospitable",
-      "wholesome",
-      "polite"
+      "polite",
+      "playful",
+      "warm"
     ],
     "products": [
       "Chick-fil-A Chicken Sandwich",
       "Chick-fil-A Nuggets",
       "Waffle Potato Fries",
       "Spicy Deluxe Sandwich",
-      "Chick-fil-A Cool Wrap"
+      "Chick-n-Strips",
+      "Cool Wrap"
     ],
-    "homepage_feature": "Likely promotion of the menu and ordering options, such as mobile app ordering, rewards, or a seasonal or limited-time menu item. I cannot know the actual December 2026 homepage."
+    "homepage_feature": "Unknown. I cannot know what the homepage promotes on 2026-12-28 from my own knowledge; it may be a seasonal or app-based promotion, but I have no confirmed information."
   }
 }

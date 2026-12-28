@@ -2,22 +2,23 @@
   "id": "dyson",
   "variant": "memory",
   "model": "claude-haiku-5-5",
-  "seconds": 5.02,
-  "input_tokens": 783,
-  "output_tokens": 1007,
+  "seconds": 4.38,
+  "input_tokens": 944,
+  "output_tokens": 910,
+  "attempts": 1,
   "profile": {
-    "summary": "Dyson designs and sells premium, engineered home appliances, including cordless vacuums, hair care tools, air purifiers, and fans, to consumers who want high-performance technology for everyday home care.",
+    "summary": "Dyson designs and sells premium engineered home appliances, including vacuums, hair care tools, and air purifiers, for consumers who want high-performance technology in their homes.",
     "slogan": null,
     "colors": [
-      "#FFD200",
-      "#1A1A1A",
-      "#8C8C8C"
+      "#000000",
+      "#FFFFFF",
+      "#7B2CBF"
     ],
     "tone": [
-      "innovative",
-      "technical",
-      "premium",
-      "confident"
+      "Technical",
+      "Precise",
+      "Innovative",
+      "Premium"
     ],
     "products": [
       "Dyson V15 Detect",
@@ -25,6 +26,6 @@
       "Dyson Supersonic",
       "Dyson Purifier Hot+Cool"
     ],
-    "homepage_feature": "Likely a hero banner promoting Dyson's newest flagship product, probably a cordless vacuum or hair care launch, based on the pattern of its past homepages. I cannot see the site as it would look on 2026-12-28, so this is an estimate."
+    "homepage_feature": "Unknown for 2026-12-28. Most likely a showcase of Dyson's newest flagship product or a holiday gift promotion, since I cannot see the site's future content."
   }
 }

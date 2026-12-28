@@ -1,0 +1,32 @@
+{
+  "id": "nike",
+  "variant": "full",
+  "model": "claude-haiku-5-5",
+  "seconds": 5.38,
+  "input_tokens": 11012,
+  "output_tokens": 1043,
+  "attempts": 1,
+  "profile": {
+    "summary": "Nike sells athletic footwear, apparel, and accessories for running, training, basketball, and outdoor activity to athletes and active shoppers.",
+    "slogan": "Just Do It.",
+    "colors": [
+      "#111111",
+      "#FFFFFF",
+      "#F3F3F3"
+    ],
+    "tone": [
+      "bold",
+      "energetic",
+      "direct",
+      "inspirational"
+    ],
+    "products": [
+      "Air Jordan 4 “Pink Thunder”",
+      "Air Jordan 10 Retro “Sacramento”",
+      "Nike Vapor Edge Kobe 6",
+      "Tatum 5 \"Snow Fight\"",
+      "Nike Zoom Vomero 5"
+    ],
+    "homepage_feature": "Winter Running Picks: a hero banner promoting running gear for cold-weather runs (\"Everything you need for every mile.\") with a Shop button."
+  }
+}
