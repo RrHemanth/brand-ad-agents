@@ -1,0 +1,46 @@
+{
+  "id": "chickfila",
+  "system": "baseline",
+  "mode": "nobrief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 4196,
+  "output_tokens": 368,
+  "claims": [
+    {
+      "claim": "Chick-fil-A offers pickup",
+      "verdict": "supported",
+      "evidence": "Chick-fil-A – Delicious Chicken Sandwiches & More for Pickup or Delivery",
+      "quote_found": true
+    },
+    {
+      "claim": "Chick-fil-A offers delivery",
+      "verdict": "supported",
+      "evidence": "Chick-fil-A – Delicious Chicken Sandwiches & More for Pickup or Delivery",
+      "quote_found": true
+    },
+    {
+      "claim": "Chick-fil-A offers catering",
+      "verdict": "supported",
+      "evidence": "order Chick-fil-A® Catering to make get-togethers easy and guests pleased.",
+      "quote_found": true
+    },
+    {
+      "claim": "Chicken bites (nuggets) are available, festive and ready to share",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
+    },
+    {
+      "claim": "Food is all made to order",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
+    },
+    {
+      "claim": "You can order pickup, delivery, or catering today",
+      "verdict": "supported",
+      "evidence": "Order catering",
+      "quote_found": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dyson",
+  "system": "baseline",
+  "input_tokens": 853,
+  "output_tokens": 300,
+  "items": [
+    {
+      "item": "Buy Now, Pay Later",
+      "covered": true
+    },
+    {
+      "item": "Free shipping",
+      "covered": true
+    },
+    {
+      "item": "Price match promise",
+      "covered": false
+    }
+  ]
+}

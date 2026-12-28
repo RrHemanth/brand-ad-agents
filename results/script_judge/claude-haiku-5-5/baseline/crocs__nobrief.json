@@ -3,59 +3,41 @@
   "system": "baseline",
   "mode": "nobrief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 5774,
-  "output_tokens": 464,
+  "input_tokens": 5760,
+  "output_tokens": 355,
   "claims": [
     {
-      "claim": "Crocs has a New Year, New Trends campaign/collection",
+      "claim": "Crocs is promoting a \"New Year. New Trends.\" campaign",
       "verdict": "supported",
       "evidence": "New Year. New Trends.",
       "quote_found": true
     },
     {
-      "claim": "Metallic and sparkle styles are available now",
+      "claim": "Metallic and sparkle styles are trending/available",
       "verdict": "supported",
       "evidence": "Metallics, sparkle, and personality are in.",
       "quote_found": true
     },
     {
-      "claim": "Crocs offers metallic styles (e.g., metallic clogs)",
+      "claim": "Metallic styles are available, e.g., metallic clogs",
       "verdict": "supported",
       "evidence": "Classic Tinted Metallic Clog",
       "quote_found": true
     },
     {
-      "claim": "Styles feature sequins",
-      "verdict": "unsupported",
-      "evidence": "",
-      "quote_found": false
-    },
-    {
-      "claim": "The metallic/sparkle styles offer all-day comfort",
-      "verdict": "unsupported",
-      "evidence": "",
-      "quote_found": false
-    },
-    {
-      "claim": "You can add charms to personalize your Crocs",
+      "claim": "Jibbitz charms can be added to personalize/make each pair yours",
       "verdict": "supported",
       "evidence": "Make it Yours with Jibbitz™ Charms",
       "quote_found": true
     },
     {
-      "claim": "You can add pearls to your Crocs",
-      "verdict": "unsupported",
-      "evidence": "",
-      "quote_found": false
-    },
-    {
-      "claim": "Comfort Reigns is a Crocs tagline/campaign",
+      "claim": "Comfort reigns",
       "verdict": "supported",
       "evidence": "Comfort Reigns",
       "quote_found": true
     },
     {
-      "claim": "You can shop the trends at Crocs",
+      "claim": "Viewers can shop the trends now on the site",
       "verdict": "supported",
       "evidence": "Shop the Trends",
       "quote_found": true

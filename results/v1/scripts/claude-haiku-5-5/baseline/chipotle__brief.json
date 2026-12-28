@@ -1,0 +1,65 @@
+{
+  "id": "chipotle",
+  "system": "baseline",
+  "mode": "brief",
+  "query": "promote Chipotle Rewards and the free food members can earn",
+  "passages": [],
+  "errors": [],
+  "input_tokens": 7141,
+  "output_tokens": 2323,
+  "attempts": 2,
+  "script": {
+    "focus": "Chipotle Rewards and the free food members can earn",
+    "scenes": [
+      {
+        "seconds": 4,
+        "image_id": "image:chipotle/home/003.png",
+        "on_screen_text": "Good news for Chipotle fans",
+        "voiceover": "Your next favorite meal could be free.",
+        "claims": [
+          {
+            "text": "A Chipotle meal could be free through Chipotle Rewards.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:chipotle/home/001.png",
+        "on_screen_text": "Earn free food with Chipotle Rewards",
+        "voiceover": "Join Chipotle Rewards and earn free food on orders you already love.",
+        "claims": [
+          {
+            "text": "Chipotle Rewards members can earn free food.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:chipotle/home/011.jpg",
+        "on_screen_text": "Sign up and start earning today",
+        "voiceover": "Sign up for Chipotle Rewards and start earning today.",
+        "claims": [
+          {
+            "text": "Chipotle Rewards sign-up is available now.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": null,
+        "on_screen_text": "Your next free meal is waiting",
+        "voiceover": "Your next free meal is waiting.",
+        "claims": [
+          {
+            "text": "A free meal is available to Chipotle Rewards members.",
+            "source": "none"
+          }
+        ]
+      }
+    ],
+    "cta": "Join Chipotle Rewards today."
+  }
+}

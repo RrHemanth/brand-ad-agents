@@ -1,0 +1,34 @@
+{
+  "id": "krispykreme",
+  "system": "baseline",
+  "mode": "nobrief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 5258,
+  "output_tokens": 373,
+  "claims": [
+    {
+      "claim": "Krispy Kreme offers Holiday Doughnuts to explore",
+      "verdict": "supported",
+      "evidence": "Explore our Holiday Doughnuts",
+      "quote_found": true
+    },
+    {
+      "claim": "There are four holiday flavors: Original Glazed, Caramel Toffee Cheesecake, Sugar Cookie and Hot Cocoa",
+      "verdict": "supported",
+      "evidence": "ORIGINAL GLAZED DOUGHNUT\nCARAMEL TOFFEE CHEESECAKE DOUGHNUT\nSUGAR COOKIE DOUGHNUT\nHOT COCOA DOUGHNUT",
+      "quote_found": true
+    },
+    {
+      "claim": "Holiday doughnuts are available now / today",
+      "verdict": "supported",
+      "evidence": "AVAILABLE NOW!",
+      "quote_found": true
+    },
+    {
+      "claim": "Doughnuts can be bought by the box (grab a box)",
+      "verdict": "supported",
+      "evidence": "Share a dozen and make every celebration a little merrier!",
+      "quote_found": true
+    }
+  ]
+}

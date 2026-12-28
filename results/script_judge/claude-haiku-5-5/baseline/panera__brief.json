@@ -3,67 +3,49 @@
   "system": "baseline",
   "mode": "brief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 5529,
-  "output_tokens": 501,
+  "input_tokens": 5499,
+  "output_tokens": 387,
   "claims": [
     {
-      "claim": "MyPanera is a rewards program you can join",
-      "verdict": "supported",
-      "evidence": "MYPANERA REWARDS",
-      "quote_found": true
-    },
-    {
-      "claim": "You can join MyPanera today / sign up now",
+      "claim": "Panera has a rewards program called MyPanera that customers can join",
       "verdict": "supported",
       "evidence": "Become a member and start earning rewards today.",
       "quote_found": true
     },
     {
-      "claim": "Panera offers coffee",
+      "claim": "MyPanera members earn rewards/points on visits (every visit counts)",
       "verdict": "supported",
-      "evidence": "Coffee & Hot Tea",
+      "evidence": "Earn 10 points for every $1 you spend",
       "quote_found": true
     },
     {
-      "claim": "Panera offers bakery items",
+      "claim": "New MyPanera members get a welcome offer",
       "verdict": "supported",
-      "evidence": "Bakery",
+      "evidence": "Get 500 bonus points with your first purchase. Offer valid for 14 days.",
       "quote_found": true
     },
     {
-      "claim": "Panera offers sandwiches",
-      "verdict": "supported",
-      "evidence": "Chipotle Chicken, Egg & Avo Sandwich",
-      "quote_found": true
-    },
-    {
-      "claim": "Orders can be placed for pickup",
+      "claim": "You can order from Panera for pickup",
       "verdict": "supported",
       "evidence": "Rapid Pick-Up",
       "quote_found": true
     },
     {
-      "claim": "Orders can be placed for delivery",
+      "claim": "You can order from Panera for delivery",
       "verdict": "supported",
       "evidence": "Delivery",
       "quote_found": true
     },
     {
-      "claim": "Catering is available",
-      "verdict": "supported",
-      "evidence": "Catering",
-      "quote_found": true
+      "claim": "Panera offers warm and toasty food items",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
     },
     {
-      "claim": "MyPanera rewards members can treat themselves / get rewards (redeem for free items)",
+      "claim": "Joining MyPanera is available today / sign-up is open now",
       "verdict": "supported",
-      "evidence": "Redeem for FREE Panera faves.",
-      "quote_found": true
-    },
-    {
-      "claim": "Menu items can be customized to the customer's preference (\"your way\")",
-      "verdict": "supported",
-      "evidence": "Customize to choose your bread.",
+      "evidence": "Join Now",
       "quote_found": true
     }
   ]

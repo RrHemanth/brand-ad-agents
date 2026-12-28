@@ -1,0 +1,65 @@
+{
+  "id": "starbucks",
+  "system": "baseline",
+  "mode": "brief",
+  "query": "promote the holiday bakery treats",
+  "passages": [],
+  "errors": [],
+  "input_tokens": 7384,
+  "output_tokens": 2569,
+  "attempts": 2,
+  "script": {
+    "focus": "Holiday bakery treats at Starbucks: snowman sugar cookies, cranberry bliss bars, and cheese danish",
+    "scenes": [
+      {
+        "seconds": 3,
+        "image_id": "image:starbucks/home/004.jpg",
+        "on_screen_text": "Holiday bakery treats are here",
+        "voiceover": "Warm up the season with holiday bakery.",
+        "claims": [
+          {
+            "text": "Holiday bakery treats are available at Starbucks.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "Snowman cookies, cranberry bliss, cheese danish",
+        "voiceover": "Snowman sugar cookies, cranberry bliss bars, and cheese danish, baked for the season.",
+        "claims": [
+          {
+            "text": "Snowman sugar cookies, cranberry bliss bars, and cheese danish are offered as holiday treats.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:starbucks/home/002.jpg",
+        "on_screen_text": "Pair with a festive holiday drink",
+        "voiceover": "Pair them with a festive holiday drink.",
+        "claims": [
+          {
+            "text": "Festive holiday drinks are available at Starbucks.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "Holiday bakery treats, now at Starbucks",
+        "voiceover": "Stop in and treat yourself today.",
+        "claims": [
+          {
+            "text": "Holiday bakery treats can be enjoyed at Starbucks cafés.",
+            "source": "none"
+          }
+        ]
+      }
+    ],
+    "cta": "Find holiday bakery treats at Starbucks"
+  }
+}

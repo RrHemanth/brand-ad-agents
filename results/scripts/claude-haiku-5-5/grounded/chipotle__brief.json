@@ -38,62 +38,58 @@
     ]
   ],
   "errors": [],
-  "input_tokens": 10908,
-  "output_tokens": 3584,
+  "input_tokens": 11446,
+  "output_tokens": 3779,
   "attempts": 2,
   "script": {
-    "focus": "Chipotle Rewards: free food members can earn",
+    "focus": "Chipotle Rewards and the free food members can earn",
     "scenes": [
       {
         "seconds": 3,
         "image_id": "image:chipotle/home/003.png",
-        "on_screen_text": "Good food adds up with Chipotle",
-        "voiceover": "Good food adds up with Chipotle.",
-        "claims": []
+        "on_screen_text": "Free food adds up with Chipotle Rewards",
+        "voiceover": "Free food adds up with Chipotle Rewards.",
+        "claims": [
+          {
+            "text": "Chipotle Rewards members can earn points redeemable for free food.",
+            "source": "passage:chipotle/page_3/6"
+          }
+        ]
       },
       {
         "seconds": 4,
-        "image_id": "image:chipotle/home/001.png",
-        "on_screen_text": "Join Chipotle Rewards in the app or online",
-        "voiceover": "Join Chipotle Rewards on the app or website. Every $1 spent earns 10 points.",
+        "image_id": "image:chipotle/home/011.jpg",
+        "on_screen_text": "Earn 10 points per dollar spent",
+        "voiceover": "Sign up in the app. Earn 10 points per dollar spent.",
         "claims": [
           {
-            "text": "Chipotle Rewards is joined by signing up through the app or website.",
+            "text": "You can sign up for Chipotle Rewards through the app or website.",
             "source": "passage:chipotle/page_3/6"
           },
           {
-            "text": "Members earn 10 points per $1 spent.",
+            "text": "Members earn 10 points per $1 spent on every order.",
             "source": "passage:chipotle/page_3/6"
           }
         ]
       },
       {
-        "seconds": 5,
-        "image_id": "image:chipotle/home/002.png",
-        "on_screen_text": "Free chips & guac at sign-up*",
-        "voiceover": "Redeem points for free entrées and burritos. Chips and guac at sign-up.",
+        "seconds": 4,
+        "image_id": "image:chipotle/page_2/019.png",
+        "on_screen_text": "Redeem for free entrée or burrito",
+        "voiceover": "Redeem points for a free entrée or burrito.",
         "claims": [
           {
-            "text": "Points can be redeemed for free food such as a free entrée or free burrito.",
+            "text": "Points can be redeemed for a free Chipotle entrée or a free burrito.",
             "source": "passage:chipotle/page_3/6"
-          },
-          {
-            "text": "New members get free chips and guac at sign-up, with a 5 minute purchase required.",
-            "source": "passage:chipotle/page_3/0"
           }
         ]
       },
       {
-        "seconds": 3,
-        "image_id": null,
-        "on_screen_text": "*5 min purchase required at sign-up",
-        "voiceover": "Start earning free food today.",
-        "claims": [
-          {
-            "text": "Free chips and guac at sign-up requires a 5 minute purchase.",
-            "source": "passage:chipotle/page_3/0"
-          }
-        ]
+        "seconds": 4,
+        "image_id": "image:chipotle/home/009.png",
+        "on_screen_text": "Join Chipotle Rewards today",
+        "voiceover": "Join Chipotle Rewards today.",
+        "claims": []
       }
     ],
     "cta": "Join Chipotle Rewards today."

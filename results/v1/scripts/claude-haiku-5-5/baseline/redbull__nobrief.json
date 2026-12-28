@@ -1,0 +1,60 @@
+{
+  "id": "redbull",
+  "system": "baseline",
+  "mode": "nobrief",
+  "query": "A seasonal \"Sleigh the season\" banner promoting a holiday gift-sorting game, where players can climb a leaderboard for a chance to win a VIP experience at Red Bull Cliff Diving, with a Learn More button.",
+  "passages": [],
+  "errors": [],
+  "input_tokens": 7424,
+  "output_tokens": 2466,
+  "attempts": 2,
+  "script": {
+    "focus": "Sleigh the season holiday banner promoting a gift-sorting game with a leaderboard chance to win a VIP experience at Red Bull Cliff Diving",
+    "scenes": [
+      {
+        "seconds": 3,
+        "image_id": "image:redbull/home/005.webp",
+        "on_screen_text": "Sleigh the season",
+        "voiceover": "Red Bull gives you wiiings this holiday season.",
+        "claims": []
+      },
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "Sort gifts. Climb the leaderboard.",
+        "voiceover": "Play our holiday gift-sorting game and climb the leaderboard.",
+        "claims": [
+          {
+            "text": "Red Bull offers a holiday gift-sorting game with a leaderboard.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:redbull/page_4/002.jpg",
+        "on_screen_text": "Win a VIP experience at Cliff Diving",
+        "voiceover": "Top the board for a chance to win a VIP trip to Red Bull Cliff Diving.",
+        "claims": [
+          {
+            "text": "Top leaderboard players have a chance to win a VIP experience at Red Bull Cliff Diving.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "Tap Learn More to play",
+        "voiceover": "Learn more today.",
+        "claims": [
+          {
+            "text": "A Learn More button is available on the banner.",
+            "source": "none"
+          }
+        ]
+      }
+    ],
+    "cta": "Tap Learn More to play."
+  }
+}

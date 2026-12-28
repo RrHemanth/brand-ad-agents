@@ -3,43 +3,31 @@
   "system": "baseline",
   "mode": "brief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 8111,
-  "output_tokens": 380,
+  "input_tokens": 8099,
+  "output_tokens": 300,
   "claims": [
     {
-      "claim": "IKEA Family members get member savings on furniture picks",
+      "claim": "IKEA Family members get savings on iconic furniture",
       "verdict": "supported",
       "evidence": "Save on iconic IKEA finds in-store and online thru 1/10",
       "quote_found": true
     },
     {
-      "claim": "The offer runs through 1/10",
+      "claim": "The member savings are available in store and online",
+      "verdict": "supported",
+      "evidence": "IKEA Family and Business Network member offer valid online and in-store thru 1/10/27.",
+      "quote_found": true
+    },
+    {
+      "claim": "Member savings run through January 10",
       "verdict": "supported",
       "evidence": "Save $14 on white BILLY bookcase (31½×11×79½\") thru 1/10*",
       "quote_found": true
     },
     {
-      "claim": "Savings are on iconic furniture picks",
+      "claim": "IKEA Family deals are available to shop now at IKEA",
       "verdict": "supported",
-      "evidence": "Save on iconic IKEA finds in-store and online thru 1/10",
-      "quote_found": true
-    },
-    {
-      "claim": "Savings apply to picks for every room in the home",
-      "verdict": "unsupported",
-      "evidence": "",
-      "quote_found": false
-    },
-    {
-      "claim": "You can join IKEA Family",
-      "verdict": "supported",
-      "evidence": "Want more savings? Join IKEA Family for free!",
-      "quote_found": true
-    },
-    {
-      "claim": "Joining IKEA Family lets you save today",
-      "verdict": "supported",
-      "evidence": "Save an extra 10% on Winter Sale by joining IKEA Family!",
+      "evidence": "IKEA Family members save an additional 10% on sale items in-store only*",
       "quote_found": true
     }
   ]

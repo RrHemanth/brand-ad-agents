@@ -38,61 +38,49 @@
     ]
   ],
   "errors": [],
-  "input_tokens": 7270,
-  "output_tokens": 3229,
+  "input_tokens": 7640,
+  "output_tokens": 3368,
   "attempts": 2,
   "script": {
     "focus": "Krispy Kreme Rewards loyalty program",
     "scenes": [
       {
-        "seconds": 3,
-        "image_id": "image:krispykreme/home/010.jpg",
-        "on_screen_text": "Join Krispy Kreme Rewards",
-        "voiceover": "The craving is real. So are the rewards.",
+        "seconds": 5,
+        "image_id": "image:krispykreme/page_4/001.webp",
+        "on_screen_text": "Krispy Kreme Rewards",
+        "voiceover": "The crave is real. So are the rewards.",
         "claims": [
           {
-            "text": "Krispy Kreme Rewards is a program you can join.",
-            "source": "passage:krispykreme/page_4/1"
+            "text": "Krispy Kreme Rewards offers rewards to members.",
+            "source": "passage:krispykreme/page_4/12"
           }
         ]
       },
       {
-        "seconds": 4,
-        "image_id": "image:krispykreme/page_4/001.webp",
-        "on_screen_text": "10 points for every $1 spent",
-        "voiceover": "Earn 10 points per $1 in shop or on the app.",
+        "seconds": 5,
+        "image_id": "image:krispykreme/home/010.jpg",
+        "on_screen_text": "10 points per dollar, in shop or app",
+        "voiceover": "Earn 10 points for every dollar in shop or on the app.",
         "claims": [
           {
-            "text": "Members earn 10 points for every $1 spent in shop or on the app.",
+            "text": "Krispy Kreme Rewards members earn 10 points for every $1 spent in shop or on the app.",
             "source": "passage:krispykreme/page_4/5"
           }
         ]
       },
       {
-        "seconds": 4,
-        "image_id": "image:krispykreme/home/011.jpg",
-        "on_screen_text": "Points on every bite and sip",
-        "voiceover": "Every bite and sip earns points for free treats.",
-        "claims": [
-          {
-            "text": "Earn points with every bite and sip and turn them into free treats.",
-            "source": "passage:krispykreme/page_4/12"
-          }
-        ]
-      },
-      {
-        "seconds": 4,
+        "seconds": 5,
         "image_id": "image:krispykreme/home/009.jpg",
-        "on_screen_text": "Join today for a free doughnut",
-        "voiceover": "Join today, get a free doughnut on your next purchase.",
+        "on_screen_text": "Free doughnut when you join today",
+        "voiceover": "Join today for a free doughnut with your next purchase.",
         "claims": [
           {
-            "text": "Joining Krispy Kreme Rewards gets a free doughnut with your next purchase.",
+            "text": "Get a free doughnut with your next purchase when you join Krispy Kreme Rewards today.",
             "source": "passage:krispykreme/page_4/12"
           }
         ]
       }
     ],
-    "cta": "Join Krispy Kreme Rewards today"
+    "cta": "Join Krispy Kreme Rewards today."
   }
 }

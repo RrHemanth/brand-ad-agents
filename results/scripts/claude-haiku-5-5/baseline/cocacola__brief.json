@@ -5,51 +5,44 @@
   "query": "promote the year-long supply of favorite drinks sweepstakes",
   "passages": [],
   "errors": [],
-  "input_tokens": 4947,
-  "output_tokens": 2187,
+  "input_tokens": 5081,
+  "output_tokens": 2049,
   "attempts": 2,
   "script": {
-    "focus": "Coca-Cola sweepstakes offering a year-long supply of favorite drinks",
+    "focus": "Coca-Cola year-long supply of favorite drinks sweepstakes",
     "scenes": [
       {
-        "seconds": 4,
+        "seconds": 5,
         "image_id": "image:cocacola/home/001.png",
-        "on_screen_text": "Holiday cheer is rolling your way",
-        "voiceover": "Get ready for a festive surprise from Coca-Cola!",
+        "on_screen_text": "Holiday cheers: win a year of drinks",
+        "voiceover": "Holidays just got a whole lot sweeter.",
         "claims": []
       },
       {
-        "seconds": 4,
+        "seconds": 5,
         "image_id": "image:cocacola/home/005.png",
         "on_screen_text": "Win a year-long supply of favorites",
         "voiceover": "Enter the Coca-Cola sweepstakes for a year-long supply of your favorite drinks.",
         "claims": [
           {
-            "text": "The Coca-Cola sweepstakes offers a year-long supply of favorite drinks as a prize.",
+            "text": "The sweepstakes offers a year-long supply of favorite drinks.",
             "source": "none"
           }
         ]
       },
       {
-        "seconds": 4,
-        "image_id": "image:cocacola/home/002.png",
-        "on_screen_text": "Your favorite drinks, all year long",
-        "voiceover": "Your favorite drinks, all year long, with a little holiday sparkle.",
+        "seconds": 5,
+        "image_id": "image:cocacola/home/006.png",
+        "on_screen_text": "Enter the sweepstakes today",
+        "voiceover": "Sip, cheer, and stock up all year long.",
         "claims": [
           {
-            "text": "The sweepstakes prize is a year-long supply of favorite drinks.",
+            "text": "Drinks are supplied for a full year to the winner.",
             "source": "none"
           }
         ]
-      },
-      {
-        "seconds": 3,
-        "image_id": null,
-        "on_screen_text": "Enter the sweepstakes today",
-        "voiceover": "Enter today and cheer all year long.",
-        "claims": []
       }
     ],
-    "cta": "Enter the sweepstakes today"
+    "cta": "Enter the Coca-Cola sweepstakes today"
   }
 }

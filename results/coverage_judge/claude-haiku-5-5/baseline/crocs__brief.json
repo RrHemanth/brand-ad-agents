@@ -1,0 +1,20 @@
+{
+  "id": "crocs",
+  "system": "baseline",
+  "input_tokens": 881,
+  "output_tokens": 115,
+  "items": [
+    {
+      "item": "Unfurgettable Platform Clog",
+      "covered": false
+    },
+    {
+      "item": "Chalet Clog",
+      "covered": false
+    },
+    {
+      "item": "Classic Fuzz Scuff",
+      "covered": false
+    }
+  ]
+}

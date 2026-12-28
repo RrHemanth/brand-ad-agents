@@ -3,41 +3,35 @@
   "system": "baseline",
   "mode": "brief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 4324,
-  "output_tokens": 447,
+  "input_tokens": 4280,
+  "output_tokens": 348,
   "claims": [
     {
-      "claim": "Coca-Cola is running a sweepstakes viewers can enter",
+      "claim": "Coca-Cola is running a sweepstakes (a chance to win, entry available)",
       "verdict": "supported",
       "evidence": "Enter today for a chance to win 24 (or equivalent) of your favorite Coca‑Cola drinks a month for an entire year.",
       "quote_found": true
     },
     {
-      "claim": "The sweepstakes prize is a year-long supply of drinks",
+      "claim": "The prize is a year-long supply of drinks",
       "verdict": "supported",
       "evidence": "a year supply could be yours",
       "quote_found": true
     },
     {
-      "claim": "The prize covers your favorite drinks (a choice of drinks/brands)",
+      "claim": "The prize covers your favorite drinks / a variety of drinks (multiple brands)",
       "verdict": "supported",
-      "evidence": "From vitaminwater to Sprite, and so much more, a year supply could be yours.",
+      "evidence": "From vitaminwater to Sprite, and so much more",
       "quote_found": true
     },
     {
-      "claim": "You can enter the sweepstakes today / entry is currently open",
+      "claim": "You can enter the sweepstakes today / it is currently open",
       "verdict": "supported",
-      "evidence": "Enter today for a chance to win 24 (or equivalent) of your favorite Coca‑Cola drinks a month for an entire year.",
+      "evidence": "Enter today for a chance to win",
       "quote_found": true
     },
     {
-      "claim": "The prize has a holiday theme / is a holiday promotion with holiday sparkle",
-      "verdict": "unsupported",
-      "evidence": "",
-      "quote_found": false
-    },
-    {
-      "claim": "The sweepstakes is a holiday-season offer (festive surprise from Coca-Cola)",
+      "claim": "The sweepstakes is holiday-themed (Holiday cheers)",
       "verdict": "unsupported",
       "evidence": "",
       "quote_found": false

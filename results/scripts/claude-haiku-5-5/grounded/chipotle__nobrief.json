@@ -38,32 +38,20 @@
     ]
   ],
   "errors": [],
-  "input_tokens": 11561,
-  "output_tokens": 2985,
-  "attempts": 2,
+  "input_tokens": 21373,
+  "output_tokens": 4885,
+  "attempts": 3,
   "script": {
     "focus": "Chipotle New Year promotion: $0 delivery fee on Family Meals and entrées with code NEWYEAR",
     "scenes": [
       {
         "seconds": 3,
-        "image_id": "image:chipotle/page_2/019.png",
+        "image_id": "image:chipotle/home/001.png",
         "on_screen_text": "REAL FOOD. ZERO DELIVERY FEE.",
-        "voiceover": "Happy New Year from Chipotle. Real food, zero delivery fee.",
+        "voiceover": "Ring in the New Year with real food.",
         "claims": [
           {
-            "text": "REAL FOOD. ZERO DELIVERY FEE. is the promotion headline.",
-            "source": "passage:chipotle/home/0"
-          }
-        ]
-      },
-      {
-        "seconds": 4,
-        "image_id": "image:chipotle/home/004.png",
-        "on_screen_text": "$0 delivery fee on Family Meals & entrées",
-        "voiceover": "Get a $0 delivery fee on Family Meals and entrées.",
-        "claims": [
-          {
-            "text": "A $0 delivery fee applies to Family Meals and entrées.",
+            "text": "Zero delivery fee promotion",
             "source": "passage:chipotle/home/0"
           }
         ]
@@ -71,32 +59,44 @@
       {
         "seconds": 4,
         "image_id": "image:chipotle/home/003.png",
-        "on_screen_text": "Code NEWYEAR | Valid 12/26–12/31/2026",
-        "voiceover": "Just use code NEWYEAR, valid December 26 through 31.",
+        "on_screen_text": "Zero delivery fee on Family Meals",
+        "voiceover": "Zero delivery fee on Family Meals and entrées.",
         "claims": [
           {
-            "text": "The promo code is NEWYEAR.",
-            "source": "passage:chipotle/home/0"
-          },
-          {
-            "text": "The offer is valid 12/26-12/31/2026 only.",
+            "text": "Zero dollar delivery fee on Family Meals and entrées",
             "source": "passage:chipotle/home/0"
           }
         ]
       },
       {
         "seconds": 4,
-        "image_id": "image:chipotle/home/001.png",
-        "on_screen_text": "Order Now at Chipotle.com or the app",
-        "voiceover": "Order now on Chipotle.com or the Chipotle app.",
+        "image_id": "image:chipotle/home/002.png",
+        "on_screen_text": "Code: NEWYEAR",
+        "voiceover": "Use code NEWYEAR.",
         "claims": [
           {
-            "text": "Orders are placed on Chipotle.com or the Chipotle app only.",
+            "text": "Promo code NEWYEAR",
+            "source": "passage:chipotle/home/0"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:chipotle/page_2/017.png",
+        "on_screen_text": "Valid December 26 through 31, 2026",
+        "voiceover": "Order now on Chipotle.com or the app.",
+        "claims": [
+          {
+            "text": "Ordering available through Chipotle.com or the Chipotle app only",
+            "source": "passage:chipotle/home/0"
+          },
+          {
+            "text": "Offer valid December 26 through 31, 2026",
             "source": "passage:chipotle/home/0"
           }
         ]
       }
     ],
-    "cta": "Order Now at Chipotle.com or the app"
+    "cta": "Order Now on Chipotle.com or app"
   }
 }

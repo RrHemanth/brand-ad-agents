@@ -1,0 +1,46 @@
+{
+  "id": "dominos",
+  "system": "grounded",
+  "mode": "nobrief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 4301,
+  "output_tokens": 402,
+  "claims": [
+    {
+      "claim": "You can start your order on Domino's website/online.",
+      "verdict": "supported",
+      "evidence": "START YOUR ORDER",
+      "quote_found": true
+    },
+    {
+      "claim": "Mix and match any two items for $6.99 each.",
+      "verdict": "supported",
+      "evidence": "MIX AND MATCH CHOOSE ANY TWO FOR $6.99 EACH.",
+      "quote_found": true
+    },
+    {
+      "claim": "The mix and match deal includes the new Domino™ personal pizza.",
+      "verdict": "supported",
+      "evidence": "Choose any 2 or more items, including the NEW Domino™",
+      "quote_found": true
+    },
+    {
+      "claim": "The Domino™ is a personal pizza with a Detroit Style Parmesan crust.",
+      "verdict": "supported",
+      "evidence": "our personal pizza with a Detroit Style Parmesan crust",
+      "quote_found": true
+    },
+    {
+      "claim": "The Domino™ is new.",
+      "verdict": "supported",
+      "evidence": "INTRODUCING THE DOMINO™",
+      "quote_found": true
+    },
+    {
+      "claim": "Prices are higher in some locations.",
+      "verdict": "supported",
+      "evidence": "PRICES HIGHER FOR SOME LOCATIONS.",
+      "quote_found": true
+    }
+  ]
+}

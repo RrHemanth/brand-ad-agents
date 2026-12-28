@@ -3,55 +3,43 @@
   "system": "baseline",
   "mode": "brief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 5244,
-  "output_tokens": 554,
+  "input_tokens": 5231,
+  "output_tokens": 462,
   "claims": [
     {
-      "claim": "Krispy Kreme has holiday treats available",
+      "claim": "Krispy Kreme has a rewards program called Krispy Kreme Rewards that customers can join",
       "verdict": "supported",
-      "evidence": "Explore our Holiday Doughnuts",
+      "evidence": "Join Krispy Kreme Rewards for Tasty Rewards & Hot Deals",
       "quote_found": true
     },
     {
-      "claim": "Krispy Kreme Rewards members earn rewards on everyday favorites / every purchase",
+      "claim": "Members earn points/rewards with every visit (purchase)",
       "verdict": "supported",
-      "evidence": "Every bite and sip will earn you 10 points for every $1 spent",
+      "evidence": "you’ll earn 10 points for every $1 you spend in shop or on the app",
       "quote_found": true
     },
     {
-      "claim": "Rewards members earn points that turn into free treats",
-      "verdict": "supported",
-      "evidence": "Your purchases turn into free treats, exclusive rewards, and sweet offers just for you.",
-      "quote_found": true
-    },
-    {
-      "claim": "Hot lattes count toward earning rewards",
-      "verdict": "supported",
-      "evidence": "Every bite and sip will earn you 10 points for every $1 spent",
-      "quote_found": true
-    },
-    {
-      "claim": "Iced lattes count toward earning rewards",
-      "verdict": "supported",
-      "evidence": "Every bite and sip will earn you 10 points for every $1 spent",
-      "quote_found": true
-    },
-    {
-      "claim": "Frozen lattes count toward earning rewards",
+      "claim": "Rewards can be earned on hot, iced or frozen drinks/treats",
       "verdict": "unsupported",
       "evidence": "",
       "quote_found": false
     },
     {
-      "claim": "Krispy Kreme offers lattes (hot, iced, frozen)",
+      "claim": "Krispy Kreme offers hot, iced and frozen items (e.g., hot, iced or frozen latte)",
       "verdict": "supported",
       "evidence": "Enjoy it hot, iced or frozen with your favorite holiday doughnut.",
       "quote_found": true
     },
     {
-      "claim": "You can join Krispy Kreme Rewards today",
+      "claim": "You can sign up for Krispy Kreme Rewards today",
       "verdict": "supported",
-      "evidence": "Join Krispy Kreme Rewards today to earn points with every bite & sip and get rewarded with your favorite treats.",
+      "evidence": "Join Krispy Kreme Rewards today to earn points with every bite & sip",
+      "quote_found": true
+    },
+    {
+      "claim": "Rewards points can be turned into treats",
+      "verdict": "supported",
+      "evidence": "Your purchases turn into free treats, exclusive rewards, and sweet offers just for you.",
       "quote_found": true
     }
   ]

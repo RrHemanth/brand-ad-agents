@@ -1,0 +1,20 @@
+{
+  "id": "redbull",
+  "system": "baseline",
+  "input_tokens": 900,
+  "output_tokens": 120,
+  "items": [
+    {
+      "item": "Red Bull Winter Edition",
+      "covered": true
+    },
+    {
+      "item": "Pistachio & Berries",
+      "covered": true
+    },
+    {
+      "item": "Red Bull Winter Edition Sugarfree",
+      "covered": true
+    }
+  ]
+}

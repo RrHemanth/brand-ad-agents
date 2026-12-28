@@ -38,16 +38,16 @@
     ]
   ],
   "errors": [],
-  "input_tokens": 8962,
-  "output_tokens": 3000,
+  "input_tokens": 8929,
+  "output_tokens": 2091,
   "attempts": 2,
   "script": {
-    "focus": "The iPhone lineup: \"Meet the most powerful iPhone lineup ever.\", with Learn more and Shop iPhone buttons",
+    "focus": "The iPhone lineup on Apple's homepage, with Learn more and Shop iPhone options",
     "scenes": [
       {
-        "seconds": 4,
+        "seconds": 5,
         "image_id": "image:apple/page_1/002.jpg",
-        "on_screen_text": "Meet the most powerful iPhone lineup ever.",
+        "on_screen_text": "The most powerful iPhone lineup ever",
         "voiceover": "Meet the most powerful iPhone lineup ever.",
         "claims": [
           {
@@ -57,22 +57,10 @@
         ]
       },
       {
-        "seconds": 4,
-        "image_id": null,
-        "on_screen_text": "Up to $1,020 in credit after trade-in",
-        "voiceover": "Trade in your device and get up to $1,020 in credit with Verizon.",
-        "claims": [
-          {
-            "text": "Get up to $1020 in credit after trade-in.",
-            "source": "passage:apple/page_2/4"
-          }
-        ]
-      },
-      {
-        "seconds": 4,
+        "seconds": 5,
         "image_id": "image:apple/page_1/006.jpg",
         "on_screen_text": "3 months of Apple One free",
-        "voiceover": "Get 3 months of Apple One free with any new iPhone.",
+        "voiceover": "Get three months of Apple One free with any new iPhone, iPad, or Mac.",
         "claims": [
           {
             "text": "Get 3 months of Apple One free with any new iPhone, iPad, or Mac.",
@@ -81,13 +69,18 @@
         ]
       },
       {
-        "seconds": 3,
+        "seconds": 5,
         "image_id": null,
-        "on_screen_text": "Learn more  |  Shop iPhone",
-        "voiceover": "Learn more. Shop iPhone at Apple.",
-        "claims": []
+        "on_screen_text": "Learn more. Shop iPhone.",
+        "voiceover": "Learn more, or shop iPhone at Apple today.",
+        "claims": [
+          {
+            "text": "Learn more and Shop iPhone buttons are available on the Apple homepage.",
+            "source": "passage:apple/home/1"
+          }
+        ]
       }
     ],
-    "cta": "Shop iPhone at Apple today."
+    "cta": "Learn more. Shop iPhone."
   }
 }

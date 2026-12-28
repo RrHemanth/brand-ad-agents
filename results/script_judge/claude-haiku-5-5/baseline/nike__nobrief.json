@@ -3,8 +3,8 @@
   "system": "baseline",
   "mode": "nobrief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 9220,
-  "output_tokens": 272,
+  "input_tokens": 9216,
+  "output_tokens": 335,
   "claims": [
     {
       "claim": "Nike offers a \"Winter Running Picks\" collection/promotion",
@@ -13,19 +13,25 @@
       "quote_found": true
     },
     {
-      "claim": "Winter Running Picks provide everything you need for every mile",
+      "claim": "Winter Running Picks are available now (\"are here\")",
+      "verdict": "supported",
+      "evidence": "WINTER RUNNING PICKS\nEverything you need for every mile.",
+      "quote_found": true
+    },
+    {
+      "claim": "The Winter Running Picks offer \"Everything you need for every mile\"",
       "verdict": "supported",
       "evidence": "Everything you need for every mile.",
       "quote_found": true
     },
     {
-      "claim": "Winter Running Picks is gear built for cold-weather/winter running and training",
+      "claim": "The collection is running gear designed for cold weather",
       "verdict": "unsupported",
       "evidence": "",
       "quote_found": false
     },
     {
-      "claim": "The Winter Running Picks are available to shop now at Nike",
+      "claim": "Winter Running Picks can be shopped/purchased now on Nike",
       "verdict": "supported",
       "evidence": "WINTER RUNNING PICKS Everything you need for every mile. Shop",
       "quote_found": true

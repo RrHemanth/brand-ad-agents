@@ -38,20 +38,24 @@
     ]
   ],
   "errors": [],
-  "input_tokens": 2975,
-  "output_tokens": 2238,
-  "attempts": 1,
+  "input_tokens": 15706,
+  "output_tokens": 4238,
+  "attempts": 3,
   "script": {
-    "focus": "MyPanera rewards program, promoting sign-up for new members",
+    "focus": "MyPanera rewards program for new members",
     "scenes": [
       {
-        "seconds": 3,
+        "seconds": 4,
         "image_id": "image:panera/home/001.jpg",
-        "on_screen_text": "Join MyPanera rewards today",
-        "voiceover": "Hungry for rewards? Join MyPanera today.",
+        "on_screen_text": "Redeem for FREE Panera faves",
+        "voiceover": "Every bite brings you closer to free Panera faves.",
         "claims": [
           {
-            "text": "MyPanera is Panera's rewards program that members can join.",
+            "text": "Every bite brings you closer to FREE Panera faves.",
+            "source": "passage:panera/home/2"
+          },
+          {
+            "text": "Redeem for FREE Panera faves.",
             "source": "passage:panera/home/2"
           }
         ]
@@ -59,9 +63,13 @@
       {
         "seconds": 4,
         "image_id": "image:panera/home/002.png",
-        "on_screen_text": "10 points for every $1 spent",
-        "voiceover": "Earn 10 points for every dollar you spend.",
+        "on_screen_text": "10 points per dollar spent",
+        "voiceover": "Join MyPanera and earn 10 points per dollar you spend.",
         "claims": [
+          {
+            "text": "Join MyPanera rewards program.",
+            "source": "passage:panera/page_4/9"
+          },
           {
             "text": "Earn 10 points for every $1 you spend.",
             "source": "passage:panera/home/2"
@@ -70,29 +78,25 @@
       },
       {
         "seconds": 4,
-        "image_id": "image:panera/home/003.jpg",
+        "image_id": "image:panera/home/004.png",
         "on_screen_text": "500 bonus points on first purchase",
-        "voiceover": "First purchase? Get 500 bonus points. Offer valid for 14 days.",
+        "voiceover": "Your first purchase gets 500 bonus points.",
         "claims": [
           {
             "text": "Get 500 bonus points with your first purchase.",
-            "source": "passage:panera/home/2"
-          },
-          {
-            "text": "Offer valid for 14 days.",
             "source": "passage:panera/home/2"
           }
         ]
       },
       {
-        "seconds": 4,
-        "image_id": "image:panera/home/004.png",
-        "on_screen_text": "Redeem for free Panera faves",
-        "voiceover": "Redeem for free Panera faves.",
+        "seconds": 3,
+        "image_id": null,
+        "on_screen_text": "Join MyPanera today",
+        "voiceover": "Start earning today.",
         "claims": [
           {
-            "text": "Redeem for FREE Panera faves.",
-            "source": "passage:panera/home/2"
+            "text": "Become a member and start earning rewards today.",
+            "source": "passage:panera/page_4/9"
           }
         ]
       }

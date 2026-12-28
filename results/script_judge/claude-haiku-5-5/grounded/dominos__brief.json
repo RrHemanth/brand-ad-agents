@@ -3,19 +3,25 @@
   "system": "grounded",
   "mode": "brief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 4324,
-  "output_tokens": 454,
+  "input_tokens": 4301,
+  "output_tokens": 499,
   "claims": [
     {
-      "claim": "Domino's offers a weeklong carryout deal at $7.99 each",
+      "claim": "Domino's offers a Weeklong carryout deal at $7.99 each",
       "verdict": "supported",
-      "evidence": "CARRY OUT FOR JUST $7.99 EACH.",
+      "evidence": "WEEKLONG CARRYOUT\nCARRY OUT FOR JUST $7.99 EACH.",
+      "quote_found": true
+    },
+    {
+      "claim": "Prices for the offers are higher for some locations",
+      "verdict": "supported",
+      "evidence": "PRICES HIGHER FOR SOME LOCATIONS.",
       "quote_found": true
     },
     {
       "claim": "The Perfect Combo costs $19.99",
       "verdict": "supported",
-      "evidence": "GET ALL OF THIS FOR JUST $19.99.",
+      "evidence": "THE PERFECT COMBO\nGET ALL OF THIS FOR JUST $19.99.",
       "quote_found": true
     },
     {
@@ -31,22 +37,16 @@
       "quote_found": true
     },
     {
-      "claim": "Prices may be higher in some locations",
-      "verdict": "supported",
-      "evidence": "PRICES HIGHER FOR SOME LOCATIONS.",
-      "quote_found": true
-    },
-    {
-      "claim": "The deals are available for carryout",
+      "claim": "The weeklong carryout deal is available for carryout orders",
       "verdict": "supported",
       "evidence": "CARRY OUT FOR JUST $7.99 EACH.",
       "quote_found": true
     },
     {
-      "claim": "The offers are available this week / for a limited time (carry out this week)",
-      "verdict": "unsupported",
-      "evidence": "",
-      "quote_found": false
+      "claim": "Customers can order today for carryout or combo deals",
+      "verdict": "supported",
+      "evidence": "START YOUR ORDER",
+      "quote_found": true
     }
   ]
 }

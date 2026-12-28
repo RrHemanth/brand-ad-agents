@@ -1,0 +1,20 @@
+{
+  "id": "panera",
+  "system": "grounded",
+  "input_tokens": 882,
+  "output_tokens": 122,
+  "items": [
+    {
+      "item": "Earn 10 points for every $1 you spend",
+      "covered": true
+    },
+    {
+      "item": "First Treat is on Us!",
+      "covered": false
+    },
+    {
+      "item": "Get 500 bonus points with your first purchase",
+      "covered": true
+    }
+  ]
+}

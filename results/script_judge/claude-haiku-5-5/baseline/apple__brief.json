@@ -3,38 +3,38 @@
   "system": "baseline",
   "mode": "brief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 6318,
-  "output_tokens": 336,
+  "input_tokens": 6339,
+  "output_tokens": 317,
   "claims": [
     {
-      "claim": "Apple offers refurbished products (Apple devices at savings)",
+      "claim": "Apple devices are available at savings",
       "verdict": "supported",
       "evidence": "Apple Certified Refurbished products include a one‑year warranty, full functional testing, and savings up to 15%.",
       "quote_found": true
     },
     {
-      "claim": "Apple offers trade-in credit toward your next device",
+      "claim": "Apple sells certified refurbished products",
+      "verdict": "supported",
+      "evidence": "Certified Refurbished Products - Apple",
+      "quote_found": false
+    },
+    {
+      "claim": "Certified refurbished products offer real savings",
+      "verdict": "supported",
+      "evidence": "savings up to 15%",
+      "quote_found": true
+    },
+    {
+      "claim": "You can trade in your current device for credit toward your next device",
       "verdict": "supported",
       "evidence": "Get credit toward your next purchase when you trade in an eligible device.",
       "quote_found": true
     },
     {
-      "claim": "You can trade in your current device for credit toward your next one",
-      "verdict": "supported",
-      "evidence": "Get credit toward your next purchase when you trade in an eligible device.",
-      "quote_found": true
-    },
-    {
-      "claim": "Refurbished and trade-in options let you save/upgrade for less",
+      "claim": "Refurbished and trade-in deals are available to shop today",
       "verdict": "supported",
       "evidence": "Save with Apple Trade In.",
       "quote_found": true
-    },
-    {
-      "claim": "Savings are available starting today (immediately available)",
-      "verdict": "unsupported",
-      "evidence": "",
-      "quote_found": false
     }
   ]
 }

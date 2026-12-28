@@ -1,0 +1,40 @@
+{
+  "id": "nike",
+  "system": "baseline",
+  "mode": "brief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 9228,
+  "output_tokens": 311,
+  "claims": [
+    {
+      "claim": "Nike/Jordan offers a collection called \"Top Picks from Jordan\"",
+      "verdict": "supported",
+      "evidence": "Top Picks from Jordan",
+      "quote_found": true
+    },
+    {
+      "claim": "Top Picks from Jordan consists of Jordan sneakers",
+      "verdict": "supported",
+      "evidence": "Air Jordan 1 Retro High OG “Metal”",
+      "quote_found": true
+    },
+    {
+      "claim": "The Jordan sneakers are built for every move you make (performance feature)",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
+    },
+    {
+      "claim": "The Top Picks from Jordan are available to shop now / today",
+      "verdict": "supported",
+      "evidence": "Top Picks from Jordan",
+      "quote_found": true
+    },
+    {
+      "claim": "The sneakers are suited for playing on the court (basketball)",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
+    }
+  ]
+}

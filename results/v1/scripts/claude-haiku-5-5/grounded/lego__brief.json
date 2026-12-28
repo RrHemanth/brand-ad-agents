@@ -1,0 +1,101 @@
+{
+  "id": "lego",
+  "system": "grounded",
+  "mode": "brief",
+  "query": "promote the LEGO loyalty program and its member benefits",
+  "passages": [
+    [
+      "passage:lego/home/12",
+      "Member-only rewards LEGO gear, special discounts, LEGOLAND tickets and more."
+    ],
+    [
+      "passage:lego/home/0",
+      "Our sale is now on! Explore creative LEGO® sets on sale that make great gifts for every age and interest. Shop now All new sets Exclusives Offers Double loyalty points Bestsellers Kids’ sets All sets Member rewards"
+    ],
+    [
+      "passage:lego/home/10",
+      "Membership perks at your fingertips Shop new sets, stack up points and unlock rewards with our app. Join our loyalty program and unlock member benefits right away! Become a member Log in"
+    ],
+    [
+      "passage:lego/page_3/2",
+      "Become a member and unlock perks right away! Start earning loyalty points with every purchase - which you can redeem for savings, rewards, experiences and more. Become a member Log in"
+    ],
+    [
+      "passage:lego/page_3/9",
+      "Build Together with friends and family The LEGO® Builder app offers a fun and collaborative Build Together experience when building this set."
+    ],
+    [
+      "passage:lego/home/11",
+      "Loyalty Points Earn redeemable points when you buy or register set you own."
+    ],
+    [
+      "passage:lego/page_2/10",
+      "THE PLAY ZONE Play games, watch videos and more! START PLAYING We want to let you know that we are placing cookies on your device that remember your choices on LEGO.com, e.g. your home country, high-score and your LEGO Account. We also place cookies that help us run the website. For more info view our Cookie Policy and our Privacy Policy. New LEGO® Sets and Toys | Official LEGO® Shop US"
+    ],
+    [
+      "passage:lego/page_1/14",
+      "THE PLAY ZONE Play games, watch videos and more! START PLAYING We want to let you know that we are placing cookies on your device that remember your choices on LEGO.com, e.g. your home country, high-score and your LEGO Account. We also place cookies that help us run the website. For more info view our Cookie Policy and our Privacy Policy. LEGO® Sale | Official LEGO® Shop US"
+    ]
+  ],
+  "errors": [],
+  "input_tokens": 9369,
+  "output_tokens": 2938,
+  "attempts": 2,
+  "script": {
+    "focus": "LEGO loyalty program and member benefits: earn points, redeem rewards, unlock member perks",
+    "scenes": [
+      {
+        "seconds": 3,
+        "image_id": "image:lego/page_1/041.webp",
+        "on_screen_text": "Build something rewarding",
+        "voiceover": "Imagine what you could build.",
+        "claims": []
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:lego/home/017.webp",
+        "on_screen_text": "Earn loyalty points with every purchase",
+        "voiceover": "Join the LEGO loyalty program and start earning points with every purchase.",
+        "claims": [
+          {
+            "text": "Join the LEGO loyalty program and start earning points with every purchase.",
+            "source": "passage:lego/page_3/2"
+          },
+          {
+            "text": "Join our loyalty program to unlock member benefits.",
+            "source": "passage:lego/home/10"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:lego/page_2/041.webp",
+        "on_screen_text": "Member-only rewards and LEGOLAND tickets",
+        "voiceover": "Redeem points for savings, rewards, and experiences. Plus member-only rewards, special discounts, and LEGOLAND tickets.",
+        "claims": [
+          {
+            "text": "Redeem loyalty points for savings, rewards, experiences and more.",
+            "source": "passage:lego/page_3/2"
+          },
+          {
+            "text": "Member-only rewards, LEGO gear, special discounts, LEGOLAND tickets and more.",
+            "source": "passage:lego/home/12"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "Become a member today",
+        "voiceover": "Unlock member benefits right away.",
+        "claims": [
+          {
+            "text": "Unlock member benefits right away.",
+            "source": "passage:lego/home/10"
+          }
+        ]
+      }
+    ],
+    "cta": "Become a member today"
+  }
+}

@@ -5,43 +5,48 @@
   "query": "A carousel titled \"Explore our Holiday Doughnuts\" showcasing four doughnuts: Original Glazed, Caramel Toffee Cheesecake, Sugar Cookie and Hot Cocoa.",
   "passages": [],
   "errors": [],
-  "input_tokens": 5902,
-  "output_tokens": 2954,
+  "input_tokens": 5947,
+  "output_tokens": 2737,
   "attempts": 2,
   "script": {
-    "focus": "Krispy Kreme homepage holiday doughnut carousel: \"Explore our Holiday Doughnuts\" with Original Glazed, Caramel Toffee Cheesecake, Sugar Cookie and Hot Cocoa",
+    "focus": "Krispy Kreme holiday doughnuts featured in the homepage carousel \"Explore our Holiday Doughnuts\": Original Glazed, Caramel Toffee Cheesecake, Sugar Cookie and Hot Cocoa",
     "scenes": [
       {
-        "seconds": 4,
+        "seconds": 5,
         "image_id": "image:krispykreme/home/009.jpg",
         "on_screen_text": "Explore our Holiday Doughnuts",
-        "voiceover": "The most wonderful time for doughnuts has arrived.",
+        "voiceover": "'Tis the season to share something sweet.",
         "claims": []
       },
       {
-        "seconds": 4,
+        "seconds": 5,
         "image_id": "image:krispykreme/home/010.jpg",
         "on_screen_text": "Four festive flavors to explore",
-        "voiceover": "Original Glazed, Caramel Toffee Cheesecake, Sugar Cookie and Hot Cocoa.",
+        "voiceover": "Original Glazed, Caramel Toffee Cheesecake, Sugar Cookie and Hot Cocoa. Festive doughnuts, made for sharing.",
         "claims": [
           {
-            "text": "The holiday doughnut carousel features Original Glazed, Caramel Toffee Cheesecake, Sugar Cookie and Hot Cocoa.",
+            "text": "Holiday doughnut lineup includes Original Glazed.",
+            "source": "none"
+          },
+          {
+            "text": "Holiday doughnut lineup includes Caramel Toffee Cheesecake.",
+            "source": "none"
+          },
+          {
+            "text": "Holiday doughnut lineup includes Sugar Cookie.",
+            "source": "none"
+          },
+          {
+            "text": "Holiday doughnut lineup includes Hot Cocoa.",
             "source": "none"
           }
         ]
       },
       {
-        "seconds": 4,
+        "seconds": 5,
         "image_id": null,
-        "on_screen_text": "Sweet, warm, and a little playful",
-        "voiceover": "Grab a box, share the joy, and treat yourself.",
-        "claims": []
-      },
-      {
-        "seconds": 3,
-        "image_id": "image:krispykreme/home/009.jpg",
-        "on_screen_text": "Holiday Doughnuts, ready when you are",
-        "voiceover": "Find your festive favorite today.",
+        "on_screen_text": "Warm, sweet and festive",
+        "voiceover": "Explore our holiday doughnuts today.",
         "claims": []
       }
     ],

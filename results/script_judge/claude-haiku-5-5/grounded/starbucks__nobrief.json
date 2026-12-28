@@ -3,13 +3,13 @@
   "system": "grounded",
   "mode": "nobrief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 4244,
-  "output_tokens": 357,
+  "input_tokens": 4209,
+  "output_tokens": 255,
   "claims": [
     {
-      "claim": "Starbucks gift cards are available for holiday gifting",
+      "claim": "Starbucks gift cards are perfect for every stocking",
       "verdict": "supported",
-      "evidence": "Holiday gifting made easy with Starbucks® Shop",
+      "evidence": "Perfect for every stocking",
       "quote_found": true
     },
     {
@@ -19,25 +19,13 @@
       "quote_found": true
     },
     {
-      "claim": "Gift cards are perfect for every stocking",
-      "verdict": "supported",
-      "evidence": "Perfect for every stocking",
-      "quote_found": true
-    },
-    {
       "claim": "You can send a Starbucks eGift",
       "verdict": "supported",
       "evidence": "Send an eGift today.",
       "quote_found": true
     },
     {
-      "claim": "eGifts can be sent immediately/today with no need to wait",
-      "verdict": "supported",
-      "evidence": "No need to wait. Send an eGift today.",
-      "quote_found": true
-    },
-    {
-      "claim": "Starbucks gift cards are ready to send",
+      "claim": "eGifts can be sent today with no need to wait (ready to send now)",
       "verdict": "supported",
       "evidence": "No need to wait. Send an eGift today.",
       "quote_found": true

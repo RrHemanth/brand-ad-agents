@@ -3,8 +3,8 @@
   "system": "baseline",
   "mode": "brief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 9228,
-  "output_tokens": 311,
+  "input_tokens": 9240,
+  "output_tokens": 321,
   "claims": [
     {
       "claim": "Nike/Jordan offers a collection called \"Top Picks from Jordan\"",
@@ -13,25 +13,25 @@
       "quote_found": true
     },
     {
-      "claim": "Top Picks from Jordan consists of Jordan sneakers",
+      "claim": "Jordan sneakers are part of the Top Picks lineup (e.g., Air Jordan models)",
       "verdict": "supported",
       "evidence": "Air Jordan 1 Retro High OG “Metal”",
       "quote_found": true
     },
     {
-      "claim": "The Jordan sneakers are built for every move you make (performance feature)",
+      "claim": "There is a Jordan lineup/range of products to choose from",
+      "verdict": "supported",
+      "evidence": "Jordan Shoes",
+      "quote_found": true
+    },
+    {
+      "claim": "The Top Picks can be shopped now/today online",
       "verdict": "unsupported",
       "evidence": "",
       "quote_found": false
     },
     {
-      "claim": "The Top Picks from Jordan are available to shop now / today",
-      "verdict": "supported",
-      "evidence": "Top Picks from Jordan",
-      "quote_found": true
-    },
-    {
-      "claim": "The sneakers are suited for playing on the court (basketball)",
+      "claim": "The shoes are built for training (every rep and every stride) to help you train harder and move faster",
       "verdict": "unsupported",
       "evidence": "",
       "quote_found": false

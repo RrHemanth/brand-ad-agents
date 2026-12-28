@@ -5,52 +5,36 @@
   "query": "A New Year promotion, \"REAL FOOD. ZERO DELIVERY FEE.\", offering a $0 delivery fee on Family Meals and entrées with code NEWYEAR, with an Order Now button.",
   "passages": [],
   "errors": [],
-  "input_tokens": 7308,
-  "output_tokens": 2475,
+  "input_tokens": 7106,
+  "output_tokens": 1806,
   "attempts": 2,
   "script": {
-    "focus": "New Year promotion: $0 delivery fee on Family Meals and entrées with code NEWYEAR, \"REAL FOOD. ZERO DELIVERY FEE.\", Order Now",
+    "focus": "New Year promotion: $0 delivery fee on Family Meals and entrées with code NEWYEAR",
     "scenes": [
       {
         "seconds": 4,
-        "image_id": "image:chipotle/home/003.png",
+        "image_id": "image:chipotle/home/001.png",
         "on_screen_text": "REAL FOOD. ZERO DELIVERY FEE.",
-        "voiceover": "Happy New Year from Chipotle. Real food, made the way you like it.",
-        "claims": [
-          {
-            "text": "Zero delivery fee promotion",
-            "source": "none"
-          }
-        ]
+        "voiceover": "Start the New Year with real food.",
+        "claims": []
       },
       {
-        "seconds": 4,
-        "image_id": "image:chipotle/home/001.png",
-        "on_screen_text": "$0 delivery fee on Family Meals & entrées",
-        "voiceover": "Get a $0 delivery fee on Family Meals and entrées with code NEWYEAR.",
+        "seconds": 6,
+        "image_id": "image:chipotle/home/004.png",
+        "on_screen_text": "$0 delivery fee on Family Meals and entrées",
+        "voiceover": "Get a zero dollar delivery fee on Family Meals and entrées.",
         "claims": [
           {
             "text": "$0 delivery fee on Family Meals and entrées",
             "source": "none"
-          },
-          {
-            "text": "Promo code NEWYEAR",
-            "source": "none"
           }
         ]
       },
       {
-        "seconds": 4,
-        "image_id": "image:chipotle/home/011.jpg",
-        "on_screen_text": "Dinner's sorted. Just pick your favorites.",
-        "voiceover": "Order tonight and dig in.",
-        "claims": []
-      },
-      {
-        "seconds": 3,
-        "image_id": null,
-        "on_screen_text": "Use code NEWYEAR at checkout",
-        "voiceover": "",
+        "seconds": 5,
+        "image_id": "image:chipotle/home/003.png",
+        "on_screen_text": "Code NEWYEAR at checkout",
+        "voiceover": "Use code NEWYEAR and order now.",
         "claims": [
           {
             "text": "Promo code NEWYEAR applies at checkout",

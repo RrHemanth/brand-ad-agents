@@ -1,0 +1,40 @@
+{
+  "id": "dyson",
+  "system": "baseline",
+  "mode": "brief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 2898,
+  "output_tokens": 273,
+  "claims": [
+    {
+      "claim": "Dyson products can be bought direct on Dyson.com",
+      "verdict": "supported",
+      "evidence": "only shopping direct from Dyson.com and authorized third party retailers",
+      "quote_found": true
+    },
+    {
+      "claim": "Flexible financing is available",
+      "verdict": "supported",
+      "evidence": "Financing from 0% APR",
+      "quote_found": true
+    },
+    {
+      "claim": "Free shipping on Dyson.com orders",
+      "verdict": "supported",
+      "evidence": "Free shipping\nAll Dyson.com orders",
+      "quote_found": true
+    },
+    {
+      "claim": "Free returns on Dyson.com",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
+    },
+    {
+      "claim": "Dyson products are engineered for precision",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
+    }
+  ]
+}

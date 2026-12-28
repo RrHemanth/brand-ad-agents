@@ -3,35 +3,41 @@
   "system": "baseline",
   "mode": "brief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 4280,
-  "output_tokens": 403,
+  "input_tokens": 4276,
+  "output_tokens": 481,
   "claims": [
     {
-      "claim": "Holiday Frosty treats are newly available at Wendy's",
+      "claim": "Holiday Frosty treats are available now at Wendy's",
       "verdict": "supported",
       "evidence": "try our NEW Peppermint Frosty® lineup",
       "quote_found": true
     },
     {
-      "claim": "Frosty treats are cold and creamy",
-      "verdict": "unsupported",
-      "evidence": "",
-      "quote_found": false
-    },
-    {
-      "claim": "A Frosty key tag is available to ask for/buy at Wendy's",
+      "claim": "A Frosty key tag is available to purchase",
       "verdict": "supported",
       "evidence": "snag a 2027 $3 Frosty® Key Tag for a daily FREE Classic Jr. Frosty® with purchase",
       "quote_found": true
     },
     {
-      "claim": "The Frosty key tag benefits a cause/treats yourself (key tag gives free Frosty)",
+      "claim": "Key tag gives a free Frosty with purchase (implied treat benefit)",
       "verdict": "supported",
-      "evidence": "buy a $3 Frosty® Key Tag to score a daily FREE Classic Jr. Frosty® with purchase from 11/11/26 through 12/31/27",
+      "evidence": "buy a $3 Frosty® Key Tag to score a daily FREE Classic Jr. Frosty® with purchase",
       "quote_found": true
     },
     {
-      "claim": "The offer/products are available now (today) at Wendy's",
+      "claim": "You can pair a Frosty with a burger (Frosty and burgers are both sold)",
+      "verdict": "supported",
+      "evidence": "Hamburgers",
+      "quote_found": true
+    },
+    {
+      "claim": "Key tag is available today / during the current holiday season",
+      "verdict": "supported",
+      "evidence": "90% of every Frosty Key Tag sold from 11/16/2026 to 1/31/2027 will benefit the Dave Thomas Foundation for Adoption®",
+      "quote_found": true
+    },
+    {
+      "claim": "Key tags are available at Wendy's restaurants",
       "verdict": "supported",
       "evidence": "Available at participating U.S. Wendy’s® while supplies last.",
       "quote_found": true

@@ -3,8 +3,8 @@
   "system": "baseline",
   "mode": "nobrief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 6323,
-  "output_tokens": 321,
+  "input_tokens": 6318,
+  "output_tokens": 333,
   "claims": [
     {
       "claim": "Apple's current iPhone lineup is the most powerful iPhone lineup ever.",
@@ -13,25 +13,25 @@
       "quote_found": true
     },
     {
-      "claim": "You can learn more about iPhone or shop iPhone on Apple's website.",
-      "verdict": "supported",
-      "evidence": "Learn more\nShop iPhone",
-      "quote_found": true
-    },
-    {
-      "claim": "The iPhone lineup offers multiple models so you can find the one that's right for you.",
+      "claim": "There is a full iPhone lineup (multiple iPhone models) to explore and choose from.",
       "verdict": "supported",
       "evidence": "iPhone 18 Pro AT&T",
       "quote_found": true
     },
     {
-      "claim": "The iPhone lineup combines power, design, and everyday ease.",
-      "verdict": "unsupported",
-      "evidence": "",
-      "quote_found": false
+      "claim": "You can learn more about iPhone on Apple's site.",
+      "verdict": "supported",
+      "evidence": "Meet the most powerful iPhone lineup ever.\nLearn more",
+      "quote_found": true
     },
     {
-      "claim": "The iPhone lineup is designed around the way you live.",
+      "claim": "You can shop iPhone at Apple.",
+      "verdict": "supported",
+      "evidence": "Shop iPhone",
+      "quote_found": true
+    },
+    {
+      "claim": "The lineup includes an iPhone that fits different needs or daily lives.",
       "verdict": "unsupported",
       "evidence": "",
       "quote_found": false

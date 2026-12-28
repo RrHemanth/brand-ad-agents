@@ -3,32 +3,62 @@
   "system": "baseline",
   "mode": "nobrief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 5258,
-  "output_tokens": 373,
+  "input_tokens": 5219,
+  "output_tokens": 684,
   "claims": [
     {
-      "claim": "Krispy Kreme offers Holiday Doughnuts to explore",
+      "claim": "Krispy Kreme offers a set of Holiday Doughnuts to explore",
       "verdict": "supported",
       "evidence": "Explore our Holiday Doughnuts",
       "quote_found": true
     },
     {
-      "claim": "There are four holiday flavors: Original Glazed, Caramel Toffee Cheesecake, Sugar Cookie and Hot Cocoa",
+      "claim": "There are four festive holiday doughnut flavors",
       "verdict": "supported",
       "evidence": "ORIGINAL GLAZED DOUGHNUT\nCARAMEL TOFFEE CHEESECAKE DOUGHNUT\nSUGAR COOKIE DOUGHNUT\nHOT COCOA DOUGHNUT",
       "quote_found": true
     },
     {
-      "claim": "Holiday doughnuts are available now / today",
+      "claim": "Original Glazed is one of the doughnuts featured",
       "verdict": "supported",
-      "evidence": "AVAILABLE NOW!",
+      "evidence": "ORIGINAL GLAZED DOUGHNUT",
       "quote_found": true
     },
     {
-      "claim": "Doughnuts can be bought by the box (grab a box)",
+      "claim": "Caramel Toffee Cheesecake doughnut is available",
+      "verdict": "supported",
+      "evidence": "Caramel Toffee Cheesecake Doughnut, a festive favorite filled with Cheesecake Kreme™",
+      "quote_found": true
+    },
+    {
+      "claim": "Sugar Cookie doughnut is available",
+      "verdict": "supported",
+      "evidence": "Three all-new holiday doughnuts inspired by favorite seasonal treats, Sugar Cookie, Caramel Toffee Cheesecake, and Hot Cocoa.",
+      "quote_found": true
+    },
+    {
+      "claim": "Hot Cocoa doughnut is available",
+      "verdict": "supported",
+      "evidence": "Our Hot Cocoa Doughnut features our iconic Original Glazed® doughnut dipped in chocolate icing",
+      "quote_found": true
+    },
+    {
+      "claim": "The doughnuts are festive and made for sharing",
       "verdict": "supported",
       "evidence": "Share a dozen and make every celebration a little merrier!",
       "quote_found": true
+    },
+    {
+      "claim": "The holiday doughnuts are available now/today",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
+    },
+    {
+      "claim": "The doughnuts are warm",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
     }
   ]
 }

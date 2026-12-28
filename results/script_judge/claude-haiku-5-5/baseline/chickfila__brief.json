@@ -3,50 +3,44 @@
   "system": "baseline",
   "mode": "brief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 4254,
-  "output_tokens": 475,
+  "input_tokens": 4256,
+  "output_tokens": 542,
   "claims": [
     {
-      "claim": "Peppermint season is here at Chick-fil-A",
-      "verdict": "supported",
-      "evidence": "’Tis the season for all things peppermint. Our peppermint treats and sips are back.",
-      "quote_found": true
-    },
-    {
-      "claim": "Chick-fil-A offers festive peppermint drinks and treats",
+      "claim": "Chick-fil-A is offering peppermint drinks and treats this season",
       "verdict": "supported",
       "evidence": "Our peppermint treats and sips are back.",
       "quote_found": true
     },
     {
-      "claim": "The peppermint drinks and treats are available for a limited time",
+      "claim": "The peppermint drinks and treats are available for a limited time only",
       "verdict": "supported",
       "evidence": "Enjoy them for a limited time at participating restaurants while supplies last.",
       "quote_found": true
     },
     {
-      "claim": "Peppermint items are available for pickup",
+      "claim": "The peppermint drinks are served ice cold (over ice/cold-brewed)",
       "verdict": "supported",
-      "evidence": "will be available for dine-in, pickup and delivery on the Chick-fil-A® App or online",
+      "evidence": "Custom cold-brewed coffee, a sweet cream blend, seasonal peppermint syrup and served over ice.",
       "quote_found": true
     },
     {
-      "claim": "Peppermint items are available for delivery",
+      "claim": "Peppermint drinks are festive/peppermint sips are offered",
       "verdict": "supported",
-      "evidence": "will be available for dine-in, pickup and delivery on the Chick-fil-A® App or online",
+      "evidence": "Sip on a Peppermint Cream Cold Brew, Peppermint Chip Milkshake, Peppermint Iced Coffee and Peppermint Chip Frosted Coffee for a limited time.",
       "quote_found": true
     },
     {
-      "claim": "Availability is while supplies last",
+      "claim": "Peppermint treats are available to pair with the drinks (e.g., Peppermint Chip Milkshake, Frosted Coffee)",
       "verdict": "supported",
-      "evidence": "available at participating U.S. restaurants from November 16, 2026, through January 2, 2027, while supplies last.",
+      "evidence": "Our peppermint treats and sips are back.",
       "quote_found": true
     },
     {
-      "claim": "Peppermint drinks can be tried today at restaurants (available now)",
-      "verdict": "unsupported",
-      "evidence": "",
-      "quote_found": false
+      "claim": "The peppermint items can be found at Chick-fil-A restaurants",
+      "verdict": "supported",
+      "evidence": "The Peppermint seasonal beverages are available at participating U.S. restaurants from November 16, 2026, through January 2, 2027, while supplies last.",
+      "quote_found": true
     }
   ]
 }

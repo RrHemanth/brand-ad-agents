@@ -1,0 +1,57 @@
+{
+  "id": "apple",
+  "system": "baseline",
+  "mode": "brief",
+  "query": "promote saving on Apple devices through refurbished products and trade-in credit",
+  "passages": [],
+  "errors": [],
+  "input_tokens": 6997,
+  "output_tokens": 2596,
+  "attempts": 2,
+  "script": {
+    "focus": "Saving on Apple devices through refurbished products and trade-in credit",
+    "scenes": [
+      {
+        "seconds": 5,
+        "image_id": null,
+        "on_screen_text": "Save on Apple devices",
+        "voiceover": "Smarter savings on the Apple devices you love.",
+        "claims": [
+          {
+            "text": "Savings are available on Apple devices.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 5,
+        "image_id": null,
+        "on_screen_text": "Refurbished options. Trade-in credit.",
+        "voiceover": "Shop refurbished products, or trade in your current device for credit toward your next one.",
+        "claims": [
+          {
+            "text": "Apple offers refurbished products.",
+            "source": "none"
+          },
+          {
+            "text": "Trade-in credit is available toward a new Apple device.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 5,
+        "image_id": null,
+        "on_screen_text": "Upgrade for less, starting today",
+        "voiceover": "Upgrade for less. Start saving today.",
+        "claims": [
+          {
+            "text": "Upgrading to an Apple device can cost less through these offers.",
+            "source": "none"
+          }
+        ]
+      }
+    ],
+    "cta": "Shop refurbished and trade-in savings."
+  }
+}

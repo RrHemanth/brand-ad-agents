@@ -38,53 +38,57 @@
     ]
   ],
   "errors": [],
-  "input_tokens": 6755,
-  "output_tokens": 2855,
-  "attempts": 2,
+  "input_tokens": 14531,
+  "output_tokens": 4510,
+  "attempts": 3,
   "script": {
-    "focus": "The year-long supply of favorite drinks sweepstakes: a chance to win 24 Coca-Cola drinks a month for a year",
+    "focus": "Coca-Cola year-long supply of favorite drinks sweepstakes",
     "scenes": [
       {
-        "seconds": 4,
-        "image_id": "image:cocacola/home/005.png",
-        "on_screen_text": "Win a full year of favorites",
-        "voiceover": "Feeling thirsty for a win? Enter for a chance at a full year of favorites.",
-        "claims": [
-          {
-            "text": "Chance to win 24 (or equivalent) of your favorite Coca-Cola drinks a month for an entire year.",
-            "source": "passage:cocacola/home/6"
-          }
-        ]
-      },
-      {
         "seconds": 5,
-        "image_id": "image:cocacola/home/002.png",
-        "on_screen_text": "From vitaminwater to Sprite, and so much more",
-        "voiceover": "From vitaminwater to Sprite, keep your favorites flowing all year.",
+        "image_id": "image:cocacola/home/006.png",
+        "on_screen_text": "A Full Year of Favorites",
+        "voiceover": "A full year of favorites could be yours.",
         "claims": [
           {
-            "text": "The sweepstakes prize features favorites from vitaminwater to Sprite, and so much more.",
-            "source": "passage:cocacola/home/6"
+            "text": "A full year of favorite Coca-Cola drinks could be yours.",
+            "source": "passage:cocacola/page_2/4"
           }
         ]
       },
       {
         "seconds": 6,
-        "image_id": "image:cocacola/home/001.png",
-        "on_screen_text": "No purchase necessary. Ends 3/31/27.",
-        "voiceover": "Enter today. No purchase necessary. Ends March 31, 2027.",
+        "image_id": "image:cocacola/home/005.png",
+        "on_screen_text": "Win 24 drinks a month, for a year",
+        "voiceover": "Win 24 drinks a month, or equivalent, for a year. From vitaminwater to Sprite.",
         "claims": [
           {
-            "text": "NO PURCHASE NECESSARY.",
+            "text": "Win 24 drinks a month, or equivalent, for an entire year.",
+            "source": "passage:cocacola/page_2/4"
+          },
+          {
+            "text": "Favorite drinks include vitaminwater and Sprite.",
+            "source": "passage:cocacola/page_2/4"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "No purchase necessary. Ends March 31, 2027.",
+        "voiceover": "No purchase necessary. Enter by March 31, 2027.",
+        "claims": [
+          {
+            "text": "No purchase necessary.",
             "source": "passage:cocacola/page_3/1"
           },
           {
-            "text": "The sweepstakes ends at 11:59 PM ET on 3/31/27.",
+            "text": "The sweepstakes ends March 31, 2027.",
             "source": "passage:cocacola/page_3/1"
           }
         ]
       }
     ],
-    "cta": "Enter the sweepstakes today."
+    "cta": "Enter now and stay refreshed."
   }
 }

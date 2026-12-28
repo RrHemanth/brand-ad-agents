@@ -3,31 +3,43 @@
   "system": "baseline",
   "mode": "nobrief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 4315,
-  "output_tokens": 310,
+  "input_tokens": 4284,
+  "output_tokens": 408,
   "claims": [
     {
-      "claim": "The Dave's Single Combo is offered at Wendy's",
-      "verdict": "supported",
-      "evidence": "get a Dave’s Single®, a small Fry and a small Soft Drink",
-      "quote_found": true
-    },
-    {
-      "claim": "The combo includes a Dave's Single, a small fry, and a small drink",
-      "verdict": "supported",
-      "evidence": "get a Dave’s Single®, a small Fry and a small Soft Drink",
-      "quote_found": true
-    },
-    {
-      "claim": "The combo costs $7.99",
+      "claim": "Wendy's offers a Dave's Single combo for $7.99",
       "verdict": "supported",
       "evidence": "Score this classic combo for just $7.99, no offer needed",
       "quote_found": true
     },
     {
-      "claim": "The $7.99 combo is available at Wendy's today (currently available)",
+      "claim": "The combo includes a Dave's Single",
+      "verdict": "supported",
+      "evidence": "get a Dave’s Single®, a small Fry and a small Soft Drink",
+      "quote_found": true
+    },
+    {
+      "claim": "The combo includes a small fry",
+      "verdict": "supported",
+      "evidence": "a Dave’s Single®, a small Fry and a small Soft Drink",
+      "quote_found": true
+    },
+    {
+      "claim": "The combo includes a small soft drink",
+      "verdict": "supported",
+      "evidence": "a small Fry and a small Soft Drink, all for a price that’s way too good to overthink",
+      "quote_found": true
+    },
+    {
+      "claim": "The deal is available today / currently at Wendy's",
       "verdict": "supported",
       "evidence": "$7.99 FOR ALL THIS? YUP, THAT’S THE DEAL.",
+      "quote_found": true
+    },
+    {
+      "claim": "Wendy's offers good value / budget-friendly option",
+      "verdict": "supported",
+      "evidence": "all for a price that’s way too good to overthink",
       "quote_found": true
     }
   ]

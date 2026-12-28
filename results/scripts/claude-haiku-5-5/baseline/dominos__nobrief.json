@@ -5,24 +5,29 @@
   "query": "A \"Start Your Order\" banner with an ORDER ONLINE button, followed by the Mix and Match deal: choose any two items for $6.99 each, including the new Domino™ personal pizza.",
   "passages": [],
   "errors": [],
-  "input_tokens": 11451,
-  "output_tokens": 3761,
-  "attempts": 3,
+  "input_tokens": 6200,
+  "output_tokens": 2692,
+  "attempts": 2,
   "script": {
-    "focus": "Domino's homepage: \"Start Your Order\" banner with ORDER ONLINE button, and the Mix and Match deal (any two items for $6.99 each, including the new Domino™ personal pizza)",
+    "focus": "Domino's homepage: Start Your Order banner with ORDER ONLINE button, and the Mix and Match deal (any two items for $6.99 each, including the new Domino personal pizza)",
     "scenes": [
       {
         "seconds": 3,
-        "image_id": "image:dominos/home/004.jpg",
+        "image_id": "image:dominos/home/005.jpg",
         "on_screen_text": "Start Your Order",
-        "voiceover": "Hungry? Start your order right now.",
-        "claims": []
+        "voiceover": "Hungry? Start your order today.",
+        "claims": [
+          {
+            "text": "A Start Your Order banner with an ORDER ONLINE button appears on the homepage.",
+            "source": "none"
+          }
+        ]
       },
       {
         "seconds": 4,
-        "image_id": "image:dominos/home/010.png",
-        "on_screen_text": "Any two items, $6.99 each",
-        "voiceover": "Mix and match. Any two items for $6.99 each.",
+        "image_id": "image:dominos/home/004.jpg",
+        "on_screen_text": "Mix and Match: any two for $6.99 each",
+        "voiceover": "Mix and Match. Any two items for six dollars and ninety-nine cents each.",
         "claims": [
           {
             "text": "Mix and Match deal: choose any two items for $6.99 each.",
@@ -31,30 +36,30 @@
         ]
       },
       {
-        "seconds": 5,
+        "seconds": 4,
         "image_id": "image:dominos/home/002.jpg",
-        "on_screen_text": "New Domino™ personal pizza included",
-        "voiceover": "Including the brand-new Domino™ personal pizza. Mix it up, your way.",
+        "on_screen_text": "Now featuring the new Domino personal pizza",
+        "voiceover": "Including the brand-new Domino personal pizza.",
         "claims": [
           {
-            "text": "The Mix and Match deal includes the new Domino™ personal pizza.",
+            "text": "The new Domino personal pizza is included in the Mix and Match deal.",
             "source": "none"
           }
         ]
       },
       {
-        "seconds": 3,
+        "seconds": 4,
         "image_id": null,
-        "on_screen_text": "Hit ORDER ONLINE on the homepage",
-        "voiceover": "Order online at Domino's today.",
+        "on_screen_text": "Order online for delivery or carryout",
+        "voiceover": "Order online now.",
         "claims": [
           {
-            "text": "The Domino's homepage has a Start Your Order banner with an ORDER ONLINE button.",
+            "text": "Customers can order online using the ORDER ONLINE button.",
             "source": "none"
           }
         ]
       }
     ],
-    "cta": "Tap ORDER ONLINE at Domino's today."
+    "cta": "Tap ORDER ONLINE to start your order."
   }
 }

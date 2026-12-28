@@ -3,13 +3,13 @@
   "system": "grounded",
   "mode": "nobrief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 5546,
-  "output_tokens": 522,
+  "input_tokens": 5471,
+  "output_tokens": 314,
   "claims": [
     {
       "claim": "Panera offers a Wake-Up BLT Asiago Everything Bagel Stack",
       "verdict": "supported",
-      "evidence": "Wake-Up BLT Asiago Everything Bagel Stack",
+      "evidence": "Skip the snooze button and make plans with our Wake-Up BLT Asiago Everything Bagel Stack.",
       "quote_found": true
     },
     {
@@ -19,45 +19,15 @@
       "quote_found": true
     },
     {
-      "claim": "Rapid Pick-Up is available",
-      "verdict": "supported",
-      "evidence": "Rapid Pick-Up",
-      "quote_found": true
-    },
-    {
-      "claim": "Delivery is available",
-      "verdict": "supported",
-      "evidence": "Delivery",
-      "quote_found": true
-    },
-    {
-      "claim": "You can order ahead for Rapid Pick-Up or Delivery",
-      "verdict": "unsupported",
-      "evidence": "",
-      "quote_found": false
-    },
-    {
-      "claim": "Joining MyPanera gets you 500 bonus points on your first purchase",
-      "verdict": "supported",
-      "evidence": "Get 500 bonus points with your first purchase.",
-      "quote_found": true
-    },
-    {
-      "claim": "The 500 bonus points offer is valid for 14 days",
-      "verdict": "supported",
-      "evidence": "Offer valid for 14 days.",
-      "quote_found": true
-    },
-    {
-      "claim": "MyPanera membership can be joined (Join MyPanera)",
-      "verdict": "supported",
-      "evidence": "Join MyPanera",
-      "quote_found": true
-    },
-    {
-      "claim": "Customers can start an order online",
+      "claim": "You can start an order at Panera (online ordering)",
       "verdict": "supported",
       "evidence": "Start an Order",
+      "quote_found": true
+    },
+    {
+      "claim": "Get 500 bonus points on your first purchase",
+      "verdict": "supported",
+      "evidence": "Get 500 bonus points with your first purchase.",
       "quote_found": true
     }
   ]

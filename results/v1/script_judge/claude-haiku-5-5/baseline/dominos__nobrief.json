@@ -1,0 +1,52 @@
+{
+  "id": "dominos",
+  "system": "baseline",
+  "mode": "nobrief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 4312,
+  "output_tokens": 454,
+  "claims": [
+    {
+      "claim": "You can start an order online at Domino's",
+      "verdict": "supported",
+      "evidence": "START YOUR ORDER",
+      "quote_found": true
+    },
+    {
+      "claim": "Any two items for $6.99 each (mix and match)",
+      "verdict": "supported",
+      "evidence": "MIX AND MATCH CHOOSE ANY TWO FOR $6.99 EACH.",
+      "quote_found": true
+    },
+    {
+      "claim": "The new Domino™ personal pizza is included in the $6.99 mix and match deal",
+      "verdict": "supported",
+      "evidence": "Choose any 2 or more items, including the NEW Domino™: our personal pizza with a Detroit Style Parmesan crust.",
+      "quote_found": true
+    },
+    {
+      "claim": "The Domino™ personal pizza is brand new",
+      "verdict": "supported",
+      "evidence": "INTRODUCING THE DOMINO™",
+      "quote_found": true
+    },
+    {
+      "claim": "You can order online at Domino's",
+      "verdict": "supported",
+      "evidence": "Dominos' Menu - Order Pizza, Pasta, Wings & More Online!",
+      "quote_found": false
+    },
+    {
+      "claim": "There is an ORDER ONLINE button on the homepage",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
+    },
+    {
+      "claim": "The offer is available today / right now (no end date or limited time stated in the ad)",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
+    }
+  ]
+}

@@ -38,68 +38,56 @@
     ]
   ],
   "errors": [],
-  "input_tokens": 4301,
-  "output_tokens": 1904,
+  "input_tokens": 4398,
+  "output_tokens": 2404,
   "attempts": 1,
   "script": {
     "focus": "Top Picks from Jordan sneakers",
     "scenes": [
       {
-        "seconds": 3,
+        "seconds": 4,
         "image_id": null,
         "on_screen_text": "Top Picks from Jordan",
         "voiceover": "Top picks from Jordan.",
         "claims": [
           {
-            "text": "Top Picks from Jordan sneakers are featured on Nike's home page.",
+            "text": "Top Picks from Jordan is a featured sneaker collection.",
             "source": "passage:nike/home/3"
           }
         ]
       },
       {
-        "seconds": 4,
+        "seconds": 8,
         "image_id": null,
-        "on_screen_text": "Built to make your mark",
-        "voiceover": "Air Jordan 4 Pink Thunder. Air Jordan 1 Retro High OG Metal.",
+        "on_screen_text": "Pink Thunder, Metal, Sacramento, Amethyst",
+        "voiceover": "Air Jordan 4 Pink Thunder. Air Jordan 1 Retro High OG Metal. Air Jordan 10 Retro Sacramento. Air Jordan 41 Amethyst.",
         "claims": [
           {
-            "text": "Air Jordan 4 \"Pink Thunder\" is a Top Pick from Jordan.",
+            "text": "Air Jordan 4 \"Pink Thunder\" is in the Top Picks from Jordan collection.",
             "source": "passage:nike/home/3"
           },
           {
-            "text": "Air Jordan 1 Retro High OG \"Metal\" is a Top Pick from Jordan.",
+            "text": "Air Jordan 1 Retro High OG \"Metal\" is in the Top Picks from Jordan collection.",
+            "source": "passage:nike/home/3"
+          },
+          {
+            "text": "Air Jordan 10 Retro \"Sacramento\" is in the Top Picks from Jordan collection.",
+            "source": "passage:nike/home/3"
+          },
+          {
+            "text": "Air Jordan 41 \"Amethyst\" is in the Top Picks from Jordan collection.",
             "source": "passage:nike/home/3"
           }
         ]
       },
       {
-        "seconds": 4,
+        "seconds": 3,
         "image_id": null,
-        "on_screen_text": "Five more picks. One game.",
-        "voiceover": "Air Jordan 10 Retro Sacramento. Air Jordan 41 Amethyst. Tatum 5 Snow Fight.",
-        "claims": [
-          {
-            "text": "Air Jordan 10 Retro \"Sacramento\" is a Top Pick from Jordan.",
-            "source": "passage:nike/home/3"
-          },
-          {
-            "text": "Air Jordan 41 \"Amethyst\" is a Top Pick from Jordan.",
-            "source": "passage:nike/home/3"
-          },
-          {
-            "text": "Tatum 5 \"Snow Fight\" is a Top Pick from Jordan.",
-            "source": "passage:nike/home/3"
-          }
-        ]
-      },
-      {
-        "seconds": 4,
-        "image_id": null,
-        "on_screen_text": "Step up. Find your pick.",
-        "voiceover": "Step up. Find your pick and get after it.",
+        "on_screen_text": "Shop Top Picks from Jordan today",
+        "voiceover": "Step up. Shop now.",
         "claims": []
       }
     ],
-    "cta": "Shop Top Picks from Jordan"
+    "cta": "Shop Top Picks from Jordan today"
   }
 }

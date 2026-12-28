@@ -1,0 +1,20 @@
+{
+  "id": "nike",
+  "system": "grounded",
+  "input_tokens": 930,
+  "output_tokens": 146,
+  "items": [
+    {
+      "item": "Air Jordan 4 \"Pink Thunder\"",
+      "covered": true
+    },
+    {
+      "item": "Air Jordan 10 Retro \"Sacramento\"",
+      "covered": true
+    },
+    {
+      "item": "Air Jordan 1 Retro High OG \"Metal\"",
+      "covered": true
+    }
+  ]
+}

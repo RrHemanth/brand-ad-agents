@@ -38,16 +38,16 @@
     ]
   ],
   "errors": [],
-  "input_tokens": 16674,
-  "output_tokens": 3648,
-  "attempts": 3,
+  "input_tokens": 10051,
+  "output_tokens": 2628,
+  "attempts": 2,
   "script": {
-    "focus": "The current LEGO sale on creative sets, pitched as gifts for every age and interest",
+    "focus": "Current LEGO sale on creative sets, pitched as gifts for every age and interest",
     "scenes": [
       {
         "seconds": 3,
-        "image_id": "image:lego/home/017.webp",
-        "on_screen_text": "Our sale is now on!",
+        "image_id": "image:lego/home/018.webp",
+        "on_screen_text": "Creative LEGO sets on sale now",
         "voiceover": "Our sale is now on!",
         "claims": [
           {
@@ -58,45 +58,36 @@
       },
       {
         "seconds": 4,
-        "image_id": "image:lego/home/018.webp",
-        "on_screen_text": "Creative sets for every age and interest",
-        "voiceover": "Creative LEGO sets that make great gifts for every age and interest.",
+        "image_id": "image:lego/page_1/048.webp",
+        "on_screen_text": "Gifts for every age and interest",
+        "voiceover": "Creative LEGO sets on sale make great gifts.",
         "claims": [
           {
-            "text": "Creative LEGO sets on sale make great gifts for every age and interest.",
+            "text": "Creative LEGO sets are on sale and make great gifts for every age and interest.",
             "source": "passage:lego/home/0"
-          },
-          {
-            "text": "Gifts are available for toddlers, kids, teens, and adults.",
-            "source": "passage:lego/home/14"
           }
         ]
       },
       {
-        "seconds": 4,
+        "seconds": 5,
         "image_id": "image:lego/page_1/046.webp",
-        "on_screen_text": "Curated sets for cars, flowers, gaming",
-        "voiceover": "Curated sets for adults who love cars, flowers, gaming, and more.",
+        "on_screen_text": "From toddlers to teens to adults",
+        "voiceover": "For toddlers, kids, teens, and adults, there's a perfect gift.",
         "claims": [
           {
-            "text": "Curated LEGO sets for adults match interests such as cars, flowers, and gaming.",
+            "text": "LEGO offers gifts for toddlers, kids, teens, and adults.",
             "source": "passage:lego/home/14"
           }
         ]
       },
       {
-        "seconds": 4,
+        "seconds": 3,
         "image_id": null,
-        "on_screen_text": "Double loyalty points on sale now",
-        "voiceover": "Plus, double loyalty points. Start building today!",
-        "claims": [
-          {
-            "text": "Double loyalty points are offered.",
-            "source": "passage:lego/home/0"
-          }
-        ]
+        "on_screen_text": "Shop the sale now",
+        "voiceover": "Shop now and start building.",
+        "claims": []
       }
     ],
-    "cta": "Shop the LEGO sale now"
+    "cta": "Shop now and start building."
   }
 }

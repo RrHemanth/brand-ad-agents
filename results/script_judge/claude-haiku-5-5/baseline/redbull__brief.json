@@ -3,53 +3,41 @@
   "system": "baseline",
   "mode": "brief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 6099,
-  "output_tokens": 479,
+  "input_tokens": 6109,
+  "output_tokens": 377,
   "claims": [
     {
-      "claim": "The product is called Red Bull Winter Edition",
-      "verdict": "supported",
-      "evidence": "The Red Bull Winter Edition with the subtle taste of pistachio and hints of caramel",
-      "quote_found": true
-    },
-    {
-      "claim": "Red Bull Winter Edition is available now / is here",
-      "verdict": "supported",
-      "evidence": "NEW SEASONAL FLAVOR",
-      "quote_found": true
-    },
-    {
-      "claim": "The Winter Edition is a new flavor",
-      "verdict": "supported",
-      "evidence": "NEW SEASONAL FLAVOR",
-      "quote_found": true
-    },
-    {
-      "claim": "The new flavor is Pistachio & Berries",
-      "verdict": "supported",
-      "evidence": "Pistachio & Berries",
-      "quote_found": true
-    },
-    {
-      "claim": "Winter Edition is available with sugar",
-      "verdict": "supported",
-      "evidence": "The Red Bull Winter Edition contains sugar, a fast-absorbing form of carbohydrate",
-      "quote_found": true
-    },
-    {
-      "claim": "Winter Edition is available sugar-free",
-      "verdict": "supported",
-      "evidence": "Also available without sugar",
-      "quote_found": true
-    },
-    {
-      "claim": "Red Bull gives you wiiings",
+      "claim": "Red Bull gives you wiiings (brand slogan)",
       "verdict": "supported",
       "evidence": "Red Bull gives you wiiings",
       "quote_found": true
     },
     {
-      "claim": "The Winter Edition is a seasonal (winter) product",
+      "claim": "There is a new Winter Edition Red Bull",
+      "verdict": "supported",
+      "evidence": "NEW SEASONAL FLAVOR",
+      "quote_found": true
+    },
+    {
+      "claim": "The Winter Edition flavor is Pistachio & Berries",
+      "verdict": "supported",
+      "evidence": "Pistachio & Berries",
+      "quote_found": true
+    },
+    {
+      "claim": "The Winter Edition is available with sugar",
+      "verdict": "supported",
+      "evidence": "The Red Bull Winter Edition contains sugar, a fast-absorbing form of carbohydrate",
+      "quote_found": true
+    },
+    {
+      "claim": "The Winter Edition is available sugar-free",
+      "verdict": "supported",
+      "evidence": "Also available without sugar",
+      "quote_found": true
+    },
+    {
+      "claim": "The Winter Edition is a seasonal (winter) product available this winter",
       "verdict": "supported",
       "evidence": "NEW SEASONAL FLAVOR",
       "quote_found": true

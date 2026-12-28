@@ -1,0 +1,93 @@
+{
+  "id": "apple",
+  "system": "grounded",
+  "mode": "nobrief",
+  "query": "Promotes the iPhone lineup with the headline \"Meet the most powerful iPhone lineup ever.\", plus Learn more and Shop iPhone buttons.",
+  "passages": [
+    [
+      "passage:apple/home/1",
+      "iPhone Meet the most powerful iPhone lineup ever. Learn more Shop iPhone Apple HomeView Designed for life at home. Buy Apple Watch Series 12 New year. New gear."
+    ],
+    [
+      "passage:apple/page_2/0",
+      "Carrier deals at Apple. That has a nice ring to it. Save big on a new iPhone at Apple, whether you shop online or in person at an Apple Store. Get great deals with select carriers when you trade in a device in any condition or when you skip the trade-in altogether. That’s right — it’s as good as it sounds."
+    ],
+    [
+      "passage:apple/page_2/1",
+      "Carrier deals at Apple. That has a nice ring to it. Save big on a new iPhone at Apple, whether you shop online or in person at an Apple Store. Get great deals with select carriers when you trade in a device in any condition or when you skip the trade-in altogether. That’s right — it’s as good as it sounds. See how it works Carrier deals video Carrier deals video All deals AT&T T-Mobile Verizon"
+    ],
+    [
+      "passage:apple/home/0",
+      "Apple Get 3 months of Apple One free with any new iPhone, iPad, or Mac.1 Learn more"
+    ],
+    [
+      "passage:apple/page_1/1",
+      "Shop Refurbished Mac iPad iPhone Watch Apple TV HomePod Accessories"
+    ],
+    [
+      "passage:apple/page_2/6",
+      "Buy and set up Apple products with an expert. Our Specialists can help you find the right device and answer questions about carrier deals and plans. After you make your purchase, we’ll invite you to come back so we can help you to transfer your data and set up your new device to your liking. Connect with a Specialist (Opens in a new window) (Opens in a new window) Reserve an in‑store shopping session Have questions?"
+    ],
+    [
+      "passage:apple/page_2/4",
+      "Get up to $1020 in credit after trade-in. Footnote ∆∆ New and existing Verizon customers can trade in an eligible device in any condition. Footnote ∆∆ iPhone Duo Verizon Get up to $1020 in credits. iPhone 18 Pro Verizon iPhone 18 Pro Max Verizon iPhone Air Verizon iPhone 17 Verizon Get up to $930 in credits. iPhone 17e Verizon Get up to $700 in credits. Shop iPhone"
+    ],
+    [
+      "passage:apple/home/3",
+      "AirPods Pro 3 The world’s best in-ear Active Noise Cancellation."
+    ]
+  ],
+  "errors": [],
+  "input_tokens": 8962,
+  "output_tokens": 3000,
+  "attempts": 2,
+  "script": {
+    "focus": "The iPhone lineup: \"Meet the most powerful iPhone lineup ever.\", with Learn more and Shop iPhone buttons",
+    "scenes": [
+      {
+        "seconds": 4,
+        "image_id": "image:apple/page_1/002.jpg",
+        "on_screen_text": "Meet the most powerful iPhone lineup ever.",
+        "voiceover": "Meet the most powerful iPhone lineup ever.",
+        "claims": [
+          {
+            "text": "Meet the most powerful iPhone lineup ever.",
+            "source": "passage:apple/home/1"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "Up to $1,020 in credit after trade-in",
+        "voiceover": "Trade in your device and get up to $1,020 in credit with Verizon.",
+        "claims": [
+          {
+            "text": "Get up to $1020 in credit after trade-in.",
+            "source": "passage:apple/page_2/4"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:apple/page_1/006.jpg",
+        "on_screen_text": "3 months of Apple One free",
+        "voiceover": "Get 3 months of Apple One free with any new iPhone.",
+        "claims": [
+          {
+            "text": "Get 3 months of Apple One free with any new iPhone, iPad, or Mac.",
+            "source": "passage:apple/home/0"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": null,
+        "on_screen_text": "Learn more  |  Shop iPhone",
+        "voiceover": "Learn more. Shop iPhone at Apple.",
+        "claims": []
+      }
+    ],
+    "cta": "Shop iPhone at Apple today."
+  }
+}

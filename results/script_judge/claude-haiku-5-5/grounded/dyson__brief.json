@@ -3,23 +3,35 @@
   "system": "grounded",
   "mode": "brief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 2967,
-  "output_tokens": 452,
+  "input_tokens": 2909,
+  "output_tokens": 406,
   "claims": [
     {
-      "claim": "Dyson products can be bought direct from Dyson.com",
+      "claim": "You can buy direct from Dyson.com",
       "verdict": "supported",
       "evidence": "only shopping direct from Dyson.com and authorized third party retailers",
       "quote_found": true
     },
     {
-      "claim": "Buy now, pay later financing is available",
+      "claim": "Dyson.com sells vacuums",
+      "verdict": "supported",
+      "evidence": "Dyson V9 Motorbar™ vacuum",
+      "quote_found": true
+    },
+    {
+      "claim": "Dyson.com sells air purifiers",
+      "verdict": "supported",
+      "evidence": "Dyson Purifier Big+Quiet Formaldehyde BP03",
+      "quote_found": true
+    },
+    {
+      "claim": "Buy now, pay later option is available",
       "verdict": "supported",
       "evidence": "Buy Now, Pay Later",
       "quote_found": true
     },
     {
-      "claim": "Financing is available from 0% APR",
+      "claim": "Financing available from 0 percent APR",
       "verdict": "supported",
       "evidence": "Financing from 0% APR",
       "quote_found": true
@@ -27,31 +39,13 @@
     {
       "claim": "Free shipping on all Dyson.com orders",
       "verdict": "supported",
-      "evidence": "Free shipping\nAll Dyson.com orders",
+      "evidence": "Free shipping All Dyson.com orders",
       "quote_found": true
     },
     {
       "claim": "Extended holiday returns are offered",
       "verdict": "supported",
       "evidence": "Extended holiday returns",
-      "quote_found": true
-    },
-    {
-      "claim": "A money-back guarantee is offered",
-      "verdict": "supported",
-      "evidence": "Money-back guarantee",
-      "quote_found": true
-    },
-    {
-      "claim": "Shopping at Dyson.com is protected (safe from counterfeits/fraud)",
-      "verdict": "supported",
-      "evidence": "Protect yourself from fraudsters by only shopping direct from Dyson.com",
-      "quote_found": true
-    },
-    {
-      "claim": "Orders from Dyson.com are delivered",
-      "verdict": "supported",
-      "evidence": "Free shipping",
       "quote_found": true
     }
   ]

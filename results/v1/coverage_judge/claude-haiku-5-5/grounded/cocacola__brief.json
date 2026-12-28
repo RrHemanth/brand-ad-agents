@@ -1,0 +1,20 @@
+{
+  "id": "cocacola",
+  "system": "grounded",
+  "input_tokens": 876,
+  "output_tokens": 126,
+  "items": [
+    {
+      "item": "A Full Year of Favorites Could Be Yours",
+      "covered": true
+    },
+    {
+      "item": "chance to win 24 (or equivalent)",
+      "covered": false
+    },
+    {
+      "item": "From vitaminwater to Sprite",
+      "covered": true
+    }
+  ]
+}

@@ -5,32 +5,27 @@
   "query": "The Coca-Cola Holiday Caravan, a festive section describing the caravan's North American holiday tour with a \"Learn More\" button.",
   "passages": [],
   "errors": [],
-  "input_tokens": 4848,
-  "output_tokens": 2025,
+  "input_tokens": 4918,
+  "output_tokens": 1817,
   "attempts": 2,
   "script": {
-    "focus": "The Coca-Cola Holiday Caravan, a festive North American holiday tour",
+    "focus": "The Coca-Cola Holiday Caravan, a festive North American holiday tour, with a Learn More button",
     "scenes": [
       {
-        "seconds": 3,
+        "seconds": 4,
         "image_id": "image:cocacola/home/001.png",
         "on_screen_text": "The Coca-Cola Holiday Caravan",
-        "voiceover": "Ho ho! The Coca-Cola Holiday Caravan is rolling in.",
-        "claims": [
-          {
-            "text": "The Coca-Cola Holiday Caravan is a holiday tour.",
-            "source": "none"
-          }
-        ]
+        "voiceover": "Hop aboard the Coca-Cola Holiday Caravan.",
+        "claims": []
       },
       {
         "seconds": 4,
         "image_id": "image:cocacola/home/005.png",
-        "on_screen_text": "North American holiday tour",
-        "voiceover": "This holiday season, it's touring across North America.",
+        "on_screen_text": "A North American holiday tour",
+        "voiceover": "Rolling across North America this holiday season.",
         "claims": [
           {
-            "text": "The Coca-Cola Holiday Caravan tours North America during the holidays.",
+            "text": "The Coca-Cola Holiday Caravan is touring North America during the holiday season.",
             "source": "none"
           }
         ]
@@ -38,18 +33,18 @@
       {
         "seconds": 4,
         "image_id": "image:cocacola/home/006.png",
-        "on_screen_text": "Grab a Coke, join the cheer",
-        "voiceover": "Stop by, grab a Coke, and cheer with us!",
+        "on_screen_text": "Celebrate the season with Coca-Cola",
+        "voiceover": "Join the celebration and cheer with us.",
         "claims": []
       },
       {
-        "seconds": 4,
+        "seconds": 3,
         "image_id": null,
-        "on_screen_text": "Learn More",
-        "voiceover": "Tap Learn More to join the fun!",
+        "on_screen_text": "Explore the Holiday Caravan today",
+        "voiceover": "Tap Learn More to explore.",
         "claims": []
       }
     ],
-    "cta": "Tap Learn More today"
+    "cta": "Tap Learn More to explore"
   }
 }

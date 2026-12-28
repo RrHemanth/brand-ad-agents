@@ -1,0 +1,60 @@
+{
+  "id": "lego",
+  "system": "baseline",
+  "mode": "nobrief",
+  "query": "Promotes the current sale on creative LEGO sets, pitched as gifts for every age and interest (\"Our sale is now on!\").",
+  "passages": [],
+  "errors": [],
+  "input_tokens": 6968,
+  "output_tokens": 1730,
+  "attempts": 2,
+  "script": {
+    "focus": "Current sale on creative LEGO sets, pitched as gifts for every age and interest",
+    "scenes": [
+      {
+        "seconds": 4,
+        "image_id": "image:lego/home/017.webp",
+        "on_screen_text": "Our sale is now on!",
+        "voiceover": "Our sale is now on!",
+        "claims": [
+          {
+            "text": "The LEGO sale is currently on.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:lego/home/018.webp",
+        "on_screen_text": "Creative sets for every age and interest",
+        "voiceover": "Creative LEGO sets for every age and every interest.",
+        "claims": [
+          {
+            "text": "LEGO creative sets are available for every age and interest.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:lego/page_1/045.webp",
+        "on_screen_text": "Find a gift that sparks imagination",
+        "voiceover": "Find a gift that sparks imagination and builds something wonderful.",
+        "claims": []
+      },
+      {
+        "seconds": 3,
+        "image_id": null,
+        "on_screen_text": "Shop the LEGO sale today",
+        "voiceover": "Shop the sale today.",
+        "claims": [
+          {
+            "text": "The LEGO sale is available today.",
+            "source": "none"
+          }
+        ]
+      }
+    ],
+    "cta": "Shop the LEGO sale today"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "dominos",
+  "system": "baseline",
+  "mode": "nobrief",
+  "query": "A \"Start Your Order\" banner with an ORDER ONLINE button, followed by the Mix and Match deal: choose any two items for $6.99 each, including the new Domino™ personal pizza.",
+  "passages": [],
+  "errors": [],
+  "input_tokens": 11451,
+  "output_tokens": 3761,
+  "attempts": 3,
+  "script": {
+    "focus": "Domino's homepage: \"Start Your Order\" banner with ORDER ONLINE button, and the Mix and Match deal (any two items for $6.99 each, including the new Domino™ personal pizza)",
+    "scenes": [
+      {
+        "seconds": 3,
+        "image_id": "image:dominos/home/004.jpg",
+        "on_screen_text": "Start Your Order",
+        "voiceover": "Hungry? Start your order right now.",
+        "claims": []
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:dominos/home/010.png",
+        "on_screen_text": "Any two items, $6.99 each",
+        "voiceover": "Mix and match. Any two items for $6.99 each.",
+        "claims": [
+          {
+            "text": "Mix and Match deal: choose any two items for $6.99 each.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 5,
+        "image_id": "image:dominos/home/002.jpg",
+        "on_screen_text": "New Domino™ personal pizza included",
+        "voiceover": "Including the brand-new Domino™ personal pizza. Mix it up, your way.",
+        "claims": [
+          {
+            "text": "The Mix and Match deal includes the new Domino™ personal pizza.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": null,
+        "on_screen_text": "Hit ORDER ONLINE on the homepage",
+        "voiceover": "Order online at Domino's today.",
+        "claims": [
+          {
+            "text": "The Domino's homepage has a Start Your Order banner with an ORDER ONLINE button.",
+            "source": "none"
+          }
+        ]
+      }
+    ],
+    "cta": "Tap ORDER ONLINE at Domino's today."
+  }
+}

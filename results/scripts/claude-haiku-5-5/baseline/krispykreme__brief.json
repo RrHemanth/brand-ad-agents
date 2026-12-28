@@ -5,27 +5,27 @@
   "query": "promote the Krispy Kreme Rewards loyalty program",
   "passages": [],
   "errors": [],
-  "input_tokens": 5241,
-  "output_tokens": 2339,
+  "input_tokens": 5546,
+  "output_tokens": 2404,
   "attempts": 2,
   "script": {
-    "focus": "Krispy Kreme Rewards loyalty program",
+    "focus": "Krispy Kreme Rewards loyalty program for everyday customers",
     "scenes": [
       {
-        "seconds": 3,
+        "seconds": 4,
         "image_id": "image:krispykreme/home/009.jpg",
-        "on_screen_text": "Holiday treats, even sweeter with rewards",
-        "voiceover": "Sweet treats, even sweeter.",
+        "on_screen_text": "Krispy Kreme Rewards",
+        "voiceover": "Sweeter days start here.",
         "claims": []
       },
       {
         "seconds": 4,
         "image_id": "image:krispykreme/home/010.jpg",
-        "on_screen_text": "Your everyday favorites now earn rewards",
-        "voiceover": "Every favorite helps you earn rewards.",
+        "on_screen_text": "Made for everyday treat lovers",
+        "voiceover": "Join Krispy Kreme Rewards and make every treat count.",
         "claims": [
           {
-            "text": "Purchases of everyday doughnut favorites earn Krispy Kreme Rewards.",
+            "text": "Krispy Kreme Rewards is a loyalty program for everyday customers.",
             "source": "none"
           }
         ]
@@ -33,26 +33,25 @@
       {
         "seconds": 4,
         "image_id": "image:krispykreme/home/011.jpg",
-        "on_screen_text": "Hot, iced, or frozen. All count.",
-        "voiceover": "Hot, iced, or frozen lattes count too.",
+        "on_screen_text": "Hot, iced or frozen. Every visit counts.",
+        "voiceover": "Hot, iced or frozen, start earning with every visit.",
         "claims": [
           {
-            "text": "Lattes in hot, iced, or frozen form count toward Krispy Kreme Rewards.",
+            "text": "Lattes are available hot, iced or frozen.",
+            "source": "none"
+          },
+          {
+            "text": "Customers earn rewards with every visit.",
             "source": "none"
           }
         ]
       },
       {
-        "seconds": 4,
+        "seconds": 3,
         "image_id": null,
-        "on_screen_text": "Krispy Kreme Rewards. Join the fun.",
-        "voiceover": "Join Krispy Kreme Rewards today.",
-        "claims": [
-          {
-            "text": "Krispy Kreme Rewards is a loyalty program open to everyday customers.",
-            "source": "none"
-          }
-        ]
+        "on_screen_text": "Join Krispy Kreme Rewards today",
+        "voiceover": "Sign up today.",
+        "claims": []
       }
     ],
     "cta": "Join Krispy Kreme Rewards today."

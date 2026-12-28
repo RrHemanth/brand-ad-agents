@@ -1,0 +1,40 @@
+{
+  "id": "wendys",
+  "system": "baseline",
+  "mode": "brief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 4280,
+  "output_tokens": 403,
+  "claims": [
+    {
+      "claim": "Holiday Frosty treats are newly available at Wendy's",
+      "verdict": "supported",
+      "evidence": "try our NEW Peppermint Frosty® lineup",
+      "quote_found": true
+    },
+    {
+      "claim": "Frosty treats are cold and creamy",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
+    },
+    {
+      "claim": "A Frosty key tag is available to ask for/buy at Wendy's",
+      "verdict": "supported",
+      "evidence": "snag a 2027 $3 Frosty® Key Tag for a daily FREE Classic Jr. Frosty® with purchase",
+      "quote_found": true
+    },
+    {
+      "claim": "The Frosty key tag benefits a cause/treats yourself (key tag gives free Frosty)",
+      "verdict": "supported",
+      "evidence": "buy a $3 Frosty® Key Tag to score a daily FREE Classic Jr. Frosty® with purchase from 11/11/26 through 12/31/27",
+      "quote_found": true
+    },
+    {
+      "claim": "The offer/products are available now (today) at Wendy's",
+      "verdict": "supported",
+      "evidence": "Available at participating U.S. Wendy’s® while supplies last.",
+      "quote_found": true
+    }
+  ]
+}

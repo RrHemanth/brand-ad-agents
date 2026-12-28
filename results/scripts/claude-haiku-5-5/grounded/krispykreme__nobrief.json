@@ -38,14 +38,14 @@
     ]
   ],
   "errors": [],
-  "input_tokens": 9135,
-  "output_tokens": 4391,
+  "input_tokens": 8939,
+  "output_tokens": 3681,
   "attempts": 2,
   "script": {
-    "focus": "Krispy Kreme homepage carousel \"Explore our Holiday Doughnuts\": Original Glazed, Caramel Toffee Cheesecake, Sugar Cookie and Hot Cocoa, plus the new Sugar Cookie Latte",
+    "focus": "Krispy Kreme homepage holiday doughnut carousel: Original Glazed, Caramel Toffee Cheesecake, Sugar Cookie and Hot Cocoa doughnuts",
     "scenes": [
       {
-        "seconds": 4,
+        "seconds": 3,
         "image_id": "image:krispykreme/home/009.jpg",
         "on_screen_text": "Explore our Holiday Doughnuts",
         "voiceover": "Explore our Holiday Doughnuts.",
@@ -59,44 +59,51 @@
       {
         "seconds": 4,
         "image_id": "image:krispykreme/home/010.jpg",
-        "on_screen_text": "Four festive doughnuts to choose from",
-        "voiceover": "Original Glazed, Caramel Toffee Cheesecake, Sugar Cookie, and Hot Cocoa. Pick your favorite!",
+        "on_screen_text": "Four festive holiday doughnuts",
+        "voiceover": "Original Glazed, Caramel Toffee Cheesecake, Sugar Cookie, and Hot Cocoa.",
         "claims": [
           {
-            "text": "The holiday doughnut carousel features Original Glazed Doughnut, Caramel Toffee Cheesecake Doughnut, Sugar Cookie Doughnut and Hot Cocoa Doughnut.",
+            "text": "The carousel showcases Original Glazed doughnut.",
+            "source": "passage:krispykreme/home/1"
+          },
+          {
+            "text": "The carousel showcases Caramel Toffee Cheesecake doughnut.",
+            "source": "passage:krispykreme/home/1"
+          },
+          {
+            "text": "The carousel showcases Sugar Cookie doughnut.",
+            "source": "passage:krispykreme/home/1"
+          },
+          {
+            "text": "The carousel showcases Hot Cocoa doughnut.",
             "source": "passage:krispykreme/home/1"
           }
         ]
       },
       {
         "seconds": 4,
-        "image_id": "image:krispykreme/home/011.jpg",
-        "on_screen_text": "New Sugar Cookie Latte: hot, iced or frozen",
-        "voiceover": "Sip the new Sugar Cookie Latte, hot, iced or frozen.",
+        "image_id": "image:krispykreme/page_4/001.webp",
+        "on_screen_text": "Now through January 4, 2027",
+        "voiceover": "Available November 3, 2026 through January 4, 2027 at participating shops.",
         "claims": [
           {
-            "text": "The Sugar Cookie Latte is a new holiday latte.",
-            "source": "passage:krispykreme/home/5"
+            "text": "The holiday doughnuts are available November 3, 2026 through January 4, 2027.",
+            "source": "passage:krispykreme/home/4"
           },
           {
-            "text": "The Sugar Cookie Latte can be enjoyed hot, iced or frozen.",
-            "source": "passage:krispykreme/home/5"
+            "text": "The holiday doughnuts are available at participating shops.",
+            "source": "passage:krispykreme/home/4"
           }
         ]
       },
       {
-        "seconds": 3,
+        "seconds": 4,
         "image_id": null,
-        "on_screen_text": "Nov 3, 2026 to Jan 4, 2027",
-        "voiceover": "Available at participating shops this holiday season.",
-        "claims": [
-          {
-            "text": "The holiday doughnuts are available November 3, 2026 through January 4, 2027 at participating shops.",
-            "source": "passage:krispykreme/home/4"
-          }
-        ]
+        "on_screen_text": "Explore our Holiday Doughnuts today",
+        "voiceover": "Make it merrier.",
+        "claims": []
       }
     ],
-    "cta": "Explore our Holiday Doughnuts today"
+    "cta": "Explore our Holiday Doughnuts today."
   }
 }

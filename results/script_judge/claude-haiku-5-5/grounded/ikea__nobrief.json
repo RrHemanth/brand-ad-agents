@@ -3,56 +3,50 @@
   "system": "grounded",
   "mode": "nobrief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 8179,
-  "output_tokens": 488,
+  "input_tokens": 8128,
+  "output_tokens": 418,
   "claims": [
     {
-      "claim": "IKEA Winter Sale is happening now",
+      "claim": "IKEA Winter Sale runs through 1/19",
       "verdict": "supported",
       "evidence": "The IKEA Winter Sale is here thru 1/19",
       "quote_found": true
     },
     {
-      "claim": "Winter Sale offers up to 50% off",
+      "claim": "Winter Sale offers up to 50 percent off",
       "verdict": "supported",
       "evidence": "Up to 50% off",
       "quote_found": true
     },
     {
-      "claim": "Discounts apply to hundreds of items",
-      "verdict": "supported",
-      "evidence": "Save on hundreds of items at the IKEA Winter Sale",
-      "quote_found": true
-    },
-    {
-      "claim": "Sofas & armchairs up to 40% off",
+      "claim": "Sofas and armchairs up to 40 percent off",
       "verdict": "supported",
       "evidence": "Up to 40% off select sofas & armchairs",
       "quote_found": true
     },
     {
-      "claim": "TROFAST storage up to 30% off",
-      "verdict": "supported",
-      "evidence": "Up to 30% off select TROFAST storage thru 1/19/27",
-      "quote_found": true
-    },
-    {
-      "claim": "Rugs & textiles up to 50% off",
+      "claim": "Rugs and textiles up to 50 percent off",
       "verdict": "supported",
       "evidence": "Up to 50% off select rugs and textiles",
       "quote_found": true
     },
     {
-      "claim": "IKEA Family members save an extra 10%",
+      "claim": "TROFAST storage is discounted (on sale)",
       "verdict": "supported",
-      "evidence": "IKEA Family members save an extra 10% on sale items in-store",
+      "evidence": "Up to 30% off select TROFAST toy storage*",
       "quote_found": true
     },
     {
-      "claim": "The extra 10% Family discount applies to all purchases/online as well (ad does not limit to in-store)",
-      "verdict": "unsupported",
-      "evidence": "",
-      "quote_found": false
+      "claim": "Desks and desk chairs are available at IKEA",
+      "verdict": "supported",
+      "evidence": "Desks & desk chairs",
+      "quote_found": true
+    },
+    {
+      "claim": "Desks are discounted / part of the sale (implied by sale context)",
+      "verdict": "supported",
+      "evidence": "Up to 30% off select desks*",
+      "quote_found": true
     }
   ]
 }

@@ -3,25 +3,31 @@
   "system": "grounded",
   "mode": "brief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 6359,
-  "output_tokens": 411,
+  "input_tokens": 6319,
+  "output_tokens": 439,
   "claims": [
     {
-      "claim": "Apple offers Certified Refurbished products (Apple Certified Refurbished)",
+      "claim": "Apple Certified Refurbished offers savings of up to 15%",
       "verdict": "supported",
       "evidence": "Apple Certified Refurbished products include a one‑year warranty, full functional testing, and savings up to 15%.",
       "quote_found": true
     },
     {
-      "claim": "Apple Certified Refurbished savings are up to 15%",
+      "claim": "Apple Certified Refurbished products include a one-year warranty",
       "verdict": "supported",
-      "evidence": "savings up to 15%",
+      "evidence": "Apple Certified Refurbished products include a one‑year warranty, full functional testing, and savings up to 15%.",
       "quote_found": true
     },
     {
-      "claim": "Apple Certified Refurbished products include a one-year warranty",
+      "claim": "Apple Certified Refurbished products include full functional testing",
       "verdict": "supported",
-      "evidence": "Apple Certified Refurbished products include a one‑year warranty",
+      "evidence": "Apple Certified Refurbished products include a one‑year warranty, full functional testing, and savings up to 15%.",
+      "quote_found": true
+    },
+    {
+      "claim": "Refurbished products give Apple devices new life",
+      "verdict": "supported",
+      "evidence": "Give an Apple device new life.",
       "quote_found": true
     },
     {
@@ -31,15 +37,9 @@
       "quote_found": true
     },
     {
-      "claim": "Refurbished Apple devices give an Apple device new life",
+      "claim": "Apple Certified Refurbished products are available to shop now",
       "verdict": "supported",
-      "evidence": "Give an Apple device new life.",
-      "quote_found": true
-    },
-    {
-      "claim": "You can save on Apple devices (via refurbished and trade-in)",
-      "verdict": "supported",
-      "evidence": "Save with Apple Trade In.",
+      "evidence": "Shop Refurbished",
       "quote_found": true
     }
   ]

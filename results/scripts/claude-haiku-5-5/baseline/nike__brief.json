@@ -5,51 +5,51 @@
   "query": "promote the Top Picks from Jordan sneakers",
   "passages": [],
   "errors": [],
-  "input_tokens": 7377,
-  "output_tokens": 2253,
+  "input_tokens": 7617,
+  "output_tokens": 2322,
   "attempts": 2,
   "script": {
     "focus": "Top Picks from Jordan sneakers",
     "scenes": [
       {
-        "seconds": 3,
-        "image_id": "image:nike/home/006.jpg",
+        "seconds": 4,
+        "image_id": null,
         "on_screen_text": "Top Picks from Jordan",
-        "voiceover": "Step up. Push harder.",
+        "voiceover": "Push past your limits with the Top Picks from Jordan.",
+        "claims": [
+          {
+            "text": "Nike is promoting Top Picks from Jordan sneakers.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:nike/home/006.jpg",
+        "on_screen_text": "Built for every rep and every stride",
+        "voiceover": "Train harder. Move faster. Own every step.",
         "claims": []
       },
       {
         "seconds": 4,
         "image_id": "image:nike/page_2/082.jpg",
-        "on_screen_text": "Jordan sneakers built for every move",
-        "voiceover": "Jordan's top picks are here. Built for every move you make.",
+        "on_screen_text": "Jordan sneakers, our top picks",
+        "voiceover": "Find your pick in the Jordan lineup.",
         "claims": [
           {
-            "text": "Top Picks from Jordan sneakers are available to shop.",
+            "text": "Top Picks from Jordan sneakers are featured in this promotion.",
             "source": "none"
           }
         ]
       },
       {
-        "seconds": 4,
-        "image_id": "image:nike/page_2/108.jpg",
-        "on_screen_text": "Find your pair today",
-        "voiceover": "Lace up, own the court, and go after it.",
-        "claims": []
-      },
-      {
-        "seconds": 4,
+        "seconds": 3,
         "image_id": null,
-        "on_screen_text": "Shop Top Picks from Jordan now",
-        "voiceover": "Shop the Top Picks from Jordan now.",
-        "claims": [
-          {
-            "text": "Top Picks from Jordan sneakers are available to shop.",
-            "source": "none"
-          }
-        ]
+        "on_screen_text": "Shop Top Picks from Jordan today",
+        "voiceover": "Shop Top Picks from Jordan today.",
+        "claims": []
       }
     ],
-    "cta": "Shop Top Picks from Jordan now"
+    "cta": "Shop Top Picks from Jordan today."
   }
 }

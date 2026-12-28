@@ -1,0 +1,110 @@
+{
+  "id": "ikea",
+  "system": "grounded",
+  "mode": "brief",
+  "query": "promote the IKEA Family member savings on iconic furniture picks through 1/10",
+  "passages": [
+    [
+      "passage:ikea/page_1/1",
+      "IKEA Family members save an extra 10% on sale items in-store"
+    ],
+    [
+      "passage:ikea/page_3/2",
+      "Save an extra 10% on Winter Sale by joining IKEA Family! IKEA Family members save an extra 10% on Winter Sale items and select clearance products thru 1/19/27. Terms and conditions apply."
+    ],
+    [
+      "passage:ikea/page_3/3",
+      "Save on iconic IKEA finds in-store and online thru 1/10 Save $14 on white BILLY bookcase (31½×11×79½\") thru 1/10* IKEA Family price Save $50 on STORKLINTA white dresser 55 1/8x18 7/8x29 1/2\" Save $20 on white LACK wall shelf (11¾×74¾\") thru 1/10* Save $70 on KURA reversible twin bed thru 1/10*"
+    ],
+    [
+      "passage:ikea/home/7",
+      "IKEA Family members save an additional 10% on sale items in-store only* Skip listing"
+    ],
+    [
+      "passage:ikea/page_1/23",
+      "Earn rewards faster as an IKEA Family member Every purchase brings you closer to exclusive perks. Join IKEA Family today and start earning rewards on your Winter sale favorites. Learn more"
+    ],
+    [
+      "passage:ikea/home/8",
+      "Want more savings? Join IKEA Family for free! Up to 40% off select storage cabinets* Up to 50% off select home decor & accessories* Up to 40% off select dining tables & chairs* Up to 20% off select bathroom furniture* Up to 20% off select beds* Up to 25% off select kitchen & appliances* Up to 30% off select outdoor furniture*"
+    ],
+    [
+      "passage:ikea/page_1/5",
+      "Save up to 40% on Winter Sale clearance items! IKEA Family members save an additional 10% on clearance items, in-store only, while supplies last. Join IKEA Family for free! Shop clearance items"
+    ],
+    [
+      "passage:ikea/home/11",
+      "Save $70 on KURA reversible twin bed thru 1/10* Regular price $299, now only $229. IKEA Family and Business Network member offer valid online and in-store thru 1/10/27."
+    ]
+  ],
+  "errors": [],
+  "input_tokens": 10593,
+  "output_tokens": 4610,
+  "attempts": 2,
+  "script": {
+    "focus": "IKEA Family member savings on iconic furniture picks thru 1/10",
+    "scenes": [
+      {
+        "seconds": 3,
+        "image_id": "image:ikea/home/068.jpg",
+        "on_screen_text": "IKEA Family member savings on iconic finds",
+        "voiceover": "IKEA Family members save on iconic favorites.",
+        "claims": [
+          {
+            "text": "Save on iconic IKEA finds in-store and online thru 1/10",
+            "source": "passage:ikea/page_3/3"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:ikea/page_3/021.jpg",
+        "on_screen_text": "Save $14 BILLY bookcase, $20 LACK shelf",
+        "voiceover": "Save $14 on white BILLY bookcase and $20 on white LACK wall shelf.",
+        "claims": [
+          {
+            "text": "Save $14 on white BILLY bookcase (31½×11×79½\") thru 1/10 IKEA Family price",
+            "source": "passage:ikea/page_3/3"
+          },
+          {
+            "text": "Save $20 on white LACK wall shelf (11¾×74¾\") thru 1/10",
+            "source": "passage:ikea/page_3/3"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "Save $70 KURA bed, $50 STORKLINTA dresser",
+        "voiceover": "Save $70 on the KURA twin bed, $50 on STORKLINTA dresser.",
+        "claims": [
+          {
+            "text": "Save $70 on KURA reversible twin bed thru 1/10",
+            "source": "passage:ikea/page_3/3"
+          },
+          {
+            "text": "Save $50 on STORKLINTA white dresser",
+            "source": "passage:ikea/page_3/3"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "Join IKEA Family free. Shop thru 1/10",
+        "voiceover": "Join IKEA Family free. Shop thru 1/10.",
+        "claims": [
+          {
+            "text": "Join IKEA Family for free",
+            "source": "passage:ikea/home/8"
+          },
+          {
+            "text": "Offers valid thru 1/10",
+            "source": "passage:ikea/page_3/3"
+          }
+        ]
+      }
+    ],
+    "cta": "Join IKEA Family free today"
+  }
+}

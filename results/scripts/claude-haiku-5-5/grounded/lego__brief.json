@@ -38,64 +38,61 @@
     ]
   ],
   "errors": [],
-  "input_tokens": 9369,
-  "output_tokens": 2938,
+  "input_tokens": 9605,
+  "output_tokens": 2861,
   "attempts": 2,
   "script": {
-    "focus": "LEGO loyalty program and member benefits: earn points, redeem rewards, unlock member perks",
+    "focus": "LEGO loyalty program and member benefits",
     "scenes": [
-      {
-        "seconds": 3,
-        "image_id": "image:lego/page_1/041.webp",
-        "on_screen_text": "Build something rewarding",
-        "voiceover": "Imagine what you could build.",
-        "claims": []
-      },
       {
         "seconds": 4,
         "image_id": "image:lego/home/017.webp",
-        "on_screen_text": "Earn loyalty points with every purchase",
-        "voiceover": "Join the LEGO loyalty program and start earning points with every purchase.",
+        "on_screen_text": "Earn points with every purchase",
+        "voiceover": "Every LEGO purchase earns loyalty points.",
         "claims": [
           {
-            "text": "Join the LEGO loyalty program and start earning points with every purchase.",
+            "text": "Start earning loyalty points with every purchase.",
             "source": "passage:lego/page_3/2"
-          },
-          {
-            "text": "Join our loyalty program to unlock member benefits.",
-            "source": "passage:lego/home/10"
-          }
-        ]
-      },
-      {
-        "seconds": 4,
-        "image_id": "image:lego/page_2/041.webp",
-        "on_screen_text": "Member-only rewards and LEGOLAND tickets",
-        "voiceover": "Redeem points for savings, rewards, and experiences. Plus member-only rewards, special discounts, and LEGOLAND tickets.",
-        "claims": [
-          {
-            "text": "Redeem loyalty points for savings, rewards, experiences and more.",
-            "source": "passage:lego/page_3/2"
-          },
-          {
-            "text": "Member-only rewards, LEGO gear, special discounts, LEGOLAND tickets and more.",
-            "source": "passage:lego/home/12"
           }
         ]
       },
       {
         "seconds": 4,
         "image_id": null,
-        "on_screen_text": "Become a member today",
-        "voiceover": "Unlock member benefits right away.",
+        "on_screen_text": "Redeem for savings, rewards, experiences",
+        "voiceover": "Redeem points for savings and rewards.",
         "claims": [
           {
-            "text": "Unlock member benefits right away.",
+            "text": "Loyalty points can be redeemed for savings, rewards, experiences and more.",
+            "source": "passage:lego/page_3/2"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:lego/page_1/013.webp",
+        "on_screen_text": "Member-only discounts, gear and LEGOLAND tickets",
+        "voiceover": "Members unlock discounts, LEGO gear, and LEGOLAND tickets.",
+        "claims": [
+          {
+            "text": "Member-only rewards include LEGO gear, special discounts, LEGOLAND tickets and more.",
+            "source": "passage:lego/home/12"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": null,
+        "on_screen_text": "Join now. Unlock member benefits right away",
+        "voiceover": "Join today and unlock your perks.",
+        "claims": [
+          {
+            "text": "Join our loyalty program and unlock member benefits right away.",
             "source": "passage:lego/home/10"
           }
         ]
       }
     ],
-    "cta": "Become a member today"
+    "cta": "Join the LEGO loyalty program today"
   }
 }

@@ -5,20 +5,20 @@
   "query": "A \"New Year. New Trends.\" hero promoting metallic and sparkle styles with a \"Shop the Trends\" button, under the \"Comfort Reigns\" banner.",
   "passages": [],
   "errors": [],
-  "input_tokens": 7622,
-  "output_tokens": 2299,
+  "input_tokens": 7995,
+  "output_tokens": 2469,
   "attempts": 2,
   "script": {
-    "focus": "New Year. New Trends. Metallic and sparkle Crocs styles, with a Shop the Trends button under the Comfort Reigns banner",
+    "focus": "New Year. New Trends. Metallic and sparkle Crocs styles under the Comfort Reigns banner",
     "scenes": [
       {
         "seconds": 3,
         "image_id": "image:crocs/page_1/002.jpg",
-        "on_screen_text": "Metallic and sparkle styles are here",
-        "voiceover": "New Year. New Trends.",
+        "on_screen_text": "New Year. New Trends.",
+        "voiceover": "New year, new trends.",
         "claims": [
           {
-            "text": "Crocs is promoting metallic and sparkle styles for the New Year.",
+            "text": "Crocs is promoting new trends for the new year.",
             "source": "none"
           }
         ]
@@ -26,11 +26,11 @@
       {
         "seconds": 4,
         "image_id": "image:crocs/home/002.png",
-        "on_screen_text": "Sequins, shine, and all-day comfort",
-        "voiceover": "Metallic shine and sparkle that turns heads, all day long.",
+        "on_screen_text": "Metallic and sparkle styles",
+        "voiceover": "Metallic shine and sparkle styles take the spotlight.",
         "claims": [
           {
-            "text": "Crocs offers metallic and sparkle styles.",
+            "text": "Metallic and sparkle styles are featured.",
             "source": "none"
           }
         ]
@@ -38,8 +38,8 @@
       {
         "seconds": 4,
         "image_id": "image:crocs/home/004.jpg",
-        "on_screen_text": "Comfort Reigns. Add charms to make it yours",
-        "voiceover": "Add charms and pearls to make every pair uniquely yours.",
+        "on_screen_text": "Make them yours with Jibbitz charms",
+        "voiceover": "Add Jibbitz charms to make every pair yours.",
         "claims": [
           {
             "text": "Jibbitz charms can be added to Crocs.",
@@ -50,8 +50,8 @@
       {
         "seconds": 4,
         "image_id": null,
-        "on_screen_text": "Comfort Reigns",
-        "voiceover": "Comfort Reigns. Shop the Trends at Crocs.",
+        "on_screen_text": "Comfort Reigns. Shop the Trends.",
+        "voiceover": "Comfort reigns. Shop the trends now.",
         "claims": []
       }
     ],

@@ -4,52 +4,52 @@
   "mode": "nobrief",
   "query": "Ordering options: under the headline \"It's our pleasure to serve you again soon,\" the hero promotes Order pickup, Order delivery, and Order catering, shown beside a tray of chicken bites.",
   "passages": [],
-  "errors": [],
-  "input_tokens": 8324,
-  "output_tokens": 2753,
-  "attempts": 2,
+  "errors": [
+    "scene 1: image_id chickfila/home/001.jpg is not in the usable image list",
+    "scene 2: image_id chickfila/home/001.jpg is not in the usable image list"
+  ],
+  "input_tokens": 13216,
+  "output_tokens": 2502,
+  "attempts": 3,
   "script": {
-    "focus": "Chick-fil-A homepage ordering options: order pickup, order delivery, and order catering, beside a tray of chicken bites under the headline \"It's our pleasure to serve you again soon.\"",
+    "focus": "Chick-fil-A homepage ordering options: order pickup, order delivery, and order catering, beside a tray of chicken bites",
     "scenes": [
       {
         "seconds": 5,
-        "image_id": "image:chickfila/home/001.jpg",
-        "on_screen_text": "Chicken bites, festive and ready to share",
+        "image_id": "chickfila/home/001.jpg",
+        "on_screen_text": "Our pleasure to serve you again soon",
         "voiceover": "It's our pleasure to serve you again soon.",
         "claims": []
       },
       {
-        "seconds": 6,
-        "image_id": "image:chickfila/home/008.jpg",
+        "seconds": 5,
+        "image_id": "chickfila/home/001.jpg",
         "on_screen_text": "Pickup, delivery, or catering",
-        "voiceover": "Choose pickup, delivery, or catering, all made to order.",
+        "voiceover": "Order pickup, order delivery, or order catering. Made to order and ready for you.",
         "claims": [
           {
-            "text": "Chick-fil-A offers pickup for orders.",
+            "text": "Order pickup, order delivery, and order catering are available.",
             "source": "none"
           },
           {
-            "text": "Chick-fil-A offers delivery for orders.",
-            "source": "none"
-          },
-          {
-            "text": "Chick-fil-A offers catering for orders.",
-            "source": "none"
-          },
-          {
-            "text": "Chick-fil-A meals are made to order.",
+            "text": "Meals are made to order.",
             "source": "none"
           }
         ]
       },
       {
-        "seconds": 4,
+        "seconds": 5,
         "image_id": null,
-        "on_screen_text": "Ready when you are",
-        "voiceover": "Warm, friendly, and ready when you are.",
-        "claims": []
+        "on_screen_text": "Order Chick-fil-A today",
+        "voiceover": "Choose pickup, delivery, or catering at Chick-fil-A today.",
+        "claims": [
+          {
+            "text": "Pickup, delivery, and catering ordering is offered at Chick-fil-A.",
+            "source": "none"
+          }
+        ]
       }
     ],
-    "cta": "Order pickup, delivery, or catering today"
+    "cta": "Order Chick-fil-A today"
   }
 }

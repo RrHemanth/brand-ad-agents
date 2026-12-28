@@ -3,49 +3,43 @@
   "system": "grounded",
   "mode": "nobrief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 5730,
-  "output_tokens": 374,
+  "input_tokens": 5756,
+  "output_tokens": 340,
   "claims": [
     {
-      "claim": "Crocs offers metallic and sparkle styles",
-      "verdict": "supported",
-      "evidence": "Metallics, sparkle, and personality are in.",
-      "quote_found": true
-    },
-    {
-      "claim": "It's a New Year with new trends",
+      "claim": "Crocs has a New Year, New Trends campaign/collection",
       "verdict": "supported",
       "evidence": "New Year. New Trends.",
       "quote_found": true
     },
     {
-      "claim": "Metallics and sparkle are in (trending)",
+      "claim": "Metallics, sparkle, and personality are in (trends)",
       "verdict": "supported",
       "evidence": "Metallics, sparkle, and personality are in.",
       "quote_found": true
     },
     {
-      "claim": "Personality is in; playing it safe is so last year",
+      "claim": "Crocs offers metallic/sparkle styles",
       "verdict": "supported",
-      "evidence": "Playing it safe? So last year.",
+      "evidence": "Classic Fleece Lined Metallic Gems Clog",
       "quote_found": true
     },
     {
-      "claim": "Comfort Reigns",
+      "claim": "Comfort reigns",
       "verdict": "supported",
       "evidence": "Comfort Reigns",
       "quote_found": true
     },
     {
-      "claim": "There is a 'Shop the Trends' option/button to shop the trends",
+      "claim": "Playing it safe is 'so last year'",
       "verdict": "supported",
-      "evidence": "Shop the Trends",
+      "evidence": "Playing it safe? So last year.",
       "quote_found": true
     },
     {
-      "claim": "Trend styles can be shopped at Crocs.com",
+      "claim": "Viewers can shop the trends at Crocs",
       "verdict": "supported",
-      "evidence": "Crocs",
+      "evidence": "Shop the Trends",
       "quote_found": true
     }
   ]

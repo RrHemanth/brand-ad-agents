@@ -38,20 +38,20 @@
     ]
   ],
   "errors": [],
-  "input_tokens": 10593,
-  "output_tokens": 4610,
+  "input_tokens": 10479,
+  "output_tokens": 4320,
   "attempts": 2,
   "script": {
-    "focus": "IKEA Family member savings on iconic furniture picks thru 1/10",
+    "focus": "IKEA Family member savings on iconic IKEA furniture picks, thru 1/10",
     "scenes": [
       {
         "seconds": 3,
-        "image_id": "image:ikea/home/068.jpg",
-        "on_screen_text": "IKEA Family member savings on iconic finds",
-        "voiceover": "IKEA Family members save on iconic favorites.",
+        "image_id": null,
+        "on_screen_text": "Iconic IKEA picks for IKEA Family members",
+        "voiceover": "IKEA Family members save on iconic picks.",
         "claims": [
           {
-            "text": "Save on iconic IKEA finds in-store and online thru 1/10",
+            "text": "Save on iconic IKEA finds in-store and online thru January 10",
             "source": "passage:ikea/page_3/3"
           }
         ]
@@ -59,47 +59,43 @@
       {
         "seconds": 4,
         "image_id": "image:ikea/page_3/021.jpg",
-        "on_screen_text": "Save $14 BILLY bookcase, $20 LACK shelf",
-        "voiceover": "Save $14 on white BILLY bookcase and $20 on white LACK wall shelf.",
+        "on_screen_text": "Save 14 dollars on white BILLY bookcase",
+        "voiceover": "Save 14 dollars on BILLY. Save 20 on LACK.",
         "claims": [
           {
-            "text": "Save $14 on white BILLY bookcase (31½×11×79½\") thru 1/10 IKEA Family price",
+            "text": "Save 14 dollars on white BILLY bookcase thru January 10, IKEA Family price",
             "source": "passage:ikea/page_3/3"
           },
           {
-            "text": "Save $20 on white LACK wall shelf (11¾×74¾\") thru 1/10",
+            "text": "Save 20 dollars on white LACK wall shelf thru January 10",
             "source": "passage:ikea/page_3/3"
           }
         ]
       },
       {
         "seconds": 4,
-        "image_id": null,
-        "on_screen_text": "Save $70 KURA bed, $50 STORKLINTA dresser",
-        "voiceover": "Save $70 on the KURA twin bed, $50 on STORKLINTA dresser.",
+        "image_id": "image:ikea/page_2/036.jpg",
+        "on_screen_text": "KURA reversible twin bed: save 70 dollars",
+        "voiceover": "Save 70 dollars on KURA twin bed.",
         "claims": [
           {
-            "text": "Save $70 on KURA reversible twin bed thru 1/10",
-            "source": "passage:ikea/page_3/3"
-          },
-          {
-            "text": "Save $50 on STORKLINTA white dresser",
-            "source": "passage:ikea/page_3/3"
+            "text": "Save 70 dollars on KURA reversible twin bed thru January 10",
+            "source": "passage:ikea/home/11"
           }
         ]
       },
       {
         "seconds": 4,
         "image_id": null,
-        "on_screen_text": "Join IKEA Family free. Shop thru 1/10",
-        "voiceover": "Join IKEA Family free. Shop thru 1/10.",
+        "on_screen_text": "Join IKEA Family for free",
+        "voiceover": "Join IKEA Family free. Thru January 10.",
         "claims": [
           {
             "text": "Join IKEA Family for free",
             "source": "passage:ikea/home/8"
           },
           {
-            "text": "Offers valid thru 1/10",
+            "text": "Offer runs thru January 10",
             "source": "passage:ikea/page_3/3"
           }
         ]

@@ -38,29 +38,29 @@
     ]
   ],
   "errors": [],
-  "input_tokens": 11259,
-  "output_tokens": 3394,
-  "attempts": 2,
+  "input_tokens": 21649,
+  "output_tokens": 5606,
+  "attempts": 3,
   "script": {
     "focus": "Cozy lined winter styles in the Unfurgettable collection",
     "scenes": [
       {
         "seconds": 3,
-        "image_id": "image:crocs/home/005.png",
-        "on_screen_text": "Cozy lined styles. Unfurgettable collection.",
-        "voiceover": "Get cozy this season in the Unfurgettable collection.",
+        "image_id": null,
+        "on_screen_text": "Unfurgettable Collection: Cozy Lined Winter Styles",
+        "voiceover": "Cozy lined winter styles, unfurgettable.",
         "claims": [
           {
-            "text": "Unfurgettable collection",
+            "text": "Unfurgettable collection includes cozy lined winter styles",
             "source": "passage:crocs/page_4/2"
           }
         ]
       },
       {
         "seconds": 4,
-        "image_id": "image:crocs/page_3/005.jpg",
+        "image_id": "image:crocs/home/023.png",
         "on_screen_text": "Unfurgettable Cozy Clog: $39.99",
-        "voiceover": "Fuzzy-lined and fully bold: the Unfurgettable Cozy Clog, $39.99.",
+        "voiceover": "Meet the Unfurgettable Cozy Clog, 39 dollars and 99 cents.",
         "claims": [
           {
             "text": "Unfurgettable Cozy Clog is priced at $39.99",
@@ -70,13 +70,13 @@
       },
       {
         "seconds": 4,
-        "image_id": "image:crocs/home/023.png",
+        "image_id": "image:crocs/page_4/008.png",
         "on_screen_text": "Unfurgettable Quilted Clog: $69.99",
-        "voiceover": "Quilted styles too, like the Unfurgettable Quilted Clog, $69.99.",
+        "voiceover": "Go quilted for 69 dollars.",
         "claims": [
           {
             "text": "Unfurgettable Quilted Clog is priced at $69.99",
-            "source": "passage:crocs/page_4/2"
+            "source": "passage:crocs/home/9"
           }
         ]
       },
@@ -84,15 +84,15 @@
         "seconds": 4,
         "image_id": null,
         "on_screen_text": "Winter Favorites: $30 off $100",
-        "voiceover": "Plus, $30 off $100 on Winter Favorites.",
+        "voiceover": "Spend 100 dollars, save 30 on winter favorites.",
         "claims": [
           {
-            "text": "Winter Favorites: Get $30 Off $100",
+            "text": "Winter Favorites offer: get 30 dollars off 100 dollars",
             "source": "passage:crocs/home/0"
           }
         ]
       }
     ],
-    "cta": "Shop the Unfurgettable collection now"
+    "cta": "Shop Unfurgettable cozy styles now."
   }
 }

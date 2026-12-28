@@ -38,56 +38,49 @@
     ]
   ],
   "errors": [],
-  "input_tokens": 7043,
-  "output_tokens": 1762,
+  "input_tokens": 9121,
+  "output_tokens": 3185,
   "attempts": 2,
   "script": {
-    "focus": "Holiday bakery treats: Sugar Plum Cheese Danish, Snowman Cookie, Cranberry Bliss Bar",
+    "focus": "Holiday bakery treats: Sugar Plum Cheese Danish, Snowman Cookie and Cranberry Bliss Bar",
     "scenes": [
       {
-        "seconds": 4,
-        "image_id": "image:starbucks/home/004.jpg",
-        "on_screen_text": "Holiday treats are back",
-        "voiceover": "Our beloved holiday treats are back.",
+        "seconds": 3,
+        "image_id": null,
+        "on_screen_text": "A taste of holiday magic",
+        "voiceover": "Holiday treats are back at Starbucks.",
         "claims": [
           {
-            "text": "The Sugar Plum Cheese Danish, Snowman Cookie and Cranberry Bliss Bar are back for the holidays.",
+            "text": "Holiday treats are back at Starbucks.",
             "source": "passage:starbucks/home/4"
           }
         ]
       },
       {
-        "seconds": 4,
-        "image_id": "image:starbucks/home/002.jpg",
-        "on_screen_text": "Festive flavors, rich and cheerful",
-        "voiceover": "Holiday flavors are in town: peppermint, caramel brulée, sugar cookie.",
+        "seconds": 7,
+        "image_id": "image:starbucks/home/004.jpg",
+        "on_screen_text": "Sugar Plum Danish, Snowman Cookie, Cranberry Bliss Bar",
+        "voiceover": "Try the Sugar Plum Cheese Danish, Snowman Cookie and Cranberry Bliss Bar, back to sweeten the season.",
         "claims": [
           {
-            "text": "Holiday flavors include peppermint, caramel brulée and sugar cookie.",
+            "text": "The Sugar Plum Cheese Danish, Snowman Cookie and Cranberry Bliss Bar are back for the holiday season.",
+            "source": "passage:starbucks/home/4"
+          }
+        ]
+      },
+      {
+        "seconds": 5,
+        "image_id": "image:starbucks/home/002.jpg",
+        "on_screen_text": "See the holiday menu today",
+        "voiceover": "Savor the season of joy.",
+        "claims": [
+          {
+            "text": "Holiday flavors are in town, and the holiday menu is available to see.",
             "source": "passage:starbucks/home/2"
           }
         ]
-      },
-      {
-        "seconds": 4,
-        "image_id": "image:starbucks/page_1/012.jpg",
-        "on_screen_text": "A holiday tradition on ice",
-        "voiceover": "Pair it with an Iced Sugar Cookie Latte, a holiday tradition on ice.",
-        "claims": [
-          {
-            "text": "The Iced Sugar Cookie Latte is a holiday tradition on ice.",
-            "source": "passage:starbucks/page_1/12"
-          }
-        ]
-      },
-      {
-        "seconds": 3,
-        "image_id": null,
-        "on_screen_text": "Treat yourself this season",
-        "voiceover": "Find the holiday bakery at Starbucks today.",
-        "claims": []
       }
     ],
-    "cta": "Find the holiday bakery at Starbucks"
+    "cta": "See the holiday menu today"
   }
 }

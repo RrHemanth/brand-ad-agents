@@ -1,0 +1,69 @@
+{
+  "id": "dominos",
+  "system": "baseline",
+  "mode": "brief",
+  "query": "promote the weeklong carryout and combo deals",
+  "passages": [],
+  "errors": [],
+  "input_tokens": 6082,
+  "output_tokens": 2667,
+  "attempts": 2,
+  "script": {
+    "focus": "Weeklong carryout deals and combo deals from Domino's",
+    "scenes": [
+      {
+        "seconds": 4,
+        "image_id": "image:dominos/home/001.jpg",
+        "on_screen_text": "Weeklong carryout deals are here",
+        "voiceover": "Hungry? Domino's has weeklong carryout deals you'll love.",
+        "claims": [
+          {
+            "text": "Domino's offers weeklong carryout deals.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:dominos/page_3/004.jpg",
+        "on_screen_text": "Combo deals, made for carryout",
+        "voiceover": "Grab a combo deal for carryout tonight.",
+        "claims": [
+          {
+            "text": "Domino's offers combo deals for carryout.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:dominos/home/005.jpg",
+        "on_screen_text": "Order online, by app, or website",
+        "voiceover": "Order online, by app, or website. Then pick up at your local Domino's.",
+        "claims": [
+          {
+            "text": "Customers can order online, by app, or through the Domino's website.",
+            "source": "none"
+          },
+          {
+            "text": "Carryout pickup is available at local Domino's restaurants.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": null,
+        "on_screen_text": "Weeklong carryout deals, order now",
+        "voiceover": "Weeklong carryout deals. Order now.",
+        "claims": [
+          {
+            "text": "Weeklong carryout deals are available now.",
+            "source": "none"
+          }
+        ]
+      }
+    ],
+    "cta": "Order your carryout deal today"
+  }
+}

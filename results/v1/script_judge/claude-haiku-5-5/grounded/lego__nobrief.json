@@ -1,0 +1,34 @@
+{
+  "id": "lego",
+  "system": "grounded",
+  "mode": "nobrief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 7153,
+  "output_tokens": 290,
+  "claims": [
+    {
+      "claim": "LEGO sale is now on",
+      "verdict": "supported",
+      "evidence": "Our sale is now on!",
+      "quote_found": true
+    },
+    {
+      "claim": "Creative LEGO sets that make great gifts for every age and interest",
+      "verdict": "supported",
+      "evidence": "Explore creative LEGO® sets on sale that make great gifts for every age and interest.",
+      "quote_found": true
+    },
+    {
+      "claim": "Curated sets for adults who love cars, flowers, gaming, and more",
+      "verdict": "supported",
+      "evidence": "You’ll also find curated LEGO sets for adults perfectly matching their interests, such as cars, flowers, gaming, and much more!",
+      "quote_found": true
+    },
+    {
+      "claim": "Double loyalty points are available on sale now",
+      "verdict": "supported",
+      "evidence": "Double loyalty points",
+      "quote_found": true
+    }
+  ]
+}

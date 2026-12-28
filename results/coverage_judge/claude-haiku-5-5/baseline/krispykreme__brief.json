@@ -1,0 +1,20 @@
+{
+  "id": "krispykreme",
+  "system": "baseline",
+  "input_tokens": 906,
+  "output_tokens": 144,
+  "items": [
+    {
+      "item": "10 points for every $1 spent",
+      "covered": false
+    },
+    {
+      "item": "FREE DOUGHNUT WITH ANY PURCHASE FOR JOINING",
+      "covered": false
+    },
+    {
+      "item": "A SWEET BIRTHDAY GIFT FROM US",
+      "covered": false
+    }
+  ]
+}

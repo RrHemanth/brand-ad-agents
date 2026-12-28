@@ -3,35 +3,35 @@
   "system": "grounded",
   "mode": "nobrief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 6381,
-  "output_tokens": 360,
+  "input_tokens": 6327,
+  "output_tokens": 347,
   "claims": [
     {
-      "claim": "Apple's iPhone lineup is the most powerful iPhone lineup ever.",
+      "claim": "Apple's current iPhone lineup is the most powerful iPhone lineup ever.",
       "verdict": "supported",
       "evidence": "Meet the most powerful iPhone lineup ever.",
       "quote_found": true
     },
     {
-      "claim": "Trade in your device and get up to $1,020 in credit with Verizon.",
-      "verdict": "supported",
-      "evidence": "Get up to $1020 in credit after trade-in.",
-      "quote_found": true
-    },
-    {
-      "claim": "The Verizon credit is available after trade-in of an eligible device.",
-      "verdict": "supported",
-      "evidence": "New and existing Verizon customers can trade in an eligible device in any condition.",
-      "quote_found": true
-    },
-    {
-      "claim": "Get 3 months of Apple One free with any new iPhone.",
+      "claim": "Three months of Apple One are free.",
       "verdict": "supported",
       "evidence": "Get 3 months of Apple One free with any new iPhone, iPad, or Mac.",
       "quote_found": true
     },
     {
-      "claim": "You can shop iPhone at Apple and learn more.",
+      "claim": "The Apple One offer applies with any new iPhone, iPad, or Mac.",
+      "verdict": "supported",
+      "evidence": "Get 3 months of Apple One free with any new iPhone, iPad, or Mac.",
+      "quote_found": true
+    },
+    {
+      "claim": "You can learn more about the offer or the iPhone lineup on Apple's site.",
+      "verdict": "supported",
+      "evidence": "Learn more",
+      "quote_found": true
+    },
+    {
+      "claim": "You can shop iPhone at Apple.",
       "verdict": "supported",
       "evidence": "Shop iPhone",
       "quote_found": true

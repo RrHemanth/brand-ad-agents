@@ -38,77 +38,69 @@
     ]
   ],
   "errors": [],
-  "input_tokens": 19749,
-  "output_tokens": 5517,
-  "attempts": 3,
+  "input_tokens": 12160,
+  "output_tokens": 4802,
+  "attempts": 2,
   "script": {
-    "focus": "The IKEA Winter Sale: up to 50% off hundreds of items, plus deals on sofas and armchairs, TROFAST storage, and rugs and textiles",
+    "focus": "The IKEA Winter Sale: up to 50 percent off hundreds of items, with savings on sofas and armchairs, rugs and textiles, TROFAST storage, and desks",
     "scenes": [
       {
-        "seconds": 3,
-        "image_id": "image:ikea/home/069.jpg",
-        "on_screen_text": "IKEA Winter Sale: Up to 50% off",
-        "voiceover": "The Winter Sale is here: up to 50% off hundreds of items.",
+        "seconds": 4,
+        "image_id": "image:ikea/home/005.jpg",
+        "on_screen_text": "IKEA Winter Sale thru 1/19",
+        "voiceover": "IKEA's Winter Sale: up to 50 percent off.",
         "claims": [
           {
-            "text": "The IKEA Winter Sale is here.",
+            "text": "The IKEA Winter Sale runs thru 1/19.",
             "source": "passage:ikea/page_3/1"
           },
           {
-            "text": "Up to 50% off hundreds of items during the IKEA Winter Sale.",
-            "source": "passage:ikea/page_1/0"
+            "text": "Up to 50 percent off hundreds of items at the IKEA Winter Sale.",
+            "source": "passage:ikea/home/2"
           }
         ]
       },
       {
-        "seconds": 3,
-        "image_id": "image:ikea/home/084.jpg",
-        "on_screen_text": "Sofas & armchairs: Up to 40% off",
-        "voiceover": "Sofas and armchairs, up to 40% off.",
+        "seconds": 4,
+        "image_id": "image:ikea/home/069.jpg",
+        "on_screen_text": "Sofas and armchairs up to 40 percent off",
+        "voiceover": "Sofas and armchairs, up to 40 percent off.",
         "claims": [
           {
-            "text": "Up to 40% off select sofas and armchairs.",
+            "text": "Up to 40 percent off select sofas and armchairs.",
+            "source": "passage:ikea/page_3/1"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:ikea/page_3/014.jpg",
+        "on_screen_text": "Rugs and textiles up to 50 percent off",
+        "voiceover": "Rugs and TROFAST storage, for less.",
+        "claims": [
+          {
+            "text": "Up to 50 percent off select rugs and textiles.",
+            "source": "passage:ikea/page_3/1"
+          },
+          {
+            "text": "Up to 30 percent off select TROFAST storage.",
             "source": "passage:ikea/page_3/1"
           }
         ]
       },
       {
         "seconds": 3,
-        "image_id": "image:ikea/page_3/016.jpg",
-        "on_screen_text": "TROFAST storage: Up to 30% off",
-        "voiceover": "TROFAST storage, up to 30% off.",
+        "image_id": "image:ikea/page_3/021.jpg",
+        "on_screen_text": "Desks and desk chairs",
+        "voiceover": "Desks and more at IKEA.",
         "claims": [
           {
-            "text": "Up to 30% off select TROFAST storage.",
-            "source": "passage:ikea/page_3/1"
-          }
-        ]
-      },
-      {
-        "seconds": 3,
-        "image_id": "image:ikea/home/005.jpg",
-        "on_screen_text": "Rugs & textiles: Up to 50% off",
-        "voiceover": "Rugs and textiles, up to 50% off.",
-        "claims": [
-          {
-            "text": "Up to 50% off select rugs and textiles.",
-            "source": "passage:ikea/page_3/1"
-          }
-        ]
-      },
-      {
-        "seconds": 3,
-        "image_id": null,
-        "on_screen_text": "IKEA Family members save an extra 10%",
-        "voiceover": "Family members save an extra 10%.",
-        "claims": [
-          {
-            "text": "IKEA Family members save an extra 10% on Winter Sale items.",
-            "source": "passage:ikea/page_3/2"
+            "text": "IKEA offers desks and desk chairs.",
+            "source": "passage:ikea/home/0"
           }
         ]
       }
     ],
-    "cta": "Shop the Winter Sale today."
+    "cta": "Shop the IKEA Winter Sale"
   }
 }

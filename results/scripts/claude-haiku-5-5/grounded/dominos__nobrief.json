@@ -38,53 +38,53 @@
     ]
   ],
   "errors": [],
-  "input_tokens": 16548,
-  "output_tokens": 4164,
-  "attempts": 3,
+  "input_tokens": 10581,
+  "output_tokens": 3976,
+  "attempts": 2,
   "script": {
-    "focus": "Domino's homepage: \"Start Your Order\" banner and the Mix and Match deal (any two items for $6.99 each), including the new Domino™ personal pizza",
+    "focus": "Domino's homepage: \"Start Your Order\" banner and the Mix and Match deal, choose any two items for $6.99 each, including the new Domino personal pizza",
     "scenes": [
       {
         "seconds": 3,
-        "image_id": null,
-        "on_screen_text": "Start Your Order",
-        "voiceover": "Hungry? Your Domino's order starts right here.",
+        "image_id": "image:dominos/home/001.jpg",
+        "on_screen_text": "Start your order today",
+        "voiceover": "Start your order with Domino's.",
         "claims": [
           {
-            "text": "Homepage features a \"Start Your Order\" banner.",
+            "text": "Homepage banner says \"Start your order\".",
             "source": "passage:dominos/home/1"
           }
         ]
       },
       {
         "seconds": 4,
-        "image_id": null,
-        "on_screen_text": "Mix and Match: Any Two for $6.99 Each",
-        "voiceover": "Mix and match any two items for $6.99 each.",
+        "image_id": "image:dominos/page_3/002.jpg",
+        "on_screen_text": "Any two items for $6.99 each",
+        "voiceover": "Mix and match any two items for six ninety-nine each.",
         "claims": [
           {
-            "text": "Choose any two items for $6.99 each in the Mix and Match deal.",
+            "text": "Mix and Match deal: choose any two items for $6.99 each.",
             "source": "passage:dominos/page_2/2"
           }
         ]
       },
       {
         "seconds": 4,
-        "image_id": null,
-        "on_screen_text": "New Domino™ personal pizza included",
-        "voiceover": "Including the new Domino™, our personal pizza with a Detroit Style Parmesan crust.",
+        "image_id": "image:dominos/home/004.jpg",
+        "on_screen_text": "NEW Domino™ personal pizza included",
+        "voiceover": "Plus the new Domino personal pizza, Detroit Style Parmesan crust.",
         "claims": [
           {
-            "text": "The new Domino™ personal pizza with a Detroit Style Parmesan crust is eligible in the Mix and Match deal.",
+            "text": "The NEW Domino personal pizza is included in the deal and has a Detroit Style Parmesan crust.",
             "source": "passage:dominos/page_2/2"
           }
         ]
       },
       {
         "seconds": 4,
-        "image_id": null,
-        "on_screen_text": "Prices higher in some locations",
-        "voiceover": "Start your order today.",
+        "image_id": "image:dominos/page_3/003.jpg",
+        "on_screen_text": "Prices higher for some locations",
+        "voiceover": "Order today.",
         "claims": [
           {
             "text": "Prices are higher for some locations.",

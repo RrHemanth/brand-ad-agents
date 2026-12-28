@@ -1,0 +1,55 @@
+{
+  "id": "cocacola",
+  "system": "baseline",
+  "mode": "nobrief",
+  "query": "The Coca-Cola Holiday Caravan, a festive section describing the caravan's North American holiday tour with a \"Learn More\" button.",
+  "passages": [],
+  "errors": [],
+  "input_tokens": 4848,
+  "output_tokens": 2025,
+  "attempts": 2,
+  "script": {
+    "focus": "The Coca-Cola Holiday Caravan, a festive North American holiday tour",
+    "scenes": [
+      {
+        "seconds": 3,
+        "image_id": "image:cocacola/home/001.png",
+        "on_screen_text": "The Coca-Cola Holiday Caravan",
+        "voiceover": "Ho ho! The Coca-Cola Holiday Caravan is rolling in.",
+        "claims": [
+          {
+            "text": "The Coca-Cola Holiday Caravan is a holiday tour.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:cocacola/home/005.png",
+        "on_screen_text": "North American holiday tour",
+        "voiceover": "This holiday season, it's touring across North America.",
+        "claims": [
+          {
+            "text": "The Coca-Cola Holiday Caravan tours North America during the holidays.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:cocacola/home/006.png",
+        "on_screen_text": "Grab a Coke, join the cheer",
+        "voiceover": "Stop by, grab a Coke, and cheer with us!",
+        "claims": []
+      },
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "Learn More",
+        "voiceover": "Tap Learn More to join the fun!",
+        "claims": []
+      }
+    ],
+    "cta": "Tap Learn More today"
+  }
+}

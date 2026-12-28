@@ -1,0 +1,55 @@
+{
+  "id": "redbull",
+  "system": "baseline",
+  "mode": "brief",
+  "query": "promote the new seasonal Winter Edition flavor, Pistachio & Berries, with and without sugar",
+  "passages": [],
+  "errors": [],
+  "input_tokens": 7293,
+  "output_tokens": 2809,
+  "attempts": 2,
+  "script": {
+    "focus": "New seasonal Red Bull Winter Edition Pistachio & Berries, available with and without sugar",
+    "scenes": [
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "Red Bull Winter Edition is here",
+        "voiceover": "Winter's here. Red Bull gives you wiiings.",
+        "claims": []
+      },
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "New flavor: Pistachio & Berries",
+        "voiceover": "Meet the new Winter Edition: Pistachio & Berries.",
+        "claims": [
+          {
+            "text": "Red Bull Winter Edition flavor is Pistachio & Berries.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "With sugar or sugar-free",
+        "voiceover": "Choose your way: with sugar, or sugar-free.",
+        "claims": [
+          {
+            "text": "Pistachio & Berries is available with sugar and sugar-free.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": null,
+        "on_screen_text": "Winter Edition. Pistachio & Berries.",
+        "voiceover": "Get your wiiings this winter.",
+        "claims": []
+      }
+    ],
+    "cta": "Try Pistachio & Berries today"
+  }
+}

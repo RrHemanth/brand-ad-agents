@@ -1,0 +1,20 @@
+{
+  "id": "dominos",
+  "system": "grounded",
+  "input_tokens": 918,
+  "output_tokens": 140,
+  "items": [
+    {
+      "item": "CARRY OUT FOR JUST $7.99 EACH.",
+      "covered": true
+    },
+    {
+      "item": "GET ALL OF THIS FOR JUST $19.99.",
+      "covered": true
+    },
+    {
+      "item": "WEEKLONG CARRYOUT",
+      "covered": true
+    }
+  ]
+}

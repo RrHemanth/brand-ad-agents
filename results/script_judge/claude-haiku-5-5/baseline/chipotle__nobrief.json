@@ -3,49 +3,37 @@
   "system": "baseline",
   "mode": "nobrief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 5596,
-  "output_tokens": 440,
+  "input_tokens": 5542,
+  "output_tokens": 379,
   "claims": [
     {
-      "claim": "Chipotle offers a $0 delivery fee on Family Meals and entrées",
-      "verdict": "supported",
-      "evidence": "From your favorite entrée to Family Meals, enjoy a $0 delivery fee* with code NEWYEAR",
-      "quote_found": true
-    },
-    {
-      "claim": "The offer requires promo code NEWYEAR",
-      "verdict": "supported",
-      "evidence": "Use promo code NEWYEAR.",
-      "quote_found": true
-    },
-    {
-      "claim": "Slogan: Real food. Zero delivery fee.",
+      "claim": "Chipotle is offering a zero delivery fee (tagline: Real Food. Zero Delivery Fee.)",
       "verdict": "supported",
       "evidence": "REAL FOOD. ZERO DELIVERY FEE.",
       "quote_found": true
     },
     {
-      "claim": "The offer is available now/tonight (timing around New Year)",
+      "claim": "$0 delivery fee applies to Family Meals and entrées",
+      "verdict": "supported",
+      "evidence": "From your favorite entrée to Family Meals, enjoy a $0 delivery fee* with code NEWYEAR",
+      "quote_found": true
+    },
+    {
+      "claim": "Use promo code NEWYEAR at checkout to get the offer",
+      "verdict": "supported",
+      "evidence": "Use promo code NEWYEAR.",
+      "quote_found": true
+    },
+    {
+      "claim": "Offer is available to order now / during the New Year period",
       "verdict": "supported",
       "evidence": "*Valid 12/26-12/31/2026 only.",
       "quote_found": true
     },
     {
-      "claim": "You can order online/at checkout with the code",
+      "claim": "Offer is available for orders placed online (Chipotle.com or app)",
       "verdict": "supported",
       "evidence": "Chipotle.com or Chipotle app only.",
-      "quote_found": true
-    },
-    {
-      "claim": "Food can be made the way you like it (customizable)",
-      "verdict": "unsupported",
-      "evidence": "",
-      "quote_found": false
-    },
-    {
-      "claim": "Family Meals are available to order",
-      "verdict": "supported",
-      "evidence": "FAMILY MEALS\nServes 4-6 people",
       "quote_found": true
     }
   ]

@@ -5,65 +5,49 @@
   "query": "promote the weeklong carryout and combo deals",
   "passages": [],
   "errors": [],
-  "input_tokens": 6082,
-  "output_tokens": 2667,
+  "input_tokens": 5642,
+  "output_tokens": 1984,
   "attempts": 2,
   "script": {
-    "focus": "Weeklong carryout deals and combo deals from Domino's",
+    "focus": "Domino's weeklong carryout and combo deals",
     "scenes": [
       {
         "seconds": 4,
         "image_id": "image:dominos/home/001.jpg",
         "on_screen_text": "Weeklong carryout deals are here",
-        "voiceover": "Hungry? Domino's has weeklong carryout deals you'll love.",
+        "voiceover": "Craving more than one thing? Carryout deals run all week.",
         "claims": [
           {
-            "text": "Domino's offers weeklong carryout deals.",
+            "text": "Carryout deals run all week long.",
             "source": "none"
           }
         ]
       },
       {
-        "seconds": 4,
-        "image_id": "image:dominos/page_3/004.jpg",
-        "on_screen_text": "Combo deals, made for carryout",
-        "voiceover": "Grab a combo deal for carryout tonight.",
+        "seconds": 6,
+        "image_id": "image:dominos/page_3/002.jpg",
+        "on_screen_text": "Combo deals, all week long",
+        "voiceover": "Grab a combo deal, made for carryout, any day.",
         "claims": [
           {
-            "text": "Domino's offers combo deals for carryout.",
+            "text": "Combo deals are available for carryout any day of the week.",
             "source": "none"
           }
         ]
       },
       {
-        "seconds": 4,
+        "seconds": 5,
         "image_id": "image:dominos/home/005.jpg",
-        "on_screen_text": "Order online, by app, or website",
-        "voiceover": "Order online, by app, or website. Then pick up at your local Domino's.",
+        "on_screen_text": "Order online, by app, or on our website",
+        "voiceover": "Order online or by app, then pick up today.",
         "claims": [
           {
-            "text": "Customers can order online, by app, or through the Domino's website.",
-            "source": "none"
-          },
-          {
-            "text": "Carryout pickup is available at local Domino's restaurants.",
-            "source": "none"
-          }
-        ]
-      },
-      {
-        "seconds": 3,
-        "image_id": null,
-        "on_screen_text": "Weeklong carryout deals, order now",
-        "voiceover": "Weeklong carryout deals. Order now.",
-        "claims": [
-          {
-            "text": "Weeklong carryout deals are available now.",
+            "text": "Customers can order carryout online, by app, or through the website.",
             "source": "none"
           }
         ]
       }
     ],
-    "cta": "Order your carryout deal today"
+    "cta": "Order your carryout combo today."
   }
 }

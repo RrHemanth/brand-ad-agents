@@ -1,0 +1,98 @@
+{
+  "id": "krispykreme",
+  "system": "grounded",
+  "mode": "brief",
+  "query": "promote the Krispy Kreme Rewards loyalty program",
+  "passages": [
+    [
+      "passage:krispykreme/page_4/16",
+      "DO ALL KRISPY KREME SHOPS PARTICIPATE IN THE REWARDS PROGRAM?"
+    ],
+    [
+      "passage:krispykreme/page_4/14",
+      "HOW DOES KRISPY KREME REWARDS WORK?"
+    ],
+    [
+      "passage:krispykreme/page_4/19",
+      "CAN I EARN KRISPY KREME REWARDS FOR BUYING DOUGHNUTS FROM THE GROCERY OR CONVENIENCE STORE?"
+    ],
+    [
+      "passage:krispykreme/page_4/5",
+      "EARN KRISPY KREME REWARDS As a Krispy Kreme Rewards member, you’ll earn 10 points for every $1 you spend in shop or on the app. Your purchases turn into free treats, exclusive rewards, and sweet offers just for you. Join today and start earning with every bite!"
+    ],
+    [
+      "passage:krispykreme/page_4/1",
+      "Join Krispy Kreme Rewards for Tasty Rewards & Hot Deals"
+    ],
+    [
+      "passage:krispykreme/page_4/15",
+      "HOW DO I JOIN KRISPY KREME REWARDS?"
+    ],
+    [
+      "passage:krispykreme/page_4/29",
+      "DO KRISPY KREME REWARDS MEMBERS GET A BIRTHDAY REWARD?"
+    ],
+    [
+      "passage:krispykreme/page_4/12",
+      "THE CRAVE IS REAL & SO ARE THE REWARDS. Get a free doughnut on us with your next purchase when you join Krispy Kreme Rewards today! Earn points with every bite (and sip) & turn them into free treats."
+    ]
+  ],
+  "errors": [],
+  "input_tokens": 7270,
+  "output_tokens": 3229,
+  "attempts": 2,
+  "script": {
+    "focus": "Krispy Kreme Rewards loyalty program",
+    "scenes": [
+      {
+        "seconds": 3,
+        "image_id": "image:krispykreme/home/010.jpg",
+        "on_screen_text": "Join Krispy Kreme Rewards",
+        "voiceover": "The craving is real. So are the rewards.",
+        "claims": [
+          {
+            "text": "Krispy Kreme Rewards is a program you can join.",
+            "source": "passage:krispykreme/page_4/1"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:krispykreme/page_4/001.webp",
+        "on_screen_text": "10 points for every $1 spent",
+        "voiceover": "Earn 10 points per $1 in shop or on the app.",
+        "claims": [
+          {
+            "text": "Members earn 10 points for every $1 spent in shop or on the app.",
+            "source": "passage:krispykreme/page_4/5"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:krispykreme/home/011.jpg",
+        "on_screen_text": "Points on every bite and sip",
+        "voiceover": "Every bite and sip earns points for free treats.",
+        "claims": [
+          {
+            "text": "Earn points with every bite and sip and turn them into free treats.",
+            "source": "passage:krispykreme/page_4/12"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:krispykreme/home/009.jpg",
+        "on_screen_text": "Join today for a free doughnut",
+        "voiceover": "Join today, get a free doughnut on your next purchase.",
+        "claims": [
+          {
+            "text": "Joining Krispy Kreme Rewards gets a free doughnut with your next purchase.",
+            "source": "passage:krispykreme/page_4/12"
+          }
+        ]
+      }
+    ],
+    "cta": "Join Krispy Kreme Rewards today"
+  }
+}

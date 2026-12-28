@@ -38,32 +38,20 @@
     ]
   ],
   "errors": [],
-  "input_tokens": 9988,
-  "output_tokens": 2703,
+  "input_tokens": 10651,
+  "output_tokens": 3035,
   "attempts": 2,
   "script": {
-    "focus": "Red Bull \"Sleigh the season\" holiday gift-sorting game with a chance to win a VIP experience at Red Bull Cliff Diving",
+    "focus": "Red Bull homepage \"Sleigh the season\" holiday gift-sorting game with a leaderboard chance to win a VIP experience at Red Bull Cliff Diving",
     "scenes": [
       {
-        "seconds": 4,
+        "seconds": 3,
         "image_id": "image:redbull/home/005.webp",
         "on_screen_text": "Sleigh the season",
-        "voiceover": "Red Bull gives you wiiings. Sleigh the season!",
+        "voiceover": "Sleigh the season with Red Bull.",
         "claims": [
           {
-            "text": "Red Bull gives you wiiings",
-            "source": "passage:redbull/page_1/0"
-          }
-        ]
-      },
-      {
-        "seconds": 4,
-        "image_id": "image:redbull/page_1/035.jpg",
-        "on_screen_text": "Play. Score. Climb the leaderboard.",
-        "voiceover": "Are you a gift-sorting master? Play, improve your score, and climb the leaderboard.",
-        "claims": [
-          {
-            "text": "Play the gift-sorting game, improve your score and climb the leaderboard",
+            "text": "The homepage shows a seasonal \"Sleigh the season\" banner.",
             "source": "passage:redbull/home/0"
           }
         ]
@@ -71,11 +59,23 @@
       {
         "seconds": 4,
         "image_id": null,
-        "on_screen_text": "A chance to win a VIP experience",
-        "voiceover": "You could win a VIP experience at Red Bull Cliff Diving.",
+        "on_screen_text": "Play the gift-sorting game",
+        "voiceover": "Master gift sorting. Climb the leaderboard.",
         "claims": [
           {
-            "text": "Players can climb the leaderboard for a chance to win a VIP experience at Red Bull Cliff Diving",
+            "text": "Players can play a gift-sorting game, improve their score and climb the leaderboard.",
+            "source": "passage:redbull/home/0"
+          }
+        ]
+      },
+      {
+        "seconds": 5,
+        "image_id": "image:redbull/page_1/031.jpg",
+        "on_screen_text": "VIP experience at Red Bull Cliff Diving",
+        "voiceover": "Win a VIP experience at Red Bull Cliff Diving.",
+        "claims": [
+          {
+            "text": "Players can climb the leaderboard for a chance to win a VIP experience at Red Bull Cliff Diving.",
             "source": "passage:redbull/home/0"
           }
         ]
@@ -83,11 +83,20 @@
       {
         "seconds": 3,
         "image_id": null,
-        "on_screen_text": "Tap Learn More to play",
-        "voiceover": "Tap Learn More today.",
-        "claims": []
+        "on_screen_text": "Red Bull gives you wings",
+        "voiceover": "Red Bull gives you wings. Tap Learn More today.",
+        "claims": [
+          {
+            "text": "The slogan is Red Bull gives you wings.",
+            "source": "passage:redbull/page_1/0"
+          },
+          {
+            "text": "The banner includes a Learn More button.",
+            "source": "passage:redbull/home/0"
+          }
+        ]
       }
     ],
-    "cta": "Tap Learn More to play"
+    "cta": "Tap Learn More today."
   }
 }

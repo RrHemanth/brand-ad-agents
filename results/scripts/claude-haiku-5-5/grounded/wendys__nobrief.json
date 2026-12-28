@@ -38,33 +38,29 @@
     ]
   ],
   "errors": [],
-  "input_tokens": 7449,
-  "output_tokens": 2262,
+  "input_tokens": 8047,
+  "output_tokens": 2627,
   "attempts": 2,
   "script": {
-    "focus": "$7.99 Dave's Single combo deal: a Dave's Single, a small Fry and a small Soft Drink",
+    "focus": "Dave's Single combo deal for $7.99, with a small Fry and a small Soft Drink",
     "scenes": [
       {
         "seconds": 5,
-        "image_id": "image:wendys/home/030.webp",
-        "on_screen_text": "$7.99 combo. No offer needed.",
-        "voiceover": "Seven ninety-nine for all this? Yup, that's the deal.",
+        "image_id": "image:wendys/home/023.webp",
+        "on_screen_text": "Dave's Single combo: $7.99",
+        "voiceover": "Seven ninety-nine dollars for all this? Yup, that's the deal.",
         "claims": [
           {
-            "text": "A classic combo is priced at $7.99.",
-            "source": "passage:wendys/home/0"
-          },
-          {
-            "text": "No offer is needed to get the $7.99 combo.",
+            "text": "The classic combo is $7.99.",
             "source": "passage:wendys/home/0"
           }
         ]
       },
       {
-        "seconds": 6,
+        "seconds": 5,
         "image_id": "image:wendys/home/023.webp",
-        "on_screen_text": "Dave's Single, small Fry, small Soft Drink",
-        "voiceover": "Get a Dave's Single, a small Fry and a small Soft Drink. A classic combo, too good to overthink.",
+        "on_screen_text": "Small Fry and small Soft Drink included",
+        "voiceover": "Grab a Dave's Single, small Fry and small Soft Drink. Just seven ninety-nine dollars.",
         "claims": [
           {
             "text": "The combo includes a Dave's Single.",
@@ -77,22 +73,21 @@
           {
             "text": "The combo includes a small Soft Drink.",
             "source": "passage:wendys/home/0"
+          },
+          {
+            "text": "The combo costs $7.99.",
+            "source": "passage:wendys/home/0"
           }
         ]
       },
       {
-        "seconds": 4,
+        "seconds": 5,
         "image_id": null,
-        "on_screen_text": "Order your $7.99 combo today",
-        "voiceover": "Order now and score the combo.",
-        "claims": [
-          {
-            "text": "The Dave's Single combo is available for $7.99.",
-            "source": "passage:wendys/home/0"
-          }
-        ]
+        "on_screen_text": "Score the classic combo today",
+        "voiceover": "Way too good to overthink.",
+        "claims": []
       }
     ],
-    "cta": "Order your $7.99 combo today"
+    "cta": "Order your Dave's Single combo today."
   }
 }

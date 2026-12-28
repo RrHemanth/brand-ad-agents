@@ -1,0 +1,48 @@
+{
+  "id": "wendys",
+  "system": "baseline",
+  "mode": "brief",
+  "query": "promote the holiday Frosty treats and key tag",
+  "passages": [],
+  "errors": [],
+  "input_tokens": 4959,
+  "output_tokens": 2278,
+  "attempts": 2,
+  "script": {
+    "focus": "Holiday Frosty treats and the Frosty key tag",
+    "scenes": [
+      {
+        "seconds": 5,
+        "image_id": "image:wendys/page_1/002.webp",
+        "on_screen_text": "Holiday Frosty treats are here",
+        "voiceover": "Holiday Frosty treats just landed. Cold, creamy, and seriously hard to resist.",
+        "claims": [
+          {
+            "text": "Holiday Frosty treats are available.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 5,
+        "image_id": null,
+        "on_screen_text": "Ask for your Frosty key tag",
+        "voiceover": "Grab a Frosty key tag and treat yourself. No judgment, we promise.",
+        "claims": [
+          {
+            "text": "Wendy's offers a Frosty key tag.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 5,
+        "image_id": "image:wendys/home/030.webp",
+        "on_screen_text": "Frosty treats and key tag await",
+        "voiceover": "Stop by Wendy's today.",
+        "claims": []
+      }
+    ],
+    "cta": "Grab yours at Wendy's today."
+  }
+}

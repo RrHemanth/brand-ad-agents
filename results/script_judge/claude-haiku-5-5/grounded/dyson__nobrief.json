@@ -3,43 +3,31 @@
   "system": "grounded",
   "mode": "nobrief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 2910,
-  "output_tokens": 420,
+  "input_tokens": 2874,
+  "output_tokens": 249,
   "claims": [
     {
-      "claim": "Dyson has a Plum and copper collection",
+      "claim": "Dyson offers a hair care range",
       "verdict": "supported",
-      "evidence": "The Plum and copper collection with exclusive, complimentary accessories.",
+      "evidence": "Hair care",
       "quote_found": true
     },
     {
-      "claim": "Save up to $150 across the Dyson hair care range",
+      "claim": "Save up to $150 across the hair care range",
       "verdict": "supported",
       "evidence": "Save up to $150 across the hair care range",
       "quote_found": true
     },
     {
-      "claim": "The hair care offer includes exclusive, complimentary accessories",
+      "claim": "The Plum and copper collection comes with exclusive, complimentary accessories",
       "verdict": "supported",
       "evidence": "The Plum and copper collection with exclusive, complimentary accessories.",
       "quote_found": true
     },
     {
-      "claim": "Dyson Airwrap i.d. Straight+Wavy is now $499.99",
+      "claim": "Products can be purchased at Dyson.com",
       "verdict": "supported",
-      "evidence": "Dyson Airwrap i.d.™ multi-styler and dryer Straight+Wavy (Plum/Copper)\n$499.99",
-      "quote_found": true
-    },
-    {
-      "claim": "Dyson Airwrap i.d. Straight+Wavy was $649.99",
-      "verdict": "supported",
-      "evidence": "Was $649.99",
-      "quote_found": true
-    },
-    {
-      "claim": "The products can be purchased now (shop now) on Dyson's site",
-      "verdict": "supported",
-      "evidence": "Shop now",
+      "evidence": "Buy from Dyson.com",
       "quote_found": true
     }
   ]

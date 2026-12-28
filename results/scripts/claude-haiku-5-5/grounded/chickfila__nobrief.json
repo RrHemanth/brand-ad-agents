@@ -38,64 +38,61 @@
     ]
   ],
   "errors": [],
-  "input_tokens": 10893,
-  "output_tokens": 2976,
-  "attempts": 2,
+  "input_tokens": 19375,
+  "output_tokens": 4380,
+  "attempts": 3,
   "script": {
-    "focus": "Chick-fil-A homepage ordering options: pickup, delivery, and catering, under the headline \"It's our pleasure to serve you again soon\"",
+    "focus": "Chick-fil-A ordering options: pickup, delivery, and catering",
     "scenes": [
       {
         "seconds": 4,
-        "image_id": "image:chickfila/home/001.jpg",
-        "on_screen_text": "It's our pleasure to serve you again soon",
-        "voiceover": "It's our pleasure to serve you again soon.",
-        "claims": []
+        "image_id": null,
+        "on_screen_text": "Order pickup, delivery, or catering",
+        "voiceover": "Chick-fil-A chicken sandwiches and more, for pickup or delivery.",
+        "claims": [
+          {
+            "text": "Chick-fil-A offers chicken sandwiches and more for pickup or delivery.",
+            "source": "passage:chickfila/home/0"
+          }
+        ]
       },
       {
         "seconds": 4,
-        "image_id": "image:chickfila/page_1/001.png",
-        "on_screen_text": "Order pickup or delivery, your way",
-        "voiceover": "Order pickup when you want it, or delivery when you need it.",
+        "image_id": null,
+        "on_screen_text": "Pick up what you want, when you want",
+        "voiceover": "Pick up what you want, when you want.",
         "claims": [
           {
-            "text": "Pick up what you want, when you want",
-            "source": "passage:chickfila/page_1/4"
-          },
-          {
-            "text": "Delivery when you need it",
+            "text": "Customers can pick up what they want, when they want, by starting a pickup order.",
             "source": "passage:chickfila/page_1/4"
           }
         ]
       },
       {
         "seconds": 4,
-        "image_id": "image:chickfila/home/008.jpg",
-        "on_screen_text": "Catering makes get-togethers easy",
-        "voiceover": "Planning a get-together? Order catering and keep guests pleased.",
+        "image_id": null,
+        "on_screen_text": "Order delivery when you need it",
+        "voiceover": "Or get delivery when you need it.",
         "claims": [
           {
-            "text": "Order Chick-fil-A Catering to make get-togethers easy and guests pleased",
-            "source": "passage:chickfila/home/3"
+            "text": "Delivery is available when you need it, by starting a delivery order.",
+            "source": "passage:chickfila/page_1/4"
           }
         ]
       },
       {
         "seconds": 3,
         "image_id": null,
-        "on_screen_text": "Pickup, delivery, and catering from Chick-fil-A",
-        "voiceover": "Order pickup, delivery, or catering today.",
+        "on_screen_text": "Order catering for every get-together",
+        "voiceover": "Order catering to make get-togethers easy.",
         "claims": [
           {
-            "text": "Chick-fil-A offers chicken sandwiches for pickup or delivery",
-            "source": "passage:chickfila/home/0"
-          },
-          {
-            "text": "Order Chick-fil-A Catering",
+            "text": "Chick-fil-A Catering makes get-togethers easy and guests pleased.",
             "source": "passage:chickfila/home/3"
           }
         ]
       }
     ],
-    "cta": "Order pickup, delivery, or catering today."
+    "cta": "Order pickup, delivery, or catering today"
   }
 }

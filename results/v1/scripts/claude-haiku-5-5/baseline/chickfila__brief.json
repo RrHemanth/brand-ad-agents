@@ -1,0 +1,65 @@
+{
+  "id": "chickfila",
+  "system": "baseline",
+  "mode": "brief",
+  "query": "promote the limited-time peppermint drinks and treats",
+  "passages": [],
+  "errors": [],
+  "input_tokens": 7884,
+  "output_tokens": 2416,
+  "attempts": 2,
+  "script": {
+    "focus": "Limited-time peppermint drinks and treats at Chick-fil-A",
+    "scenes": [
+      {
+        "seconds": 3,
+        "image_id": "image:chickfila/home/001.jpg",
+        "on_screen_text": "Peppermint season is here",
+        "voiceover": "Peppermint season is here at Chick-fil-A.",
+        "claims": [
+          {
+            "text": "Peppermint drinks and treats are offered at Chick-fil-A for a limited time",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:chickfila/page_1/006.jpg",
+        "on_screen_text": "Festive drinks and treats, limited time",
+        "voiceover": "Treat yourself to festive peppermint drinks and treats, warm and friendly.",
+        "claims": [
+          {
+            "text": "Chick-fil-A offers peppermint drinks and treats",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:chickfila/page_1/001.png",
+        "on_screen_text": "Pickup or delivery available",
+        "voiceover": "Grab them for pickup or get them delivered while they last.",
+        "claims": [
+          {
+            "text": "Chick-fil-A peppermint drinks and treats are available for pickup or delivery",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "Peppermint drinks and treats, for a limited time",
+        "voiceover": "Stop by and try the peppermint drinks today.",
+        "claims": [
+          {
+            "text": "Peppermint drinks and treats are available for a limited time",
+            "source": "none"
+          }
+        ]
+      }
+    ],
+    "cta": "Try the peppermint drinks today"
+  }
+}

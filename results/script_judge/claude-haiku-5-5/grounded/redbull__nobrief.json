@@ -3,17 +3,11 @@
   "system": "grounded",
   "mode": "nobrief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 6098,
-  "output_tokens": 451,
+  "input_tokens": 6091,
+  "output_tokens": 372,
   "claims": [
     {
-      "claim": "Red Bull gives you wings (slogan 'gives you wiiings')",
-      "verdict": "supported",
-      "evidence": "Red Bull gives you wiiings",
-      "quote_found": true
-    },
-    {
-      "claim": "There is a 'Sleigh the season' promotion/campaign by Red Bull",
+      "claim": "Red Bull has a \"Sleigh the season\" seasonal campaign",
       "verdict": "supported",
       "evidence": "Sleigh the season",
       "quote_found": true
@@ -21,31 +15,25 @@
     {
       "claim": "There is a gift-sorting game you can play",
       "verdict": "supported",
-      "evidence": "Have you got what it takes to be a gift-sorting master? Play the game",
+      "evidence": "Have you got what it takes to be a gift-sorting master? Play the game, improve your score and climb the leaderboard",
       "quote_found": true
     },
     {
-      "claim": "Players can improve their score and climb a leaderboard",
+      "claim": "The game has a leaderboard players can climb",
       "verdict": "supported",
-      "evidence": "Play the game, improve your score and climb the leaderboard",
+      "evidence": "Play the game, improve your score and climb the leaderboard for a chance to win a VIP experience at Red Bull Cliff Diving!*",
       "quote_found": true
     },
     {
-      "claim": "Playing gives you a chance to win a VIP experience",
+      "claim": "Players can win a VIP experience at Red Bull Cliff Diving",
       "verdict": "supported",
       "evidence": "for a chance to win a VIP experience at Red Bull Cliff Diving!*",
       "quote_found": true
     },
     {
-      "claim": "The VIP experience is at Red Bull Cliff Diving",
+      "claim": "Red Bull gives you wings",
       "verdict": "supported",
-      "evidence": "a chance to win a VIP experience at Red Bull Cliff Diving!*",
-      "quote_found": true
-    },
-    {
-      "claim": "Tapping Learn More lets you play the game",
-      "verdict": "supported",
-      "evidence": "Learn More",
+      "evidence": "Red Bull gives you wiiings",
       "quote_found": true
     }
   ]

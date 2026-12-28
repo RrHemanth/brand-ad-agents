@@ -38,34 +38,18 @@
     ]
   ],
   "errors": [],
-  "input_tokens": 8835,
-  "output_tokens": 2547,
+  "input_tokens": 8666,
+  "output_tokens": 2322,
   "attempts": 2,
   "script": {
-    "focus": "Starbucks gift cards as a holiday gifting option, with an eGift send link",
+    "focus": "Starbucks gift cards as a holiday gifting option, with eGift sending",
     "scenes": [
       {
-        "seconds": 4,
+        "seconds": 5,
         "image_id": "image:starbucks/home/001.jpg",
-        "on_screen_text": "Starbucks gift cards for holiday gifting",
-        "voiceover": "Still have names to check off your list? We've got you.",
-        "claims": [
-          {
-            "text": "Starbucks gift cards are offered for holiday gifting.",
-            "source": "passage:starbucks/home/1"
-          }
-        ]
-      },
-      {
-        "seconds": 4,
-        "image_id": "image:starbucks/home/002.jpg",
         "on_screen_text": "Perfect for every stocking",
-        "voiceover": "Starbucks gift cards are always a welcome surprise. Perfect for every stocking.",
+        "voiceover": "Perfect for every stocking.",
         "claims": [
-          {
-            "text": "Starbucks gift cards are always a welcome surprise.",
-            "source": "passage:starbucks/home/1"
-          },
           {
             "text": "Starbucks gift cards are perfect for every stocking.",
             "source": "passage:starbucks/home/1"
@@ -73,25 +57,25 @@
         ]
       },
       {
-        "seconds": 4,
-        "image_id": "image:starbucks/home/003.jpg",
-        "on_screen_text": "Send an eGift today",
-        "voiceover": "No need to wait.",
+        "seconds": 6,
+        "image_id": "image:starbucks/home/002.jpg",
+        "on_screen_text": "A welcome surprise for every coffee lover",
+        "voiceover": "Still have names to check off your list? Starbucks gift cards are always a welcome surprise.",
         "claims": [
           {
-            "text": "No waiting is needed: an eGift can be sent today.",
+            "text": "Starbucks gift cards are always a welcome surprise.",
             "source": "passage:starbucks/home/1"
           }
         ]
       },
       {
-        "seconds": 3,
-        "image_id": null,
-        "on_screen_text": "Starbucks gift cards, ready to send",
-        "voiceover": "Send an eGift today.",
+        "seconds": 4,
+        "image_id": "image:starbucks/home/001.jpg",
+        "on_screen_text": "Gift cards ready to send now",
+        "voiceover": "No need to wait. Send an eGift today.",
         "claims": [
           {
-            "text": "Starbucks eGift cards can be sent online today.",
+            "text": "An eGift can be sent today.",
             "source": "passage:starbucks/home/1"
           }
         ]

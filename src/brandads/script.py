@@ -6,7 +6,7 @@ from brandads.retrieval import PassageIndex
 
 SCRIPT_MODEL = "claude-haiku-5-5"
 AD_SECONDS = 15
-MAX_WORDS = 38          # about 2.5 spoken words per second
+MAX_WORDS = 30          # measured: Piper speaks ~2.55 words/s and there is ~11.4 s of speaking room
 MAX_SCREEN_WORDS = 8
 
 
@@ -16,7 +16,7 @@ class Claim(BaseModel):
 
 
 class Scene(BaseModel):
-    seconds: int = Field(description="Length of the scene in whole seconds.")
+    seconds: int = Field(description="Rough length of the scene in whole seconds (final timing is set from the voiceover).")
     image_id: str | None = Field(description="Id of a usable image from the list, or null for a text-only scene on brand colors.")
     on_screen_text: str = Field(description=f"Short text shown on screen, at most {MAX_SCREEN_WORDS} words. "
                                             "Should complement the voiceover, not repeat it word for word.")
@@ -48,6 +48,8 @@ Rules
 {source_rules}
 - 3-5 scenes. Scene lengths must add up to exactly {seconds} seconds.
 - Total voiceover: at most {max_words} words. On-screen text: at most {max_screen} words per scene.
+- Write clean spoken copy: fix typos or missing spaces from the source text (e.g. "withreal" -> "with real"),
+  and write symbols the way a narrator says them (e.g. "15%" -> "15 percent", "&" -> "and").
 - image_id must be one of the image ids below, or null for a text-only scene.
 - Match the brand's tone.
 
@@ -98,7 +100,7 @@ def check_script(script: AdScript, ctx: dict) -> list[str]:
 
 
 def anthropic_call(client: anthropic.Anthropic, messages: list[dict]):
-    msg = client.messages.create(model=SCRIPT_MODEL, max_tokens=4000, tools=[TOOL], messages=messages)
+    msg = client.messages.create(model=SCRIPT_MODEL, max_tokens=8000, tools=[TOOL], messages=messages)
     if msg.stop_reason == "max_tokens":
         raise ValueError("output hit max_tokens (truncated)")
     return msg

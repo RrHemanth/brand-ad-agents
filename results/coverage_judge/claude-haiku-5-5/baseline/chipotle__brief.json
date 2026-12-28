@@ -1,0 +1,20 @@
+{
+  "id": "chipotle",
+  "system": "baseline",
+  "input_tokens": 869,
+  "output_tokens": 119,
+  "items": [
+    {
+      "item": "Free Chips & Guac at sign up",
+      "covered": false
+    },
+    {
+      "item": "10 points per $1 spent",
+      "covered": false
+    },
+    {
+      "item": "POINTS DON'T EXPIRE",
+      "covered": false
+    }
+  ]
+}

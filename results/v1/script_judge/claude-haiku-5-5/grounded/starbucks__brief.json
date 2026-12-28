@@ -1,0 +1,52 @@
+{
+  "id": "starbucks",
+  "system": "grounded",
+  "mode": "brief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 4279,
+  "output_tokens": 478,
+  "claims": [
+    {
+      "claim": "Starbucks holiday treats (bakery) are back",
+      "verdict": "supported",
+      "evidence": "Our beloved holiday treats return",
+      "quote_found": true
+    },
+    {
+      "claim": "Holiday flavors are available now",
+      "verdict": "supported",
+      "evidence": "Holiday flavors are in town!",
+      "quote_found": true
+    },
+    {
+      "claim": "Holiday flavors include peppermint, caramel brulée and sugar cookie",
+      "verdict": "supported",
+      "evidence": "classic flavors like peppermint, caramel brulée and sugar cookie",
+      "quote_found": true
+    },
+    {
+      "claim": "Starbucks offers an Iced Sugar Cookie Latte",
+      "verdict": "supported",
+      "evidence": "Iced Sugar Cookie Latte",
+      "quote_found": true
+    },
+    {
+      "claim": "The Iced Sugar Cookie Latte is a holiday tradition on ice",
+      "verdict": "supported",
+      "evidence": "A holiday tradition on ice.",
+      "quote_found": true
+    },
+    {
+      "claim": "A holiday bakery selection is available at Starbucks",
+      "verdict": "supported",
+      "evidence": "The Sugar Plum Cheese Danish, Snowman Cookie and Cranberry Bliss Bar® are back to sweeten the season.",
+      "quote_found": true
+    },
+    {
+      "claim": "The holiday bakery can be found at Starbucks today (currently available)",
+      "verdict": "supported",
+      "evidence": "are back to sweeten the season.",
+      "quote_found": true
+    }
+  ]
+}

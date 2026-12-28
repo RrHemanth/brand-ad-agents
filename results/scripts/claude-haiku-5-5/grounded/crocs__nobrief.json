@@ -38,22 +38,30 @@
     ]
   ],
   "errors": [],
-  "input_tokens": 10032,
-  "output_tokens": 2531,
+  "input_tokens": 10145,
+  "output_tokens": 2532,
   "attempts": 2,
   "script": {
-    "focus": "Crocs homepage \"New Year. New Trends.\" hero promoting metallic and sparkle styles, under the \"Comfort Reigns\" banner",
+    "focus": "Crocs homepage \"New Year. New Trends.\" hero: metallic and sparkle styles, under the \"Comfort Reigns\" banner",
     "scenes": [
       {
-        "seconds": 5,
+        "seconds": 3,
         "image_id": "image:crocs/page_1/002.jpg",
-        "on_screen_text": "Metallic and sparkle styles",
-        "voiceover": "New Year. New Trends. Metallics and sparkle are in.",
+        "on_screen_text": "New Year. New Trends.",
+        "voiceover": "New Year. New Trends.",
         "claims": [
           {
-            "text": "The homepage hero reads 'New Year. New Trends.'",
+            "text": "New Year. New Trends.",
             "source": "passage:crocs/home/1"
-          },
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:crocs/page_1/007.png",
+        "on_screen_text": "Metallics and sparkle are in",
+        "voiceover": "Metallics, sparkle, and personality are in.",
+        "claims": [
           {
             "text": "Metallics, sparkle, and personality are in.",
             "source": "passage:crocs/home/1"
@@ -61,34 +69,34 @@
         ]
       },
       {
-        "seconds": 5,
-        "image_id": "image:crocs/page_1/003.jpg",
-        "on_screen_text": "Personality is in",
-        "voiceover": "Playing it safe? So last year. Shine with personality.",
+        "seconds": 4,
+        "image_id": "image:crocs/home/005.png",
+        "on_screen_text": "Comfort Reigns",
+        "voiceover": "Comfort reigns, so step out in style.",
         "claims": [
           {
-            "text": "Metallics, sparkle, and personality are in.",
-            "source": "passage:crocs/home/1"
-          }
-        ]
-      },
-      {
-        "seconds": 5,
-        "image_id": null,
-        "on_screen_text": "Comfort Reigns. Shop the Trends.",
-        "voiceover": "Comfort Reigns. Tap Shop the Trends.",
-        "claims": [
-          {
-            "text": "The homepage shows a 'Comfort Reigns' banner.",
+            "text": "Comfort Reigns banner",
             "source": "passage:crocs/home/0"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "Shop the Trends at Crocs",
+        "voiceover": "Playing it safe? So last year. Shop the Trends at Crocs.",
+        "claims": [
+          {
+            "text": "Playing it safe? So last year.",
+            "source": "passage:crocs/home/1"
           },
           {
-            "text": "The hero includes a 'Shop the Trends' button.",
+            "text": "Shop the Trends button",
             "source": "passage:crocs/home/1"
           }
         ]
       }
     ],
-    "cta": "Shop the Trends at Crocs.com"
+    "cta": "Shop the Trends at Crocs"
   }
 }

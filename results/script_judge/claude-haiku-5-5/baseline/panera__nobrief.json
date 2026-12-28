@@ -3,29 +3,29 @@
   "system": "baseline",
   "mode": "nobrief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 5493,
-  "output_tokens": 330,
+  "input_tokens": 5489,
+  "output_tokens": 371,
   "claims": [
     {
       "claim": "Panera offers a product called the Wake-Up BLT Asiago Everything Bagel Stack",
       "verdict": "supported",
-      "evidence": "Wake-Up BLT Asiago Everything Bagel Stack",
+      "evidence": "Wake-Up BLT Asiago Everything Bagel Stack\n570 Cal",
       "quote_found": true
     },
     {
-      "claim": "The Wake-Up BLT Asiago Everything Bagel Stack is a breakfast item to start your morning",
+      "claim": "The Wake-Up BLT Asiago Everything Bagel Stack is a breakfast/morning item",
       "verdict": "supported",
       "evidence": "Skip the snooze button and make plans with our Wake-Up BLT Asiago Everything Bagel Stack.",
       "quote_found": true
     },
     {
-      "claim": "You can order via a \"Start an Order\" button on Panera's digital ordering",
+      "claim": "You can order the item by tapping Start an Order (online ordering available)",
       "verdict": "supported",
-      "evidence": "Start an Order",
+      "evidence": "Skip the snooze button and make plans with our Wake-Up BLT Asiago Everything Bagel Stack. Start an Order",
       "quote_found": true
     },
     {
-      "claim": "The item contains bacon, lettuce, tomato (BLT) on an Asiago Everything bagel",
+      "claim": "The item is a BLT (bacon, lettuce, tomato) bagel stack with asiago everything bagel",
       "verdict": "unsupported",
       "evidence": "",
       "quote_found": false

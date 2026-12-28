@@ -3,19 +3,13 @@
   "system": "grounded",
   "mode": "nobrief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 4287,
-  "output_tokens": 404,
+  "input_tokens": 4284,
+  "output_tokens": 406,
   "claims": [
     {
-      "claim": "The combo costs $7.99",
+      "claim": "The Dave's Single combo costs $7.99",
       "verdict": "supported",
       "evidence": "Score this classic combo for just $7.99, no offer needed",
-      "quote_found": true
-    },
-    {
-      "claim": "No offer (coupon/code) is needed to get the $7.99 price",
-      "verdict": "supported",
-      "evidence": "no offer needed",
       "quote_found": true
     },
     {
@@ -37,13 +31,19 @@
       "quote_found": true
     },
     {
+      "claim": "The deal requires no special offer or coupon",
+      "verdict": "supported",
+      "evidence": "no offer needed",
+      "quote_found": true
+    },
+    {
       "claim": "It is a classic combo",
       "verdict": "supported",
       "evidence": "Score this classic combo for just $7.99",
       "quote_found": true
     },
     {
-      "claim": "The combo can be ordered now/today",
+      "claim": "The combo can be ordered today / is currently available to order",
       "verdict": "supported",
       "evidence": "Order Now",
       "quote_found": true

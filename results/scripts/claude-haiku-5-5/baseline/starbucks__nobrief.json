@@ -5,17 +5,17 @@
   "query": "Starbucks gift cards, promoted as a holiday gifting option with an eGift send link (\"Perfect for every stocking\").",
   "passages": [],
   "errors": [],
-  "input_tokens": 7152,
-  "output_tokens": 2165,
+  "input_tokens": 7484,
+  "output_tokens": 2360,
   "attempts": 2,
   "script": {
-    "focus": "Starbucks gift cards as a holiday gifting option, with eGift send link",
+    "focus": "Starbucks gift cards as a holiday gifting option, with an eGift send link",
     "scenes": [
       {
-        "seconds": 4,
+        "seconds": 3,
         "image_id": "image:starbucks/home/001.jpg",
-        "on_screen_text": "Starbucks gift cards, made for the holidays",
-        "voiceover": "Warm up the holidays with a Starbucks gift card.",
+        "on_screen_text": "Starbucks gift cards for the holidays",
+        "voiceover": "Give the gift of Starbucks this holiday.",
         "claims": [
           {
             "text": "Starbucks gift cards are a holiday gifting option.",
@@ -27,7 +27,7 @@
         "seconds": 4,
         "image_id": "image:starbucks/home/002.jpg",
         "on_screen_text": "Perfect for every stocking",
-        "voiceover": "Perfect for every stocking, and every coffee lover on your list.",
+        "voiceover": "Perfect for every stocking.",
         "claims": [
           {
             "text": "Starbucks gift cards are perfect for every stocking.",
@@ -36,13 +36,13 @@
         ]
       },
       {
-        "seconds": 4,
-        "image_id": "image:starbucks/home/004.jpg",
-        "on_screen_text": "Send an eGift in a link",
-        "voiceover": "Send an eGift by link in just a moment.",
+        "seconds": 5,
+        "image_id": "image:starbucks/home/003.jpg",
+        "on_screen_text": "Send an eGift in moments",
+        "voiceover": "Send an eGift right from your screen.",
         "claims": [
           {
-            "text": "Starbucks eGift cards can be sent by link.",
+            "text": "Starbucks gift cards can be sent as an eGift online.",
             "source": "none"
           }
         ]
@@ -50,11 +50,16 @@
       {
         "seconds": 3,
         "image_id": null,
-        "on_screen_text": "Happy holidays from Starbucks",
-        "voiceover": "Happy holidays from Starbucks.",
-        "claims": []
+        "on_screen_text": "Send a Starbucks eGift today",
+        "voiceover": "Starbucks gift cards, ready to send.",
+        "claims": [
+          {
+            "text": "Starbucks gift cards are ready to send as eGifts.",
+            "source": "none"
+          }
+        ]
       }
     ],
-    "cta": "Send an eGift card today"
+    "cta": "Send a Starbucks eGift today."
   }
 }

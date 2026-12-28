@@ -3,67 +3,55 @@
   "system": "grounded",
   "mode": "brief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 4282,
-  "output_tokens": 664,
+  "input_tokens": 4262,
+  "output_tokens": 576,
   "claims": [
     {
-      "claim": "Peppermint sips and treats are back for a limited time",
+      "claim": "Peppermint sips/treats are back (returning seasonal items)",
       "verdict": "supported",
-      "evidence": "Our peppermint treats and sips are back. Enjoy them for a limited time at participating restaurants while supplies last.",
+      "evidence": "Our peppermint treats and sips are back.",
       "quote_found": true
     },
     {
-      "claim": "Peppermint Chip Milkshake is offered",
+      "claim": "The peppermint sips and treats are available for a limited time",
+      "verdict": "supported",
+      "evidence": "Enjoy them for a limited time at participating restaurants while supplies last.",
+      "quote_found": true
+    },
+    {
+      "claim": "There is a Peppermint Chip Milkshake",
       "verdict": "supported",
       "evidence": "Peppermint Chip Milkshake",
       "quote_found": true
     },
     {
-      "claim": "The Peppermint Chip Milkshake is made with real peppermint bark",
+      "claim": "The Peppermint Chip Milkshake is topped with a cherry",
       "verdict": "supported",
       "evidence": "Made with real peppermint bark and topped with a cherry.",
       "quote_found": true
     },
     {
-      "claim": "The milkshake features chips of peppermint bark",
-      "verdict": "supported",
-      "evidence": "features chips of peppermint bark",
-      "quote_found": true
-    },
-    {
-      "claim": "Peppermint Iced Coffee is offered",
+      "claim": "There is a Peppermint Iced Coffee",
       "verdict": "supported",
       "evidence": "Order a Peppermint Iced Coffee, available for a limited time.",
       "quote_found": true
     },
     {
-      "claim": "Peppermint Cream Cold Brew is offered",
+      "claim": "The Peppermint Iced Coffee is served over ice",
+      "verdict": "supported",
+      "evidence": "The Peppermint Iced Coffee is made with a custom blend of cold-brewed coffee and 2% milk, sweetened with pure cane syrup and peppermint syrup and served over ice.",
+      "quote_found": true
+    },
+    {
+      "claim": "There is a peppermint cold brew (Peppermint Cream Cold Brew)",
       "verdict": "supported",
       "evidence": "Peppermint Cream Cold Brew",
       "quote_found": true
     },
     {
-      "claim": "The Peppermint Iced Coffee and Cold Brew are merry and minty",
-      "verdict": "supported",
-      "evidence": "Merry and minty for a limited time.",
-      "quote_found": true
-    },
-    {
-      "claim": "Available through January 2, 2027",
-      "verdict": "supported",
-      "evidence": "from November 16, 2026, through January 2, 2027, while supplies last.",
-      "quote_found": true
-    },
-    {
-      "claim": "Available at participating restaurants while supplies last",
-      "verdict": "supported",
-      "evidence": "available at participating U.S. restaurants from November 16, 2026, through January 2, 2027, while supplies last.",
-      "quote_found": true
-    },
-    {
       "claim": "Items can be ordered on the Chick-fil-A App",
       "verdict": "supported",
-      "evidence": "available for dine-in, pickup and delivery on the Chick-fil-A® App or online.",
+      "evidence": "will be available for dine-in, pickup and delivery on the Chick-fil-A® App or online.",
       "quote_found": true
     }
   ]

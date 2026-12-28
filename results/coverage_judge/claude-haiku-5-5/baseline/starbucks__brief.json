@@ -1,0 +1,20 @@
+{
+  "id": "starbucks",
+  "system": "baseline",
+  "input_tokens": 893,
+  "output_tokens": 117,
+  "items": [
+    {
+      "item": "Sugar Plum Cheese Danish",
+      "covered": false
+    },
+    {
+      "item": "Snowman Cookie",
+      "covered": true
+    },
+    {
+      "item": "Cranberry Bliss Bar",
+      "covered": true
+    }
+  ]
+}

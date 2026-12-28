@@ -1,0 +1,20 @@
+{
+  "id": "apple",
+  "system": "grounded",
+  "input_tokens": 831,
+  "output_tokens": 109,
+  "items": [
+    {
+      "item": "Designed for an encore.",
+      "covered": false
+    },
+    {
+      "item": "savings up to 15%",
+      "covered": true
+    },
+    {
+      "item": "Save with Apple Trade In.",
+      "covered": true
+    }
+  ]
+}

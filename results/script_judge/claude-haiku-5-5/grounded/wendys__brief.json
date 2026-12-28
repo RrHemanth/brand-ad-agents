@@ -3,8 +3,8 @@
   "system": "grounded",
   "mode": "brief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 4326,
-  "output_tokens": 487,
+  "input_tokens": 4315,
+  "output_tokens": 488,
   "claims": [
     {
       "claim": "Wendy's has a NEW Peppermint Frosty lineup",
@@ -13,31 +13,31 @@
       "quote_found": true
     },
     {
-      "claim": "The NEW Peppermint Frosty Swirl is available",
+      "claim": "Santa can keep the cookies (Peppermint Frosty is offered as an alternative)",
       "verdict": "supported",
-      "evidence": "Meet the NEW Peppermint Frosty Swirl®",
+      "evidence": "Santa can totally keep the cookies",
       "quote_found": true
     },
     {
-      "claim": "A Frosty Key Tag costs $3",
+      "claim": "The Frosty Key Tag costs $3",
       "verdict": "supported",
       "evidence": "buy a $3 Frosty® Key Tag to score a daily FREE Classic Jr. Frosty® with purchase",
       "quote_found": true
     },
     {
-      "claim": "The Key Tag gives a daily free Classic Jr. Frosty (with purchase)",
+      "claim": "The Key Tag gets you a free Classic Jr. Frosty daily",
       "verdict": "supported",
       "evidence": "snag a 2027 $3 Frosty® Key Tag for a daily FREE Classic Jr. Frosty® with purchase",
       "quote_found": true
     },
     {
-      "claim": "90% of every Key Tag supports the Dave Thomas Foundation for Adoption",
+      "claim": "90% of the Key Tag price benefits the Dave Thomas Foundation for Adoption",
       "verdict": "supported",
-      "evidence": "90% of every Frosty Key Tag sold will benefit the Dave Thomas Foundation for Adoption®.",
+      "evidence": "90% of every Frosty Key Tag sold will benefit the Dave Thomas Foundation for Adoption®",
       "quote_found": true
     },
     {
-      "claim": "Key Tags are available at Wendy's",
+      "claim": "Key Tag can be obtained at Wendy's",
       "verdict": "supported",
       "evidence": "Available at participating U.S. Wendy’s® while supplies last.",
       "quote_found": true

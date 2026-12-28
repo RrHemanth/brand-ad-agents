@@ -1,0 +1,20 @@
+{
+  "id": "lego",
+  "system": "baseline",
+  "input_tokens": 857,
+  "output_tokens": 101,
+  "items": [
+    {
+      "item": "Become a member",
+      "covered": true
+    },
+    {
+      "item": "Member-only rewards",
+      "covered": true
+    },
+    {
+      "item": "Loyalty Points",
+      "covered": false
+    }
+  ]
+}

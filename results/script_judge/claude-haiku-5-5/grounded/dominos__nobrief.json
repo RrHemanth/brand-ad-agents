@@ -3,43 +3,49 @@
   "system": "grounded",
   "mode": "nobrief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 4301,
-  "output_tokens": 402,
+  "input_tokens": 4284,
+  "output_tokens": 468,
   "claims": [
     {
-      "claim": "You can start your order on Domino's website/online.",
+      "claim": "You can start your order with Domino's (online/today)",
       "verdict": "supported",
       "evidence": "START YOUR ORDER",
       "quote_found": true
     },
     {
-      "claim": "Mix and match any two items for $6.99 each.",
+      "claim": "Mix and match any two items for $6.99 each",
       "verdict": "supported",
       "evidence": "MIX AND MATCH CHOOSE ANY TWO FOR $6.99 EACH.",
       "quote_found": true
     },
     {
-      "claim": "The mix and match deal includes the new Domino™ personal pizza.",
+      "claim": "The new Domino™ personal pizza is included in the mix and match offer",
       "verdict": "supported",
-      "evidence": "Choose any 2 or more items, including the NEW Domino™",
+      "evidence": "Choose any 2 or more items, including the NEW Domino™: our personal pizza with a Detroit Style Parmesan crust.",
       "quote_found": true
     },
     {
-      "claim": "The Domino™ is a personal pizza with a Detroit Style Parmesan crust.",
+      "claim": "The new Domino personal pizza has a Detroit Style Parmesan crust",
       "verdict": "supported",
       "evidence": "our personal pizza with a Detroit Style Parmesan crust",
       "quote_found": true
     },
     {
-      "claim": "The Domino™ is new.",
+      "claim": "The Domino™ personal pizza is new",
       "verdict": "supported",
       "evidence": "INTRODUCING THE DOMINO™",
       "quote_found": true
     },
     {
-      "claim": "Prices are higher in some locations.",
+      "claim": "Prices are higher for some locations",
       "verdict": "supported",
       "evidence": "PRICES HIGHER FOR SOME LOCATIONS.",
+      "quote_found": true
+    },
+    {
+      "claim": "The offer is available today / for a limited time",
+      "verdict": "supported",
+      "evidence": "You must ask for this limited time offer.",
       "quote_found": true
     }
   ]

@@ -3,43 +3,43 @@
   "system": "grounded",
   "mode": "brief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 6130,
-  "output_tokens": 433,
+  "input_tokens": 6106,
+  "output_tokens": 511,
   "claims": [
     {
-      "claim": "Red Bull Winter Edition is a product/edition available now (\"Winter Edition is here\")",
+      "claim": "There is a Red Bull Winter Edition in Pistachio and Berries flavor",
       "verdict": "supported",
-      "evidence": "The Winter Edition",
-      "quote_found": true
+      "evidence": "Red Bull Winter Edition: Pistachio & Berries Energy Drink",
+      "quote_found": false
     },
     {
-      "claim": "Red Bull gives you wiiings",
-      "verdict": "supported",
-      "evidence": "Red Bull gives you wiiings",
-      "quote_found": true
-    },
-    {
-      "claim": "Pistachio & Berries is a new seasonal flavor",
+      "claim": "The Winter Edition is new / a new seasonal flavor",
       "verdict": "supported",
       "evidence": "NEW SEASONAL FLAVOR",
       "quote_found": true
     },
     {
-      "claim": "The flavor has subtle pistachio, hints of caramel, and bright berries",
+      "claim": "The flavor has subtle pistachio taste",
       "verdict": "supported",
-      "evidence": "with the subtle taste of pistachio and hints of caramel, followed by a bright blend of berries and a smooth finish",
+      "evidence": "with the subtle taste of pistachio and hints of caramel",
       "quote_found": true
     },
     {
-      "claim": "Available with sugar or sugarfree",
+      "claim": "The flavor has hints of caramel",
+      "verdict": "supported",
+      "evidence": "with the subtle taste of pistachio and hints of caramel",
+      "quote_found": true
+    },
+    {
+      "claim": "The flavor includes bright berries",
+      "verdict": "supported",
+      "evidence": "followed by a bright blend of berries and a smooth finish",
+      "quote_found": true
+    },
+    {
+      "claim": "Winter Edition is available both with and without sugar",
       "verdict": "supported",
       "evidence": "Also available without sugar",
-      "quote_found": true
-    },
-    {
-      "claim": "Caffeine helps you stay alert",
-      "verdict": "supported",
-      "evidence": "contains caffeine that helps to improve concentration and increase alertness",
       "quote_found": true
     },
     {
@@ -47,6 +47,18 @@
       "verdict": "unsupported",
       "evidence": "",
       "quote_found": false
+    },
+    {
+      "claim": "Available now (currently on sale)",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
+    },
+    {
+      "claim": "Red Bull gives you wiiings",
+      "verdict": "supported",
+      "evidence": "Red Bull gives you wiiings",
+      "quote_found": true
     }
   ]
 }

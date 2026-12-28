@@ -3,43 +3,43 @@
   "system": "baseline",
   "mode": "nobrief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 4196,
-  "output_tokens": 368,
+  "input_tokens": 4213,
+  "output_tokens": 330,
   "claims": [
     {
-      "claim": "Chick-fil-A offers pickup",
+      "claim": "Chick-fil-A offers pickup ordering",
       "verdict": "supported",
-      "evidence": "Chick-fil-A – Delicious Chicken Sandwiches & More for Pickup or Delivery",
+      "evidence": "Pick up what you want, when you want",
       "quote_found": true
     },
     {
-      "claim": "Chick-fil-A offers delivery",
+      "claim": "Chick-fil-A offers delivery ordering",
       "verdict": "supported",
-      "evidence": "Chick-fil-A – Delicious Chicken Sandwiches & More for Pickup or Delivery",
+      "evidence": "Delivery when you need it",
       "quote_found": true
     },
     {
-      "claim": "Chick-fil-A offers catering",
+      "claim": "Chick-fil-A offers catering ordering",
       "verdict": "supported",
       "evidence": "order Chick-fil-A® Catering to make get-togethers easy and guests pleased.",
       "quote_found": true
     },
     {
-      "claim": "Chicken bites (nuggets) are available, festive and ready to share",
+      "claim": "Orders are made to order (freshly prepared when ordered)",
       "verdict": "unsupported",
       "evidence": "",
       "quote_found": false
     },
     {
-      "claim": "Food is all made to order",
+      "claim": "Orders are ready for you (when you pick up)",
       "verdict": "unsupported",
       "evidence": "",
       "quote_found": false
     },
     {
-      "claim": "You can order pickup, delivery, or catering today",
+      "claim": "You can order Chick-fil-A today (online)",
       "verdict": "supported",
-      "evidence": "Order catering",
+      "evidence": "Order now",
       "quote_found": true
     }
   ]

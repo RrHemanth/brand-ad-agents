@@ -4,42 +4,36 @@
   "mode": "nobrief",
   "judge": "claude-sonnet-5-5",
   "input_tokens": 4298,
-  "output_tokens": 397,
+  "output_tokens": 353,
   "claims": [
     {
-      "claim": "There is a Coca-Cola Holiday Caravan",
+      "claim": "There is a promotion/event called the Coca-Cola Holiday Caravan",
       "verdict": "supported",
       "evidence": "The Coca‑Cola Holiday Caravan",
       "quote_found": true
     },
     {
-      "claim": "The Holiday Caravan is touring across North America",
+      "claim": "The Holiday Caravan travels across North America",
       "verdict": "supported",
       "evidence": "the Coca‑Cola Holiday Caravan has traveled across North America",
       "quote_found": true
     },
     {
-      "claim": "The tour takes place this holiday season",
-      "verdict": "supported",
-      "evidence": "bringing festive joy and the spirit of the season to communities everywhere",
-      "quote_found": true
-    },
-    {
-      "claim": "Viewers can stop by the Caravan and get a Coke (free or otherwise) there",
+      "claim": "The Caravan is touring this holiday season (rolling now)",
       "verdict": "unsupported",
       "evidence": "",
       "quote_found": false
     },
     {
-      "claim": "The Caravan is a physical, in-person event that visits locations (stop by)",
-      "verdict": "supported",
-      "evidence": "traveled across North America, bringing festive joy and the spirit of the season to communities everywhere",
-      "quote_found": true
+      "claim": "Viewers can board/join the Caravan (hop aboard) in person",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
     },
     {
-      "claim": "Clicking/tapping Learn More gives more information about the Caravan",
+      "claim": "Tapping Learn More lets you explore the Holiday Caravan",
       "verdict": "supported",
-      "evidence": "Learn More",
+      "evidence": "The Coca‑Cola Holiday Caravan\nFor decades, the Coca‑Cola Holiday Caravan has traveled across North America",
       "quote_found": true
     }
   ]

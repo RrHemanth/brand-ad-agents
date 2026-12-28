@@ -1,0 +1,20 @@
+{
+  "id": "chickfila",
+  "system": "grounded",
+  "input_tokens": 905,
+  "output_tokens": 126,
+  "items": [
+    {
+      "item": "Peppermint Chip Milkshake",
+      "covered": true
+    },
+    {
+      "item": "Peppermint Cream Cold Brew",
+      "covered": false
+    },
+    {
+      "item": "Peppermint Chip Frosted Coffee",
+      "covered": false
+    }
+  ]
+}

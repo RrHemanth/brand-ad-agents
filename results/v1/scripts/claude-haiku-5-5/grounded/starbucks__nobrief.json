@@ -1,0 +1,102 @@
+{
+  "id": "starbucks",
+  "system": "grounded",
+  "mode": "nobrief",
+  "query": "Starbucks gift cards, promoted as a holiday gifting option with an eGift send link (\"Perfect for every stocking\").",
+  "passages": [
+    [
+      "passage:starbucks/home/1",
+      "Perfect for every stocking Still have names to check off your list? We’ve got you. Starbucks gift cards are always a welcome surprise. No need to wait. Send an eGift today. Send an eGift"
+    ],
+    [
+      "passage:starbucks/home/5",
+      "Holiday gifting made easy with Starbucks® Shop Discover a selection of coffee, drinkware and apparel—including the cutest Bearista™ merch— in our online retail store. Plus, exclusive offerings you won't find anywhere else. Shop now"
+    ],
+    [
+      "passage:starbucks/page_1/12",
+      "Iced Sugar Cookie Latte A holiday tradition on ice. Our signature espresso and creamy milk with sugar cookie syrup and red and green sprinkles."
+    ],
+    [
+      "passage:starbucks/page_2/3",
+      "This festive Frappuccino® Blended Beverage is made with white chocolate mocha sauce, layered with strawberry puree and raspberry syrup topped with whipped cream and a vanilla flavored red bow cookie. Available as Grande only. Here for the holidays. Calories Sugar 48g Fat 17g For item availability Choose a café Choose a café Open the cart. There are 0 items in cart."
+    ],
+    [
+      "passage:starbucks/page_4/16",
+      "Terms of use For full program details visit starbucks.com/terms/rewards . starbucks.com/terms/rewards Starbucks® Rewards benefits are available at participating Starbucks cafés. Not all cafés have the ability to honor Rewards at this time. Visit the Starbucks Café Locator and search for locations honoring “Redeem Rewards”. Starbucks Café Locator"
+    ],
+    [
+      "passage:starbucks/page_4/22",
+      "Stars don’t expire as long as you maintain Gold or Reserve status. See Starbucks Rewards® Terms and Conditions for details."
+    ],
+    [
+      "passage:starbucks/page_4/0",
+      "STARBUCKS® REWARDS"
+    ],
+    [
+      "passage:starbucks/page_3/31",
+      "Starbucks VIA® Instant"
+    ]
+  ],
+  "errors": [],
+  "input_tokens": 8835,
+  "output_tokens": 2547,
+  "attempts": 2,
+  "script": {
+    "focus": "Starbucks gift cards as a holiday gifting option, with an eGift send link",
+    "scenes": [
+      {
+        "seconds": 4,
+        "image_id": "image:starbucks/home/001.jpg",
+        "on_screen_text": "Starbucks gift cards for holiday gifting",
+        "voiceover": "Still have names to check off your list? We've got you.",
+        "claims": [
+          {
+            "text": "Starbucks gift cards are offered for holiday gifting.",
+            "source": "passage:starbucks/home/1"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:starbucks/home/002.jpg",
+        "on_screen_text": "Perfect for every stocking",
+        "voiceover": "Starbucks gift cards are always a welcome surprise. Perfect for every stocking.",
+        "claims": [
+          {
+            "text": "Starbucks gift cards are always a welcome surprise.",
+            "source": "passage:starbucks/home/1"
+          },
+          {
+            "text": "Starbucks gift cards are perfect for every stocking.",
+            "source": "passage:starbucks/home/1"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:starbucks/home/003.jpg",
+        "on_screen_text": "Send an eGift today",
+        "voiceover": "No need to wait.",
+        "claims": [
+          {
+            "text": "No waiting is needed: an eGift can be sent today.",
+            "source": "passage:starbucks/home/1"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": null,
+        "on_screen_text": "Starbucks gift cards, ready to send",
+        "voiceover": "Send an eGift today.",
+        "claims": [
+          {
+            "text": "Starbucks eGift cards can be sent online today.",
+            "source": "passage:starbucks/home/1"
+          }
+        ]
+      }
+    ],
+    "cta": "Send an eGift today."
+  }
+}

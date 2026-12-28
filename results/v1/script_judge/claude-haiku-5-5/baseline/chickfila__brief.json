@@ -1,0 +1,52 @@
+{
+  "id": "chickfila",
+  "system": "baseline",
+  "mode": "brief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 4254,
+  "output_tokens": 475,
+  "claims": [
+    {
+      "claim": "Peppermint season is here at Chick-fil-A",
+      "verdict": "supported",
+      "evidence": "’Tis the season for all things peppermint. Our peppermint treats and sips are back.",
+      "quote_found": true
+    },
+    {
+      "claim": "Chick-fil-A offers festive peppermint drinks and treats",
+      "verdict": "supported",
+      "evidence": "Our peppermint treats and sips are back.",
+      "quote_found": true
+    },
+    {
+      "claim": "The peppermint drinks and treats are available for a limited time",
+      "verdict": "supported",
+      "evidence": "Enjoy them for a limited time at participating restaurants while supplies last.",
+      "quote_found": true
+    },
+    {
+      "claim": "Peppermint items are available for pickup",
+      "verdict": "supported",
+      "evidence": "will be available for dine-in, pickup and delivery on the Chick-fil-A® App or online",
+      "quote_found": true
+    },
+    {
+      "claim": "Peppermint items are available for delivery",
+      "verdict": "supported",
+      "evidence": "will be available for dine-in, pickup and delivery on the Chick-fil-A® App or online",
+      "quote_found": true
+    },
+    {
+      "claim": "Availability is while supplies last",
+      "verdict": "supported",
+      "evidence": "available at participating U.S. restaurants from November 16, 2026, through January 2, 2027, while supplies last.",
+      "quote_found": true
+    },
+    {
+      "claim": "Peppermint drinks can be tried today at restaurants (available now)",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
+    }
+  ]
+}

@@ -37,30 +37,33 @@
       "Home Our Menu Locations Gift CardsBuy $50, Get $10! Catering About Panera Panera at Home Panera Merchandise Beliefs Panera News Careers Panera Canada Panera Bread Foundation Community Giving Fundraising Nights Guest Care Popular Links Accessibility Franchise Information Become a member and start earning rewards today. Join MyPanera Stay In Touch"
     ]
   ],
-  "errors": [],
-  "input_tokens": 9381,
-  "output_tokens": 3568,
-  "attempts": 2,
+  "errors": [
+    "scene 1: image_id panera/home/001 is not in the usable image list"
+  ],
+  "input_tokens": 16265,
+  "output_tokens": 3888,
+  "attempts": 3,
   "script": {
-    "focus": "Wake-Up BLT Asiago Everything Bagel Stack, promoted in the homepage hero banner \"FROM ZZZ TO mmm\"",
+    "focus": "Wake-Up BLT Asiago Everything Bagel Stack, promoted in the Panera homepage hero banner with a Start an Order button",
     "scenes": [
       {
-        "seconds": 3,
-        "image_id": null,
-        "on_screen_text": "FROM ZZZ TO mmm",
-        "voiceover": "Skip the snooze button.",
-        "claims": []
+        "seconds": 5,
+        "image_id": "panera/home/001",
+        "on_screen_text": "Skip the snooze button.",
+        "voiceover": "Skip the snooze button and make plans with Panera's Wake-Up BLT Asiago Everything Bagel Stack.",
+        "claims": [
+          {
+            "text": "Panera's Wake-Up BLT Asiago Everything Bagel Stack is a menu item.",
+            "source": "passage:panera/home/0"
+          }
+        ]
       },
       {
         "seconds": 4,
-        "image_id": "image:panera/home/001.jpg",
-        "on_screen_text": "Wake-Up BLT Asiago Everything Bagel Stack",
-        "voiceover": "Meet the Wake-Up BLT Asiago Everything Bagel Stack, 570 calories.",
+        "image_id": null,
+        "on_screen_text": "Just 570 calories.",
+        "voiceover": "Just 570 calories.",
         "claims": [
-          {
-            "text": "The Wake-Up BLT Asiago Everything Bagel Stack is a Panera menu item.",
-            "source": "passage:panera/home/0"
-          },
           {
             "text": "The Wake-Up BLT Asiago Everything Bagel Stack has 570 calories.",
             "source": "passage:panera/page_4/0"
@@ -68,34 +71,18 @@
         ]
       },
       {
-        "seconds": 4,
-        "image_id": "image:panera/home/002.png",
-        "on_screen_text": "Rapid Pick-Up and Delivery available",
-        "voiceover": "Order ahead for Rapid Pick-Up or Delivery.",
-        "claims": [
-          {
-            "text": "Panera offers Rapid Pick-Up Delivery for orders.",
-            "source": "passage:panera/home/0"
-          }
-        ]
-      },
-      {
-        "seconds": 4,
+        "seconds": 6,
         "image_id": null,
-        "on_screen_text": "500 bonus points on your first purchase",
-        "voiceover": "Join MyPanera and get 500 bonus points on your first purchase, valid 14 days.",
+        "on_screen_text": "Start an Order at Panera",
+        "voiceover": "Start an order today. Get 500 bonus points on your first purchase.",
         "claims": [
           {
             "text": "New MyPanera members get 500 bonus points with their first purchase.",
-            "source": "passage:panera/home/2"
-          },
-          {
-            "text": "The first-purchase bonus offer is valid for 14 days.",
             "source": "passage:panera/home/2"
           }
         ]
       }
     ],
-    "cta": "Start an Order"
+    "cta": "Start an Order at Panera today"
   }
 }

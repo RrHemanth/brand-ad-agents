@@ -3,19 +3,25 @@
   "system": "grounded",
   "mode": "nobrief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 4261,
-  "output_tokens": 378,
+  "input_tokens": 4238,
+  "output_tokens": 535,
   "claims": [
     {
-      "claim": "Chick-fil-A offers pickup ordering",
+      "claim": "Chick-fil-A offers chicken sandwiches and more",
       "verdict": "supported",
-      "evidence": "Pick up what you want, when you want",
+      "evidence": "Delicious Chicken Sandwiches & More for Pickup or Delivery",
       "quote_found": true
     },
     {
-      "claim": "Chick-fil-A offers delivery ordering",
+      "claim": "Chick-fil-A food is available for pickup",
       "verdict": "supported",
-      "evidence": "Delivery when you need it",
+      "evidence": "Delicious Chicken Sandwiches & More for Pickup or Delivery",
+      "quote_found": true
+    },
+    {
+      "claim": "Chick-fil-A food is available for delivery",
+      "verdict": "supported",
+      "evidence": "Delicious Chicken Sandwiches & More for Pickup or Delivery",
       "quote_found": true
     },
     {
@@ -25,15 +31,33 @@
       "quote_found": true
     },
     {
-      "claim": "Catering makes get-togethers easy and keeps guests pleased",
+      "claim": "You can pick up what you want, when you want",
+      "verdict": "supported",
+      "evidence": "Pick up what you want, when you want",
+      "quote_found": true
+    },
+    {
+      "claim": "Delivery is available when you need it",
+      "verdict": "supported",
+      "evidence": "Delivery when you need it",
+      "quote_found": true
+    },
+    {
+      "claim": "Catering makes get-togethers easy",
       "verdict": "supported",
       "evidence": "order Chick-fil-A® Catering to make get-togethers easy and guests pleased.",
       "quote_found": true
     },
     {
-      "claim": "You can order pickup, delivery, or catering today (available now)",
+      "claim": "Catering is available for every get-together (any occasion)",
       "verdict": "unsupported",
-      "evidence": "The site says restaurants are closed Sunday (\"every day (except Sunday)\"), so \"today\" availability is not guaranteed; no explicit same-day ordering statement.",
+      "evidence": "",
+      "quote_found": false
+    },
+    {
+      "claim": "Orders can be placed today (pickup, delivery, catering)",
+      "verdict": "unsupported",
+      "evidence": "",
       "quote_found": false
     }
   ]

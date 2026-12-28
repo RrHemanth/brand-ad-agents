@@ -5,61 +5,56 @@
   "query": "promote the holiday bakery treats",
   "passages": [],
   "errors": [],
-  "input_tokens": 7384,
-  "output_tokens": 2569,
+  "input_tokens": 7755,
+  "output_tokens": 2561,
   "attempts": 2,
   "script": {
-    "focus": "Holiday bakery treats at Starbucks: snowman sugar cookies, cranberry bliss bars, and cheese danish",
+    "focus": "Holiday bakery treats at Starbucks",
     "scenes": [
       {
-        "seconds": 3,
+        "seconds": 4,
         "image_id": "image:starbucks/home/004.jpg",
         "on_screen_text": "Holiday bakery treats are here",
-        "voiceover": "Warm up the season with holiday bakery.",
+        "voiceover": "Holiday bakery treats are here at Starbucks.",
         "claims": [
           {
-            "text": "Holiday bakery treats are available at Starbucks.",
+            "text": "Starbucks offers holiday bakery treats.",
             "source": "none"
           }
         ]
       },
       {
         "seconds": 4,
-        "image_id": null,
+        "image_id": "image:starbucks/home/004.jpg",
         "on_screen_text": "Snowman cookies, cranberry bliss, cheese danish",
-        "voiceover": "Snowman sugar cookies, cranberry bliss bars, and cheese danish, baked for the season.",
+        "voiceover": "Snowman sugar cookies, cranberry bliss bars, and cheese danish.",
         "claims": [
           {
-            "text": "Snowman sugar cookies, cranberry bliss bars, and cheese danish are offered as holiday treats.",
+            "text": "Snowman sugar cookies, cranberry bliss bars, and cheese danish are available as holiday bakery treats.",
             "source": "none"
           }
         ]
       },
       {
-        "seconds": 4,
+        "seconds": 3,
         "image_id": "image:starbucks/home/002.jpg",
         "on_screen_text": "Pair with a festive holiday drink",
         "voiceover": "Pair them with a festive holiday drink.",
         "claims": [
           {
-            "text": "Festive holiday drinks are available at Starbucks.",
+            "text": "Festive holiday drinks are available to pair with bakery treats.",
             "source": "none"
           }
         ]
       },
       {
         "seconds": 4,
-        "image_id": null,
-        "on_screen_text": "Holiday bakery treats, now at Starbucks",
-        "voiceover": "Stop in and treat yourself today.",
-        "claims": [
-          {
-            "text": "Holiday bakery treats can be enjoyed at Starbucks cafés.",
-            "source": "none"
-          }
-        ]
+        "image_id": "image:starbucks/home/001.jpg",
+        "on_screen_text": "Treat yourself or share the joy",
+        "voiceover": "Treat yourself or share the joy.",
+        "claims": []
       }
     ],
-    "cta": "Find holiday bakery treats at Starbucks"
+    "cta": "Find holiday treats at Starbucks today."
   }
 }

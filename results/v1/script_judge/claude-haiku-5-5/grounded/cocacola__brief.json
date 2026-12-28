@@ -1,0 +1,46 @@
+{
+  "id": "cocacola",
+  "system": "grounded",
+  "mode": "brief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 4292,
+  "output_tokens": 457,
+  "claims": [
+    {
+      "claim": "There is a sweepstakes/contest where viewers can enter for a chance to win",
+      "verdict": "supported",
+      "evidence": "Enter today for a chance to win 24 (or equivalent) of your favorite Coca‑Cola drinks a month for an entire year.",
+      "quote_found": true
+    },
+    {
+      "claim": "The prize is a full year of favorites (a year's supply of drinks)",
+      "verdict": "supported",
+      "evidence": "A Full Year of Favorites Could Be Yours",
+      "quote_found": true
+    },
+    {
+      "claim": "Prize includes drinks ranging from vitaminwater to Sprite and more",
+      "verdict": "supported",
+      "evidence": "From vitaminwater to Sprite, and so much more, a year supply could be yours.",
+      "quote_found": true
+    },
+    {
+      "claim": "No purchase necessary to enter",
+      "verdict": "supported",
+      "evidence": "NO PURCHASE NECESSARY.",
+      "quote_found": true
+    },
+    {
+      "claim": "The sweepstakes ends March 31, 2027",
+      "verdict": "supported",
+      "evidence": "Ends at 11:59 PM ET on 3/31/27, with 8 entry periods.",
+      "quote_found": true
+    },
+    {
+      "claim": "You can enter today",
+      "verdict": "supported",
+      "evidence": "Enter today for a chance to win 24 (or equivalent) of your favorite Coca‑Cola drinks a month for an entire year.",
+      "quote_found": true
+    }
+  ]
+}

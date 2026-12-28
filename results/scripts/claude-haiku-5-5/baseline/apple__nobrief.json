@@ -5,39 +5,39 @@
   "query": "Promotes the iPhone lineup with the headline \"Meet the most powerful iPhone lineup ever.\", plus Learn more and Shop iPhone buttons.",
   "passages": [],
   "errors": [],
-  "input_tokens": 6945,
-  "output_tokens": 1906,
+  "input_tokens": 7137,
+  "output_tokens": 1944,
   "attempts": 2,
   "script": {
-    "focus": "Apple iPhone lineup: \"Meet the most powerful iPhone lineup ever.\" with Learn more and Shop iPhone buttons",
+    "focus": "The iPhone lineup, promoted with the headline \"Meet the most powerful iPhone lineup ever,\" plus Learn more and Shop iPhone buttons",
     "scenes": [
       {
         "seconds": 5,
-        "image_id": "image:apple/page_1/006.jpg",
-        "on_screen_text": "The most powerful iPhone lineup ever",
+        "image_id": "image:apple/page_1/002.jpg",
+        "on_screen_text": "Introducing the iPhone lineup",
         "voiceover": "Meet the most powerful iPhone lineup ever.",
         "claims": [
           {
-            "text": "Apple's iPhone lineup is the most powerful iPhone lineup ever.",
+            "text": "The iPhone lineup is the most powerful iPhone lineup ever.",
             "source": "none"
           }
         ]
       },
       {
         "seconds": 5,
-        "image_id": "image:apple/page_1/002.jpg",
-        "on_screen_text": "Designed around the way you live",
-        "voiceover": "Power, design, and everyday ease, all in one iPhone lineup.",
+        "image_id": "image:apple/page_1/006.jpg",
+        "on_screen_text": "Explore the full iPhone lineup",
+        "voiceover": "Explore the lineup and find the iPhone that fits your day.",
         "claims": []
       },
       {
         "seconds": 5,
         "image_id": null,
-        "on_screen_text": "Learn more or shop iPhone today",
-        "voiceover": "Explore the lineup today, and find the iPhone that's right for you.",
+        "on_screen_text": "Learn more or Shop iPhone",
+        "voiceover": "Learn more or shop iPhone at Apple today.",
         "claims": []
       }
     ],
-    "cta": "Learn more or shop iPhone."
+    "cta": "Learn more or shop iPhone today."
   }
 }

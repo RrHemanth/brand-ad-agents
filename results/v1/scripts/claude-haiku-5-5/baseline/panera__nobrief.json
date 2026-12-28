@@ -1,0 +1,48 @@
+{
+  "id": "panera",
+  "system": "baseline",
+  "mode": "nobrief",
+  "query": "A hero banner titled \"FROM ZZZ TO mmm\" promoting the Wake-Up BLT Asiago Everything Bagel Stack, with a \"Start an Order\" button.",
+  "passages": [],
+  "errors": [],
+  "input_tokens": 8469,
+  "output_tokens": 2617,
+  "attempts": 3,
+  "script": {
+    "focus": "Wake-Up BLT Asiago Everything Bagel Stack, promoted in the homepage hero banner \"FROM ZZZ TO mmm,\" with a \"Start an Order\" button",
+    "scenes": [
+      {
+        "seconds": 4,
+        "image_id": null,
+        "on_screen_text": "FROM ZZZ TO mmm",
+        "voiceover": "Still feeling sleepy? Panera's here to help.",
+        "claims": []
+      },
+      {
+        "seconds": 6,
+        "image_id": "image:panera/home/001.jpg",
+        "on_screen_text": "Wake-Up BLT Asiago Everything Bagel Stack",
+        "voiceover": "Meet the Wake-Up BLT Asiago Everything Bagel Stack, a tasty way to wake up your morning.",
+        "claims": [
+          {
+            "text": "The Wake-Up BLT Asiago Everything Bagel Stack is a Panera menu item promoted on the homepage.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 5,
+        "image_id": null,
+        "on_screen_text": "Start an Order",
+        "voiceover": "Tap Start an Order and go from zzz to mmm.",
+        "claims": [
+          {
+            "text": "The homepage includes a \"Start an Order\" button.",
+            "source": "none"
+          }
+        ]
+      }
+    ],
+    "cta": "Start an Order today at Panera"
+  }
+}

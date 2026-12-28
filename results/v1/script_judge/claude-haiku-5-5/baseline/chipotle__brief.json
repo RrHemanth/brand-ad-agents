@@ -1,0 +1,46 @@
+{
+  "id": "chipotle",
+  "system": "baseline",
+  "mode": "brief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 5569,
+  "output_tokens": 443,
+  "claims": [
+    {
+      "claim": "Chipotle has a rewards program called Chipotle Rewards that people can join/sign up for.",
+      "verdict": "supported",
+      "evidence": "Join Chipotle Rewards and get a Free Chips & Guac at sign up*",
+      "quote_found": true
+    },
+    {
+      "claim": "Members can earn free food through Chipotle Rewards.",
+      "verdict": "supported",
+      "evidence": "Turn your points into free Chipotle. Pick your reward, redeem in the app, and enjoy.",
+      "quote_found": true
+    },
+    {
+      "claim": "Free food is earned on orders you already place (points earned on purchases).",
+      "verdict": "supported",
+      "evidence": "Every dollar spent on your real food faves gets you 10 points closer to your next reward.",
+      "quote_found": true
+    },
+    {
+      "claim": "You can start earning right away upon signing up (today).",
+      "verdict": "supported",
+      "evidence": "you’ll earn reward points on every order—10 points per $1 spent.",
+      "quote_found": true
+    },
+    {
+      "claim": "A next meal could be free (free entrée redeemable with points).",
+      "verdict": "supported",
+      "evidence": "1625 POINTS\nENTRÉE",
+      "quote_found": true
+    },
+    {
+      "claim": "Sign up is available (via app or website).",
+      "verdict": "supported",
+      "evidence": "simply sign up for the Chipotle rewards program through the app or website",
+      "quote_found": true
+    }
+  ]
+}

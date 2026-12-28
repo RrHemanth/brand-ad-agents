@@ -3,11 +3,11 @@
   "system": "baseline",
   "mode": "nobrief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 7133,
-  "output_tokens": 303,
+  "input_tokens": 7132,
+  "output_tokens": 410,
   "claims": [
     {
-      "claim": "LEGO has a sale on now",
+      "claim": "LEGO has a sale that is now on",
       "verdict": "supported",
       "evidence": "Our sale is now on!",
       "quote_found": true
@@ -19,21 +19,33 @@
       "quote_found": true
     },
     {
-      "claim": "LEGO sets are available for every age and every interest",
-      "verdict": "supported",
-      "evidence": "Explore creative LEGO® sets on sale that make great gifts for every age and interest.",
-      "quote_found": true
-    },
-    {
       "claim": "LEGO sets make great gifts",
       "verdict": "supported",
       "evidence": "sets on sale that make great gifts for every age and interest",
       "quote_found": true
     },
     {
-      "claim": "You can shop the sale today (online)",
+      "claim": "LEGO sets are available for every age",
       "verdict": "supported",
-      "evidence": "Shop now",
+      "evidence": "make great gifts for every age and interest",
+      "quote_found": true
+    },
+    {
+      "claim": "LEGO sets are available for every interest",
+      "verdict": "supported",
+      "evidence": "make great gifts for every age and interest",
+      "quote_found": true
+    },
+    {
+      "claim": "LEGO sets spark imagination",
+      "verdict": "supported",
+      "evidence": "toys that will provide hours of fun and imaginative play",
+      "quote_found": true
+    },
+    {
+      "claim": "You can shop the LEGO sale today/online",
+      "verdict": "supported",
+      "evidence": "Explore LEGO sets on sale and special offers on sets that make great gifts for every age and interest.",
       "quote_found": true
     }
   ]

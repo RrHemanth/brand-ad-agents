@@ -5,17 +5,17 @@
   "query": "promote the Dyson.com buying benefits, including flexible financing, free shipping and returns",
   "passages": [],
   "errors": [],
-  "input_tokens": 6512,
-  "output_tokens": 2162,
+  "input_tokens": 6708,
+  "output_tokens": 2089,
   "attempts": 2,
   "script": {
-    "focus": "Dyson.com buying benefits: flexible financing, free shipping and returns",
+    "focus": "Buying Dyson direct on Dyson.com: flexible financing, free shipping and free returns",
     "scenes": [
       {
         "seconds": 4,
         "image_id": "image:dyson/home/010.webp",
-        "on_screen_text": "Engineered precision. Bought direct.",
-        "voiceover": "Engineered for precision. Bought direct on Dyson.com.",
+        "on_screen_text": "Engineered products. Bought direct.",
+        "voiceover": "Dyson engineering, now available direct on Dyson.com.",
         "claims": [
           {
             "text": "Dyson products are sold direct to consumers on Dyson.com.",
@@ -25,21 +25,21 @@
       },
       {
         "seconds": 4,
-        "image_id": "image:dyson/home/026.webp",
-        "on_screen_text": "Flexible financing available",
-        "voiceover": "Flexible financing makes premium technology easier to own.",
+        "image_id": "image:dyson/home/019.webp",
+        "on_screen_text": "Flexible financing available at checkout",
+        "voiceover": "Choose flexible financing that fits your budget.",
         "claims": [
           {
-            "text": "Flexible financing is available when buying on Dyson.com.",
+            "text": "Flexible financing options are available on Dyson.com.",
             "source": "none"
           }
         ]
       },
       {
         "seconds": 4,
-        "image_id": "image:dyson/home/023.jpg",
-        "on_screen_text": "Free shipping and free returns",
-        "voiceover": "Enjoy free shipping and free returns on Dyson.com.",
+        "image_id": "image:dyson/home/026.webp",
+        "on_screen_text": "Free shipping. Free returns.",
+        "voiceover": "Enjoy free shipping and free returns.",
         "claims": [
           {
             "text": "Shipping is free on Dyson.com orders.",
@@ -54,7 +54,7 @@
       {
         "seconds": 3,
         "image_id": null,
-        "on_screen_text": "Dyson.com",
+        "on_screen_text": "Dyson.com. Premium technology, delivered.",
         "voiceover": "Shop Dyson.com today.",
         "claims": []
       }

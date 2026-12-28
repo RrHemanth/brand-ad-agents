@@ -3,50 +3,38 @@
   "system": "grounded",
   "mode": "brief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 5834,
-  "output_tokens": 495,
+  "input_tokens": 5821,
+  "output_tokens": 344,
   "claims": [
     {
-      "claim": "Crocs offers an Unfurgettable collection",
-      "verdict": "supported",
-      "evidence": "Unfurgettable - Crocs (https://www.crocs.com/c/crocs-collections/unfurgettable)",
-      "quote_found": false
-    },
-    {
-      "claim": "The Unfurgettable collection includes cozy lined styles",
+      "claim": "Crocs has an Unfurgettable Collection of cozy lined winter styles",
       "verdict": "supported",
       "evidence": "Make It Cozy",
       "quote_found": true
     },
     {
-      "claim": "Unfurgettable Cozy Clog is priced at $39.99",
+      "claim": "The Unfurgettable Cozy Clog is priced at $39.99",
       "verdict": "supported",
-      "evidence": "Unfurgettable Cozy Clog\n$39.99\nto $59.99",
+      "evidence": "Unfurgettable Cozy Clog\n$39.99",
       "quote_found": true
     },
     {
-      "claim": "The Unfurgettable Cozy Clog is fuzzy-lined",
-      "verdict": "unsupported",
-      "evidence": "",
-      "quote_found": false
-    },
-    {
-      "claim": "Unfurgettable Quilted Clog is priced at $69.99",
+      "claim": "The Unfurgettable Quilted Clog is priced at $69.99",
       "verdict": "supported",
       "evidence": "Unfurgettable Quilted Clog\n$69.99",
       "quote_found": true
     },
     {
-      "claim": "There is a $30 off $100 offer on Winter Favorites",
+      "claim": "Winter Favorites offer: spend $100, save $30",
       "verdict": "supported",
       "evidence": "Shop Winter Favorites: Get $30 Off $100.",
       "quote_found": true
     },
     {
-      "claim": "The Unfurgettable Cozy Clog is available at $39.99 (the price is a starting price; some options cost up to $59.99)",
-      "verdict": "supported",
-      "evidence": "$39.99\nto $59.99",
-      "quote_found": true
+      "claim": "The Unfurgettable styles are lined (cozy lined)",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
     }
   ]
 }

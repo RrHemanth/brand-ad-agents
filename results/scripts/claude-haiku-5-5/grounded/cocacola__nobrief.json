@@ -37,66 +37,54 @@
       "More from Coca‑Cola"
     ]
   ],
-  "errors": [
-    "scene 1: image_id cocacola/home/001 is not in the usable image list",
-    "scene 2: image_id cocacola/home/006 is not in the usable image list",
-    "scene 3: image_id cocacola/home/005 is not in the usable image list"
-  ],
-  "input_tokens": 12171,
-  "output_tokens": 3551,
+  "errors": [],
+  "input_tokens": 11860,
+  "output_tokens": 3199,
   "attempts": 3,
   "script": {
-    "focus": "The Coca-Cola Holiday Caravan: North American holiday tour, with a Learn More button on the homepage",
+    "focus": "The Coca-Cola Holiday Caravan, a festive North American holiday tour with a Learn More button",
     "scenes": [
       {
-        "seconds": 4,
-        "image_id": "cocacola/home/001",
-        "on_screen_text": "The Coca-Cola Holiday Caravan",
-        "voiceover": "Ho ho, here comes the Coca-Cola Holiday Caravan!",
+        "seconds": 5,
+        "image_id": "image:cocacola/home/001.png",
+        "on_screen_text": "Coca-Cola Holiday Caravan",
+        "voiceover": "Hit the road with the Coca-Cola Holiday Caravan.",
         "claims": [
           {
-            "text": "The Coca-Cola Holiday Caravan has traveled across North America.",
+            "text": "The Coca-Cola Holiday Caravan travels across North America.",
             "source": "passage:cocacola/home/1"
           }
         ]
       },
       {
         "seconds": 5,
-        "image_id": "cocacola/home/006",
-        "on_screen_text": "North America tour, decades of festive joy",
-        "voiceover": "For decades, it has traveled across North America, spreading festive joy to every community.",
+        "image_id": "image:cocacola/home/006.png",
+        "on_screen_text": "Festive joy across North America",
+        "voiceover": "For decades, it's brought festive joy across North America.",
         "claims": [
           {
-            "text": "For decades, the Caravan has traveled across North America, bringing festive joy and the spirit of the season to communities.",
+            "text": "For decades, the Caravan has traveled across North America.",
+            "source": "passage:cocacola/home/1"
+          },
+          {
+            "text": "The Caravan brings festive joy and the spirit of the season to communities.",
             "source": "passage:cocacola/home/1"
           }
         ]
       },
       {
-        "seconds": 4,
-        "image_id": "cocacola/home/005",
-        "on_screen_text": "Holiday traditions come to life",
-        "voiceover": "Lifelong fan or first-timer, the Caravan is where holiday traditions come to life.",
-        "claims": [
-          {
-            "text": "The Caravan is where holiday traditions come to life, for lifelong fans and first-time visitors alike.",
-            "source": "passage:cocacola/home/1"
-          }
-        ]
-      },
-      {
-        "seconds": 2,
+        "seconds": 5,
         "image_id": null,
-        "on_screen_text": "Learn More: Coca-Cola Holiday Caravan",
-        "voiceover": "Come along!",
+        "on_screen_text": "Catch the season's magic",
+        "voiceover": "Catch the season's magic. Tap Learn More today.",
         "claims": [
           {
-            "text": "The homepage section includes a Learn More button.",
+            "text": "A Learn More button is available for the Caravan.",
             "source": "passage:cocacola/home/1"
           }
         ]
       }
     ],
-    "cta": "Tap Learn More to join in"
+    "cta": "Tap Learn More today."
   }
 }

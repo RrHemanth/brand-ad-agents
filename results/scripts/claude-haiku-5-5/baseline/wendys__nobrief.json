@@ -5,55 +5,43 @@
   "query": "A $7.99 Dave’s Single combo deal (Dave’s Single, a small Fry and a small Soft Drink), shown in a video and a headline promoting the value bundle.",
   "passages": [],
   "errors": [],
-  "input_tokens": 5504,
-  "output_tokens": 2701,
+  "input_tokens": 5365,
+  "output_tokens": 2463,
   "attempts": 2,
   "script": {
-    "focus": "Dave's Single combo deal at $7.99 (Dave's Single, small fries, small soft drink), promoted as a value bundle on the homepage",
+    "focus": "Dave's Single combo deal: a Dave's Single, a small fry, and a small soft drink for 7.99 dollars",
     "scenes": [
       {
         "seconds": 4,
-        "image_id": "image:wendys/home/023.webp",
-        "on_screen_text": "Dave's Single Combo",
-        "voiceover": "Hungry? Here's a combo that's a little too good.",
+        "image_id": "image:wendys/home/030.webp",
+        "on_screen_text": "Hungry on a budget?",
+        "voiceover": "Hungry and on a budget? Wendy's has you covered.",
         "claims": []
       },
       {
-        "seconds": 4,
-        "image_id": "image:wendys/home/030.webp",
-        "on_screen_text": "$7.99 Dave's Single Combo",
-        "voiceover": "Dave's Single, a small fry, and a small drink. All for $7.99.",
+        "seconds": 6,
+        "image_id": "image:wendys/home/023.webp",
+        "on_screen_text": "Dave's Single Combo: 7.99 dollars",
+        "voiceover": "Grab a Dave's Single, a small fry, and a small soft drink for 7.99 dollars.",
         "claims": [
           {
             "text": "The Dave's Single combo includes a Dave's Single, a small fry, and a small soft drink.",
             "source": "none"
           },
           {
-            "text": "The Dave's Single combo costs $7.99.",
+            "text": "The Dave's Single combo costs 7.99 dollars.",
             "source": "none"
           }
         ]
       },
       {
-        "seconds": 4,
+        "seconds": 5,
         "image_id": null,
-        "on_screen_text": "Value that tastes legit",
-        "voiceover": "Cheap enough to be suspicious. Tasty enough to be legit.",
+        "on_screen_text": "Bold flavor. Bold value. Wendy's.",
+        "voiceover": "Bold flavor, bold value.",
         "claims": []
-      },
-      {
-        "seconds": 3,
-        "image_id": "image:wendys/home/023.webp",
-        "on_screen_text": "Get it at Wendy's",
-        "voiceover": "Grab the $7.99 combo at Wendy's.",
-        "claims": [
-          {
-            "text": "The Dave's Single combo costs $7.99.",
-            "source": "none"
-          }
-        ]
       }
     ],
-    "cta": "Get the $7.99 combo today"
+    "cta": "Get the combo at Wendy's today."
   }
 }

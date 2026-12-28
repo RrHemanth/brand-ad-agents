@@ -3,49 +3,37 @@
   "system": "grounded",
   "mode": "brief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 5591,
-  "output_tokens": 453,
+  "input_tokens": 5580,
+  "output_tokens": 364,
   "claims": [
     {
-      "claim": "Chipotle Rewards is a program you can join on the app or website",
+      "claim": "Chipotle Rewards is a rewards program where free food adds up",
+      "verdict": "supported",
+      "evidence": "WHERE FREE CHIPOTLE KEEPS ADDING UP",
+      "quote_found": true
+    },
+    {
+      "claim": "You can sign up for Chipotle Rewards in the app",
       "verdict": "supported",
       "evidence": "simply sign up for the Chipotle rewards program through the app or website",
       "quote_found": true
     },
     {
-      "claim": "Every $1 spent earns 10 points",
+      "claim": "You earn 10 points per dollar spent",
       "verdict": "supported",
       "evidence": "10 points per $1 spent",
       "quote_found": true
     },
     {
-      "claim": "Points can be redeemed for free entrées",
+      "claim": "Points can be redeemed for a free entrée",
       "verdict": "supported",
       "evidence": "You can then redeem those points for free food like a Chipotle free entrée or even a Chipotle free burrito.",
       "quote_found": true
     },
     {
-      "claim": "Points can be redeemed for free burritos",
+      "claim": "Points can be redeemed for a free burrito",
       "verdict": "supported",
       "evidence": "You can then redeem those points for free food like a Chipotle free entrée or even a Chipotle free burrito.",
-      "quote_found": true
-    },
-    {
-      "claim": "Free chips & guac at sign-up",
-      "verdict": "supported",
-      "evidence": "Join Chipotle Rewards and get a Free Chips & Guac at sign up*",
-      "quote_found": true
-    },
-    {
-      "claim": "A $5 minimum purchase is required at sign-up to get the free chips & guac",
-      "verdict": "supported",
-      "evidence": "*5 min purchase required.",
-      "quote_found": true
-    },
-    {
-      "claim": "You can start earning free food today by joining",
-      "verdict": "supported",
-      "evidence": "JOIN NOW",
       "quote_found": true
     }
   ]

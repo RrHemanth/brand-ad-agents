@@ -1,0 +1,102 @@
+{
+  "id": "krispykreme",
+  "system": "grounded",
+  "mode": "nobrief",
+  "query": "A carousel titled \"Explore our Holiday Doughnuts\" showcasing four doughnuts: Original Glazed, Caramel Toffee Cheesecake, Sugar Cookie and Hot Cocoa.",
+  "passages": [
+    [
+      "passage:krispykreme/home/1",
+      "Explore our Holiday Doughnuts ORIGINAL GLAZED DOUGHNUT CARAMEL TOFFEE CHEESECAKE DOUGHNUT SUGAR COOKIE DOUGHNUT HOT COCOA DOUGHNUT SUGAR COOKIE LATTE ICED SUGAR COOKIE LATTE FROZEN SUGAR COOKIE LATTE NOW THRU 12/31!"
+    ],
+    [
+      "passage:krispykreme/home/4",
+      "TRY OUR NEW HOLIDAY DOUGHNUTS! Three all-new holiday doughnuts inspired by favorite seasonal treats, Sugar Cookie, Caramel Toffee Cheesecake, and Hot Cocoa. Share a dozen and make every celebration a little merrier! Available November 3, 2026 through January 4, 2027 at participating shops. THIS HOLIDAY SEASON!"
+    ],
+    [
+      "passage:krispykreme/page_2/1",
+      "Caramel Toffee Cheesecake Doughnut Celebrate the season with our Caramel Toffee Cheesecake Doughnut, a festive favorite filled with Cheesecake Kreme™, dipped in caramel icing, and topped with toffee graham flavored crunch. Finished with a caramel drizzle, it’s a cozy bite of holiday sweetness. ORDER NOW NUTRITIONAL & ALLERGEN INFO"
+    ],
+    [
+      "passage:krispykreme/page_3/1",
+      "Hot Cocoa Doughnut A sweet sip of the season in every bite! Our Hot Cocoa Doughnut features our iconic Original Glazed® doughnut dipped in chocolate icing, finished with Ghirardelli® hot cocoa frosting, marshmallow bites, and a sprinkle of GHIRARDELLI® hot cocoa. ORDER NOW NUTRITIONAL & ALLERGEN INFO"
+    ],
+    [
+      "passage:krispykreme/home/5",
+      "TRY THE NEW SUGAR COOKIE LATTE Sip the season with our new Sugar Cookie Latte, a holiday latte inspired by fresh-from-the-oven cookies. Sweet sugar cookie flavor and creamy milk are topped with whipped cream, a festive cookie and holiday sanding sugar. Enjoy it hot, iced or frozen with your favorite holiday doughnut. NOW THRU MAY 2, 2027!"
+    ],
+    [
+      "passage:krispykreme/page_4/9",
+      "Enjoy a 3 Count or Specialty Coffee Get a 3 count of Original Glazed® doughnuts or Classic Assorted doughnuts, or hot or iced specialty latte."
+    ],
+    [
+      "passage:krispykreme/page_4/10",
+      "Enjoy a 6 Count of Doughnuts to Share Enjoy 6 Original Glazed® doughnuts or Classic Assorted doughnuts."
+    ],
+    [
+      "passage:krispykreme/page_4/8",
+      "Treat Yourself to a Doughnut, Dots or Coffee Enjoy an Original Glazed® doughnut, classic doughnut of your choice, hot or iced brewed coffee, hot chocolate, or a 10 count Original Glazed® doughnut dots."
+    ]
+  ],
+  "errors": [],
+  "input_tokens": 9135,
+  "output_tokens": 4391,
+  "attempts": 2,
+  "script": {
+    "focus": "Krispy Kreme homepage carousel \"Explore our Holiday Doughnuts\": Original Glazed, Caramel Toffee Cheesecake, Sugar Cookie and Hot Cocoa, plus the new Sugar Cookie Latte",
+    "scenes": [
+      {
+        "seconds": 4,
+        "image_id": "image:krispykreme/home/009.jpg",
+        "on_screen_text": "Explore our Holiday Doughnuts",
+        "voiceover": "Explore our Holiday Doughnuts.",
+        "claims": [
+          {
+            "text": "The homepage carousel is titled \"Explore our Holiday Doughnuts.\"",
+            "source": "passage:krispykreme/home/1"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:krispykreme/home/010.jpg",
+        "on_screen_text": "Four festive doughnuts to choose from",
+        "voiceover": "Original Glazed, Caramel Toffee Cheesecake, Sugar Cookie, and Hot Cocoa. Pick your favorite!",
+        "claims": [
+          {
+            "text": "The holiday doughnut carousel features Original Glazed Doughnut, Caramel Toffee Cheesecake Doughnut, Sugar Cookie Doughnut and Hot Cocoa Doughnut.",
+            "source": "passage:krispykreme/home/1"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:krispykreme/home/011.jpg",
+        "on_screen_text": "New Sugar Cookie Latte: hot, iced or frozen",
+        "voiceover": "Sip the new Sugar Cookie Latte, hot, iced or frozen.",
+        "claims": [
+          {
+            "text": "The Sugar Cookie Latte is a new holiday latte.",
+            "source": "passage:krispykreme/home/5"
+          },
+          {
+            "text": "The Sugar Cookie Latte can be enjoyed hot, iced or frozen.",
+            "source": "passage:krispykreme/home/5"
+          }
+        ]
+      },
+      {
+        "seconds": 3,
+        "image_id": null,
+        "on_screen_text": "Nov 3, 2026 to Jan 4, 2027",
+        "voiceover": "Available at participating shops this holiday season.",
+        "claims": [
+          {
+            "text": "The holiday doughnuts are available November 3, 2026 through January 4, 2027 at participating shops.",
+            "source": "passage:krispykreme/home/4"
+          }
+        ]
+      }
+    ],
+    "cta": "Explore our Holiday Doughnuts today"
+  }
+}

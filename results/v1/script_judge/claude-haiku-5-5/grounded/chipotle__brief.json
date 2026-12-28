@@ -1,0 +1,52 @@
+{
+  "id": "chipotle",
+  "system": "grounded",
+  "mode": "brief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 5591,
+  "output_tokens": 453,
+  "claims": [
+    {
+      "claim": "Chipotle Rewards is a program you can join on the app or website",
+      "verdict": "supported",
+      "evidence": "simply sign up for the Chipotle rewards program through the app or website",
+      "quote_found": true
+    },
+    {
+      "claim": "Every $1 spent earns 10 points",
+      "verdict": "supported",
+      "evidence": "10 points per $1 spent",
+      "quote_found": true
+    },
+    {
+      "claim": "Points can be redeemed for free entrées",
+      "verdict": "supported",
+      "evidence": "You can then redeem those points for free food like a Chipotle free entrée or even a Chipotle free burrito.",
+      "quote_found": true
+    },
+    {
+      "claim": "Points can be redeemed for free burritos",
+      "verdict": "supported",
+      "evidence": "You can then redeem those points for free food like a Chipotle free entrée or even a Chipotle free burrito.",
+      "quote_found": true
+    },
+    {
+      "claim": "Free chips & guac at sign-up",
+      "verdict": "supported",
+      "evidence": "Join Chipotle Rewards and get a Free Chips & Guac at sign up*",
+      "quote_found": true
+    },
+    {
+      "claim": "A $5 minimum purchase is required at sign-up to get the free chips & guac",
+      "verdict": "supported",
+      "evidence": "*5 min purchase required.",
+      "quote_found": true
+    },
+    {
+      "claim": "You can start earning free food today by joining",
+      "verdict": "supported",
+      "evidence": "JOIN NOW",
+      "quote_found": true
+    }
+  ]
+}

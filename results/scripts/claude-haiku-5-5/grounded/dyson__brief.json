@@ -38,72 +38,68 @@
     ]
   ],
   "errors": [],
-  "input_tokens": 8268,
-  "output_tokens": 2943,
+  "input_tokens": 9161,
+  "output_tokens": 3548,
   "attempts": 2,
   "script": {
-    "focus": "Buying Dyson direct on Dyson.com: flexible financing, free shipping, and returns benefits",
+    "focus": "Buying benefits on Dyson.com: flexible financing, free shipping and extended holiday returns",
     "scenes": [
       {
-        "seconds": 3,
+        "seconds": 4,
         "image_id": "image:dyson/home/010.webp",
-        "on_screen_text": "Shop Dyson.com direct",
-        "voiceover": "Dyson engineering, now easier to buy.",
+        "on_screen_text": "Buy direct from Dyson.com",
+        "voiceover": "Shop direct on Dyson.com for vacuums and purifiers.",
         "claims": [
           {
-            "text": "Shoppers should buy direct from Dyson.com",
-            "source": "passage:dyson/home/13"
+            "text": "Products are bought from Dyson.com",
+            "source": "passage:dyson/home/4"
+          },
+          {
+            "text": "Dyson V9 Motorbar vacuum is available",
+            "source": "passage:dyson/home/3"
+          },
+          {
+            "text": "Dyson Purifier Big+Quiet air purifier is available",
+            "source": "passage:dyson/home/4"
           }
         ]
       },
       {
         "seconds": 4,
-        "image_id": "image:dyson/home/022.jpg",
-        "on_screen_text": "Buy Now, Pay Later from 0% APR",
-        "voiceover": "Buy now, pay later, with financing from 0% APR.",
+        "image_id": "image:dyson/home/024.jpg",
+        "on_screen_text": "Buy now, pay later",
+        "voiceover": "Pay later with financing from 0 percent APR.",
         "claims": [
           {
-            "text": "Buy Now, Pay Later financing from 0% APR is offered on Dyson.com",
+            "text": "Buy Now, Pay Later financing from 0 percent APR",
             "source": "passage:dyson/home/4"
           }
         ]
       },
       {
-        "seconds": 3,
-        "image_id": "image:dyson/home/016.webp",
-        "on_screen_text": "Free shipping on all Dyson.com orders",
-        "voiceover": "Free shipping on all Dyson.com orders.",
+        "seconds": 4,
+        "image_id": "image:dyson/home/019.webp",
+        "on_screen_text": "Free shipping on all orders",
+        "voiceover": "Free shipping on all Dyson.com orders, plus extended holiday returns.",
         "claims": [
           {
-            "text": "Free shipping applies to all Dyson.com orders",
-            "source": "passage:dyson/home/4"
-          }
-        ]
-      },
-      {
-        "seconds": 3,
-        "image_id": "image:dyson/home/026.webp",
-        "on_screen_text": "Extended holiday returns and money-back guarantee",
-        "voiceover": "Extended holiday returns and a money-back guarantee.",
-        "claims": [
-          {
-            "text": "Dyson.com offers extended holiday returns",
+            "text": "Free shipping on all Dyson.com orders",
             "source": "passage:dyson/home/4"
           },
           {
-            "text": "Dyson.com offers a money-back guarantee",
+            "text": "Extended holiday returns are offered",
             "source": "passage:dyson/home/4"
           }
         ]
       },
       {
-        "seconds": 2,
+        "seconds": 3,
         "image_id": null,
-        "on_screen_text": "Dyson.com: direct, protected, delivered",
-        "voiceover": "Shop direct at Dyson.com today.",
+        "on_screen_text": "Shop Dyson.com today",
+        "voiceover": "Shop Dyson.com today.",
         "claims": []
       }
     ],
-    "cta": "Shop Dyson.com today"
+    "cta": "Shop now at Dyson.com"
   }
 }

@@ -5,51 +5,51 @@
   "query": "Winter Running Picks: a hero banner promoting running gear for cold weather (\"Everything you need for every mile\") with a Shop button.",
   "passages": [],
   "errors": [],
-  "input_tokens": 7763,
-  "output_tokens": 2874,
+  "input_tokens": 7575,
+  "output_tokens": 2415,
   "attempts": 2,
   "script": {
-    "focus": "Winter Running Picks: running gear for cold weather, promoted in the Nike homepage hero banner",
+    "focus": "Nike Winter Running Picks: running gear for cold weather, with a Shop button on the homepage hero banner",
     "scenes": [
       {
         "seconds": 3,
-        "image_id": null,
-        "on_screen_text": "Cold air. Open road. No excuses.",
-        "voiceover": "Cold air. Open road. No excuses.",
-        "claims": []
-      },
-      {
-        "seconds": 4,
         "image_id": "image:nike/page_2/028.jpg",
-        "on_screen_text": "Winter Running Picks",
-        "voiceover": "Winter Running Picks are here for cold miles.",
-        "claims": [
-          {
-            "text": "Nike has a Winter Running Picks collection of running gear for cold weather.",
-            "source": "none"
-          }
-        ]
-      },
-      {
-        "seconds": 4,
-        "image_id": "image:nike/page_3/070.jpg",
-        "on_screen_text": "Running gear built for winter training",
-        "voiceover": "Everything you need for every mile.",
-        "claims": [
-          {
-            "text": "Running gear for cold weather is available in the Winter Running Picks collection.",
-            "source": "none"
-          }
-        ]
+        "on_screen_text": "Cold weather? Keep running.",
+        "voiceover": "Cold weather? Your miles don't stop.",
+        "claims": []
       },
       {
         "seconds": 4,
         "image_id": "image:nike/page_2/108.jpg",
-        "on_screen_text": "Shop Winter Running Picks",
-        "voiceover": "Shop now and get moving.",
+        "on_screen_text": "Winter Running Picks",
+        "voiceover": "Nike Winter Running Picks are here.",
+        "claims": [
+          {
+            "text": "Nike Winter Running Picks are featured on the Nike homepage.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:nike/page_3/079.jpg",
+        "on_screen_text": "Running gear for cold weather",
+        "voiceover": "Everything you need for every mile.",
+        "claims": [
+          {
+            "text": "Nike offers running gear for cold weather.",
+            "source": "none"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:nike/page_2/119.jpg",
+        "on_screen_text": "Shop Winter Running Picks today",
+        "voiceover": "Shop now and push through the cold.",
         "claims": []
       }
     ],
-    "cta": "Shop Winter Running Picks at Nike"
+    "cta": "Shop Winter Running Picks today"
   }
 }

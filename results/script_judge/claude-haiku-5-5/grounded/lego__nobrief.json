@@ -3,31 +3,43 @@
   "system": "grounded",
   "mode": "nobrief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 7153,
-  "output_tokens": 290,
+  "input_tokens": 7134,
+  "output_tokens": 361,
   "claims": [
     {
-      "claim": "LEGO sale is now on",
+      "claim": "LEGO has a sale that is on now",
       "verdict": "supported",
       "evidence": "Our sale is now on!",
       "quote_found": true
     },
     {
-      "claim": "Creative LEGO sets that make great gifts for every age and interest",
+      "claim": "The sale includes creative LEGO sets",
       "verdict": "supported",
       "evidence": "Explore creative LEGO® sets on sale that make great gifts for every age and interest.",
       "quote_found": true
     },
     {
-      "claim": "Curated sets for adults who love cars, flowers, gaming, and more",
+      "claim": "LEGO sets on sale make great gifts",
       "verdict": "supported",
-      "evidence": "You’ll also find curated LEGO sets for adults perfectly matching their interests, such as cars, flowers, gaming, and much more!",
+      "evidence": "creative LEGO® sets on sale that make great gifts for every age and interest",
       "quote_found": true
     },
     {
-      "claim": "Double loyalty points are available on sale now",
+      "claim": "Gifts are available for every age and interest",
       "verdict": "supported",
-      "evidence": "Double loyalty points",
+      "evidence": "great gifts for every age and interest",
+      "quote_found": true
+    },
+    {
+      "claim": "There are perfect gifts for toddlers, kids, teens, and adults",
+      "verdict": "supported",
+      "evidence": "Find the perfect gift for toddlers, kids, teens, and adults",
+      "quote_found": true
+    },
+    {
+      "claim": "You can shop the sale now online",
+      "verdict": "supported",
+      "evidence": "Shop now",
       "quote_found": true
     }
   ]

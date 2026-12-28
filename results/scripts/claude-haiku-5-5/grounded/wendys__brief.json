@@ -38,36 +38,36 @@
     ]
   ],
   "errors": [],
-  "input_tokens": 8434,
-  "output_tokens": 3721,
+  "input_tokens": 9289,
+  "output_tokens": 4348,
   "attempts": 2,
   "script": {
-    "focus": "Holiday Frosty treats (NEW Peppermint Frosty lineup) and the 2027 $3 Frosty Key Tag",
+    "focus": "Holiday Frosty treats and the 2027 Frosty Key Tag",
     "scenes": [
       {
-        "seconds": 5,
-        "image_id": null,
-        "on_screen_text": "NEW Peppermint Frosty lineup is here",
-        "voiceover": "Santa can keep the cookies. Try the NEW Peppermint Frosty Swirl.",
+        "seconds": 4,
+        "image_id": "image:wendys/page_1/002.webp",
+        "on_screen_text": "NEW Peppermint Frosty lineup",
+        "voiceover": "Santa can keep the cookies. Peppermint Frosty's here.",
         "claims": [
           {
-            "text": "NEW Peppermint Frosty Swirl and Peppermint Brownie Frosty Fusion are available.",
+            "text": "NEW Peppermint Frosty lineup, including Peppermint Frosty Swirl and Peppermint Brownie Frosty Fusion.",
             "source": "passage:wendys/page_1/1"
           }
         ]
       },
       {
-        "seconds": 5,
-        "image_id": "image:wendys/page_1/002.webp",
-        "on_screen_text": "$3 Key Tag = daily FREE Jr. Frosty",
-        "voiceover": "Grab a $3 Frosty Key Tag for a daily FREE Classic Jr. Frosty.",
+        "seconds": 6,
+        "image_id": null,
+        "on_screen_text": "$3 Key Tag, daily free Classic Jr. Frosty",
+        "voiceover": "Grab a three dollar Key Tag, get a free Classic Jr. Frosty daily.",
         "claims": [
           {
-            "text": "A $3 Frosty Key Tag earns a daily FREE Classic Jr. Frosty with purchase.",
+            "text": "A $3 Frosty Key Tag is available.",
             "source": "passage:wendys/page_1/2"
           },
           {
-            "text": "The Key Tag offer runs from 11/11/26 through 12/31/27.",
+            "text": "The Key Tag gets a daily free Classic Jr. Frosty with purchase.",
             "source": "passage:wendys/page_1/2"
           }
         ]
@@ -75,16 +75,16 @@
       {
         "seconds": 5,
         "image_id": null,
-        "on_screen_text": "90% of every Key Tag helps families",
-        "voiceover": "90% of every Key Tag supports the Dave Thomas Foundation for Adoption.",
+        "on_screen_text": "Ninety percent benefits Dave Thomas Foundation",
+        "voiceover": "Ninety percent helps the Dave Thomas Foundation for Adoption.",
         "claims": [
           {
-            "text": "90% of every Frosty Key Tag sold benefits the Dave Thomas Foundation for Adoption.",
+            "text": "90 percent of every Frosty Key Tag sold benefits the Dave Thomas Foundation for Adoption.",
             "source": "passage:wendys/page_1/6"
           }
         ]
       }
     ],
-    "cta": "Grab your Key Tag at Wendy's."
+    "cta": "Get your Key Tag at Wendy's."
   }
 }

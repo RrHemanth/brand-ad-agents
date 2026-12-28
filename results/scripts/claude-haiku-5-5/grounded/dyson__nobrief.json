@@ -38,56 +38,47 @@
     ]
   ],
   "errors": [],
-  "input_tokens": 3221,
-  "output_tokens": 2428,
+  "input_tokens": 3318,
+  "output_tokens": 1505,
   "attempts": 1,
   "script": {
-    "focus": "Dyson hair care homepage hero: save up to $150 across the hair care range, Plum and copper collection with complimentary accessories, Shop now",
+    "focus": "Dyson hair care hero banner: save up to $150 across the hair care range, the Plum and copper collection with complimentary accessories, and a Shop now button",
     "scenes": [
       {
-        "seconds": 3,
+        "seconds": 4,
         "image_id": "image:dyson/home/026.webp",
+        "on_screen_text": "Dyson hair care",
+        "voiceover": "All I want is a Dyson.",
+        "claims": []
+      },
+      {
+        "seconds": 5,
+        "image_id": "image:dyson/home/009.jpg",
+        "on_screen_text": "Save up to $150",
+        "voiceover": "Save up to $150 across the hair care range.",
+        "claims": [
+          {
+            "text": "Save up to $150 across the hair care range",
+            "source": "passage:dyson/home/1"
+          }
+        ]
+      },
+      {
+        "seconds": 4,
+        "image_id": "image:dyson/home/023.jpg",
         "on_screen_text": "Plum and copper collection",
-        "voiceover": "Introducing the Plum and copper collection from Dyson.",
+        "voiceover": "The Plum and copper collection comes with exclusive, complimentary accessories.",
         "claims": [
           {
-            "text": "The Plum and copper collection is featured on Dyson's homepage.",
+            "text": "The Plum and copper collection comes with exclusive, complimentary accessories",
             "source": "passage:dyson/home/1"
           }
         ]
       },
       {
-        "seconds": 4,
-        "image_id": "image:dyson/home/023.jpg",
-        "on_screen_text": "Save up to $150 on hair care",
-        "voiceover": "Save up to $150 across the hair care range, with exclusive, complimentary accessories.",
-        "claims": [
-          {
-            "text": "Save up to $150 across the hair care range.",
-            "source": "passage:dyson/home/1"
-          },
-          {
-            "text": "The Plum and copper collection includes exclusive, complimentary accessories.",
-            "source": "passage:dyson/home/1"
-          }
-        ]
-      },
-      {
-        "seconds": 4,
-        "image_id": "image:dyson/home/023.jpg",
-        "on_screen_text": "Now $499.99, was $649.99",
-        "voiceover": "Airwrap i.d. Straight plus Wavy, now $499.99, was $649.99.",
-        "claims": [
-          {
-            "text": "Dyson Airwrap i.d. multi-styler and dryer Straight+Wavy (Plum/Copper) is priced at $499.99, was $649.99.",
-            "source": "passage:dyson/home/8"
-          }
-        ]
-      },
-      {
-        "seconds": 4,
+        "seconds": 2,
         "image_id": null,
-        "on_screen_text": "Shop the hair care range",
+        "on_screen_text": "Shop now at Dyson.com",
         "voiceover": "Shop now.",
         "claims": []
       }

@@ -5,51 +5,51 @@
   "query": "promote the LEGO loyalty program and its member benefits",
   "passages": [],
   "errors": [],
-  "input_tokens": 7581,
-  "output_tokens": 2362,
-  "attempts": 2,
+  "input_tokens": 12807,
+  "output_tokens": 2773,
+  "attempts": 3,
   "script": {
-    "focus": "LEGO loyalty program and its member benefits",
+    "focus": "LEGO loyalty program and member benefits",
     "scenes": [
       {
-        "seconds": 4,
-        "image_id": "image:lego/page_1/041.webp",
-        "on_screen_text": "Your next build just got rewarding",
-        "voiceover": "Every brick tells a story. Your next build just got more rewarding.",
+        "seconds": 3,
+        "image_id": "image:lego/home/017.webp",
+        "on_screen_text": "Imagination starts every build",
+        "voiceover": "Every great build starts with imagination.",
         "claims": []
       },
       {
         "seconds": 4,
-        "image_id": "image:lego/home/017.webp",
+        "image_id": "image:lego/page_2/045.webp",
         "on_screen_text": "Join the LEGO loyalty program",
-        "voiceover": "Join the LEGO loyalty program and unlock member benefits with every build.",
+        "voiceover": "Now join the LEGO loyalty program.",
         "claims": [
           {
-            "text": "The LEGO loyalty program offers member benefits.",
+            "text": "LEGO has a loyalty program.",
             "source": "none"
           }
         ]
       },
       {
         "seconds": 4,
-        "image_id": "image:lego/page_1/044.webp",
-        "on_screen_text": "Member benefits for every builder",
-        "voiceover": "Member perks for builders of every age.",
+        "image_id": "image:lego/home/018.webp",
+        "on_screen_text": "Member benefits with every build",
+        "voiceover": "Members unlock special benefits with every build they make.",
         "claims": [
           {
-            "text": "Member perks are available to builders of every age.",
+            "text": "Loyalty program members receive member benefits.",
             "source": "none"
           }
         ]
       },
       {
-        "seconds": 3,
+        "seconds": 4,
         "image_id": null,
-        "on_screen_text": "Join the LEGO loyalty program today",
-        "voiceover": "Join today and keep building.",
+        "on_screen_text": "Sign up today and keep building",
+        "voiceover": "Sign up today and keep building.",
         "claims": []
       }
     ],
-    "cta": "Join the LEGO loyalty program today."
+    "cta": "Join the LEGO loyalty program today"
   }
 }

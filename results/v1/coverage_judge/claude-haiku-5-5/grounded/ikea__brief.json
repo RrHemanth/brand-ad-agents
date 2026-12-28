@@ -1,0 +1,20 @@
+{
+  "id": "ikea",
+  "system": "grounded",
+  "input_tokens": 951,
+  "output_tokens": 129,
+  "items": [
+    {
+      "item": "Save $14 on white BILLY bookcase",
+      "covered": true
+    },
+    {
+      "item": "Save $70 on KURA reversible twin bed",
+      "covered": true
+    },
+    {
+      "item": "Save $20 on white LACK wall shelf",
+      "covered": true
+    }
+  ]
+}

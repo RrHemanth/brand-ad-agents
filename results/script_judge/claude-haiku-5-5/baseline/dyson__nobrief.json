@@ -3,32 +3,44 @@
   "system": "baseline",
   "mode": "nobrief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 2881,
-  "output_tokens": 272,
+  "input_tokens": 2906,
+  "output_tokens": 347,
   "claims": [
     {
-      "claim": "Save up to $150 across the Dyson hair care range",
+      "claim": "Dyson offers a hair care range",
       "verdict": "supported",
       "evidence": "Save up to $150 across the hair care range",
       "quote_found": true
     },
     {
-      "claim": "There is a Plum and Copper collection",
+      "claim": "Save up to $150 across the hair care range",
+      "verdict": "supported",
+      "evidence": "Save up to $150 across the hair care range",
+      "quote_found": true
+    },
+    {
+      "claim": "There is a Plum and copper collection",
       "verdict": "supported",
       "evidence": "The Plum and copper collection with exclusive, complimentary accessories.",
       "quote_found": true
     },
     {
-      "claim": "Complimentary accessories are included with the Plum and Copper collection",
+      "claim": "The plum and copper collection comes with complimentary accessories",
       "verdict": "supported",
       "evidence": "The Plum and copper collection with exclusive, complimentary accessories.",
       "quote_found": true
     },
     {
-      "claim": "Products can be shopped/bought at Dyson.com",
+      "claim": "Products can be shopped at Dyson.com",
       "verdict": "supported",
-      "evidence": "Buy from Dyson.com",
+      "evidence": "only shopping direct from Dyson.com",
       "quote_found": true
+    },
+    {
+      "claim": "Dyson hair care is engineered to perform",
+      "verdict": "unsupported",
+      "evidence": "",
+      "quote_found": false
     }
   ]
 }

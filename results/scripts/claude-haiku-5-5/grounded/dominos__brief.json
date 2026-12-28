@@ -38,17 +38,17 @@
     ]
   ],
   "errors": [],
-  "input_tokens": 10032,
-  "output_tokens": 3987,
+  "input_tokens": 10846,
+  "output_tokens": 4102,
   "attempts": 2,
   "script": {
-    "focus": "Domino's weeklong carryout deal ($7.99 each) and The Perfect Combo ($19.99)",
+    "focus": "Weeklong carryout deal and the perfect combo deal from Domino's",
     "scenes": [
       {
-        "seconds": 3,
+        "seconds": 4,
         "image_id": "image:dominos/page_3/002.jpg",
         "on_screen_text": "Weeklong carryout: $7.99 each",
-        "voiceover": "Domino's weeklong carryout: just $7.99 each.",
+        "voiceover": "Weeklong carryout from Domino's: just 7 dollars and 99 cents each.",
         "claims": [
           {
             "text": "Weeklong carryout: carry out for just $7.99 each.",
@@ -57,31 +57,15 @@
         ]
       },
       {
-        "seconds": 4,
+        "seconds": 6,
         "image_id": "image:dominos/home/001.jpg",
-        "on_screen_text": "The Perfect Combo: $19.99",
-        "voiceover": "Grab The Perfect Combo for just $19.99: two medium 1-topping pizzas and two 16-piece bread bites.",
+        "on_screen_text": "Perfect combo $19.99. Prices higher for some locations",
+        "voiceover": "Want the perfect combo? Two medium 1-topping pizzas, two 16-piece bread bites, 19 dollars and 99 cents.",
         "claims": [
           {
-            "text": "The Perfect Combo: get all of this for just $19.99.",
+            "text": "The perfect combo: get two medium 1-topping pizzas, two orders of 16-piece bread bites, for just $19.99.",
             "source": "passage:dominos/page_3/1"
           },
-          {
-            "text": "Combo includes two medium 1-topping pizzas.",
-            "source": "passage:dominos/page_3/1"
-          },
-          {
-            "text": "Combo includes two orders of 16-piece bread bites.",
-            "source": "passage:dominos/page_3/1"
-          }
-        ]
-      },
-      {
-        "seconds": 5,
-        "image_id": "image:dominos/page_3/005.jpg",
-        "on_screen_text": "Prices higher for some locations",
-        "voiceover": "Prices may be higher in some locations.",
-        "claims": [
           {
             "text": "Prices are higher for some locations.",
             "source": "passage:dominos/page_3/1"
@@ -89,18 +73,13 @@
         ]
       },
       {
-        "seconds": 3,
-        "image_id": "image:dominos/page_3/003.jpg",
-        "on_screen_text": "Carry out this week at Domino's",
-        "voiceover": "Hungry? Carry out this week.",
-        "claims": [
-          {
-            "text": "Weeklong carryout offer is available this week.",
-            "source": "passage:dominos/page_3/0"
-          }
-        ]
+        "seconds": 5,
+        "image_id": null,
+        "on_screen_text": "Order carryout or combo deals today",
+        "voiceover": "Order today.",
+        "claims": []
       }
     ],
-    "cta": "Order your carryout deal today"
+    "cta": "Order carryout or combo deals today."
   }
 }

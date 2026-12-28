@@ -1,0 +1,34 @@
+{
+  "id": "dyson",
+  "system": "baseline",
+  "mode": "nobrief",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 2881,
+  "output_tokens": 272,
+  "claims": [
+    {
+      "claim": "Save up to $150 across the Dyson hair care range",
+      "verdict": "supported",
+      "evidence": "Save up to $150 across the hair care range",
+      "quote_found": true
+    },
+    {
+      "claim": "There is a Plum and Copper collection",
+      "verdict": "supported",
+      "evidence": "The Plum and copper collection with exclusive, complimentary accessories.",
+      "quote_found": true
+    },
+    {
+      "claim": "Complimentary accessories are included with the Plum and Copper collection",
+      "verdict": "supported",
+      "evidence": "The Plum and copper collection with exclusive, complimentary accessories.",
+      "quote_found": true
+    },
+    {
+      "claim": "Products can be shopped/bought at Dyson.com",
+      "verdict": "supported",
+      "evidence": "Buy from Dyson.com",
+      "quote_found": true
+    }
+  ]
+}

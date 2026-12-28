@@ -3,61 +3,55 @@
   "system": "baseline",
   "mode": "nobrief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 8145,
-  "output_tokens": 491,
+  "input_tokens": 8156,
+  "output_tokens": 457,
   "claims": [
     {
-      "claim": "IKEA is running a Winter Sale",
+      "claim": "IKEA is running a Winter Sale now",
       "verdict": "supported",
       "evidence": "The IKEA Winter Sale is here thru 1/19",
       "quote_found": true
     },
     {
-      "claim": "Winter Sale offers up to 50% off",
+      "claim": "Winter Sale offers up to 50 percent off",
       "verdict": "supported",
       "evidence": "Up to 50% off",
       "quote_found": true
     },
     {
-      "claim": "Hundreds of discounted items",
-      "verdict": "supported",
-      "evidence": "Save on hundreds of items at the IKEA Winter Sale",
-      "quote_found": true
-    },
-    {
-      "claim": "Discounted sofas and armchairs",
+      "claim": "Sofas and armchairs are on sale",
       "verdict": "supported",
       "evidence": "Up to 40% off select sofas & armchairs",
       "quote_found": true
     },
     {
-      "claim": "Discounted rugs and textiles",
+      "claim": "Rugs and textiles are on sale",
       "verdict": "supported",
       "evidence": "Up to 50% off select rugs and textiles",
       "quote_found": true
     },
     {
-      "claim": "TROFAST toy storage is discounted",
+      "claim": "TROFAST toy storage is on sale",
       "verdict": "supported",
-      "evidence": "Up to 30% off select TROFAST toy storage*",
+      "evidence": "Up to 30% off select TROFAST toy storage",
       "quote_found": true
     },
     {
-      "claim": "Desks are discounted",
+      "claim": "Desks are on sale",
       "verdict": "supported",
-      "evidence": "Up to 30% off select desks*",
+      "evidence": "Up to 30% off select desks",
       "quote_found": true
     },
     {
-      "claim": "Products are affordable home essentials",
+      "claim": "Hundreds of discounted items are available",
       "verdict": "supported",
-      "evidence": "Shop Affordable Home Furnishings & Home Goods - IKEA",
-      "quote_found": false
+      "evidence": "Save on hundreds of items at the IKEA Winter Sale",
+      "quote_found": true
     },
     {
-      "claim": "Sale items available online and in-store",
+      "claim": "The sale is available today / currently ongoing (call to shop today)",
       "verdict": "supported",
-      "evidence": "plus even more deals in-store!*",
+      "evidence": "The IKEA Winter Sale is here thru 1/19",
       "quote_found": true
     }
   ]

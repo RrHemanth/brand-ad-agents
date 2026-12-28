@@ -3,55 +3,49 @@
   "system": "baseline",
   "mode": "nobrief",
   "judge": "claude-sonnet-5-5",
-  "input_tokens": 6099,
-  "output_tokens": 535,
+  "input_tokens": 6088,
+  "output_tokens": 478,
   "claims": [
     {
-      "claim": "The product is Red Bull, and its slogan is that it gives you wiiings.",
-      "verdict": "supported",
-      "evidence": "Red Bull gives you wiiings",
-      "quote_found": true
-    },
-    {
-      "claim": "There is a holiday/seasonal promotion called \"Sleigh the season\".",
+      "claim": "Red Bull is running a \"Sleigh the season\" promotion/game.",
       "verdict": "supported",
       "evidence": "Sleigh the season",
       "quote_found": true
     },
     {
-      "claim": "There is a holiday gift-sorting game you can play.",
+      "claim": "There is a game where you sort gifts.",
       "verdict": "supported",
-      "evidence": "Have you got what it takes to be a gift-sorting master? Play the game, improve your score and climb the leaderboard",
+      "evidence": "Have you got what it takes to be a gift-sorting master? Play the game",
       "quote_found": true
     },
     {
-      "claim": "The game has a leaderboard that players can climb.",
+      "claim": "You can climb a leaderboard by improving your score in the game.",
       "verdict": "supported",
       "evidence": "Play the game, improve your score and climb the leaderboard",
       "quote_found": true
     },
     {
-      "claim": "Players who top the leaderboard get a chance to win a prize.",
+      "claim": "Climbing the leaderboard gives you a chance to win a VIP experience at Red Bull Cliff Diving.",
       "verdict": "supported",
       "evidence": "climb the leaderboard for a chance to win a VIP experience at Red Bull Cliff Diving!*",
       "quote_found": true
     },
     {
-      "claim": "The prize is a VIP experience or trip to Red Bull Cliff Diving.",
+      "claim": "Red Bull gives you wings.",
       "verdict": "supported",
-      "evidence": "a chance to win a VIP experience at Red Bull Cliff Diving!*",
+      "evidence": "Red Bull gives you wiiings",
       "quote_found": true
     },
     {
-      "claim": "The prize includes a trip (travel) to Red Bull Cliff Diving.",
-      "verdict": "unsupported",
-      "evidence": "",
-      "quote_found": false
-    },
-    {
-      "claim": "You can tap Learn More to play the game.",
+      "claim": "Tapping/hitting Learn More leads to the game/more information.",
       "verdict": "supported",
       "evidence": "Learn More",
+      "quote_found": true
+    },
+    {
+      "claim": "The game can be played via the ad by tapping Learn More (\"Tap Learn More to play\").",
+      "verdict": "supported",
+      "evidence": "Play the game, improve your score and climb the leaderboard",
       "quote_found": true
     }
   ]

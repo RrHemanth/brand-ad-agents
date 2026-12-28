@@ -38,20 +38,24 @@
     ]
   ],
   "errors": [],
-  "input_tokens": 11974,
-  "output_tokens": 4163,
+  "input_tokens": 12192,
+  "output_tokens": 4147,
   "attempts": 2,
   "script": {
     "focus": "Limited-time Peppermint Chip Milkshake, Peppermint Iced Coffee, Peppermint Cream Cold Brew, and Peppermint Chip Frosted Coffee at Chick-fil-A",
     "scenes": [
       {
         "seconds": 4,
-        "image_id": "image:chickfila/page_1/006.jpg",
-        "on_screen_text": "Festive peppermint, now for a limited time",
-        "voiceover": "Peppermint sips and treats are back.",
+        "image_id": "image:chickfila/page_1/001.png",
+        "on_screen_text": "Limited-time peppermint sips and treats",
+        "voiceover": "Peppermint sips are back.",
         "claims": [
           {
-            "text": "Peppermint treats and sips are back for a limited time at participating restaurants while supplies last.",
+            "text": "Peppermint treats and sips are back.",
+            "source": "passage:chickfila/page_1/9"
+          },
+          {
+            "text": "Peppermint treats and sips are available for a limited time while supplies last.",
             "source": "passage:chickfila/page_1/9"
           }
         ]
@@ -59,9 +63,13 @@
       {
         "seconds": 4,
         "image_id": "image:chickfila/page_1/002.png",
-        "on_screen_text": "Chips of peppermint bark, limited time",
-        "voiceover": "Try the Peppermint Chip Milkshake, made with real peppermint bark.",
+        "on_screen_text": "Peppermint Chip Milkshake",
+        "voiceover": "Try the Peppermint Chip Milkshake, topped with a cherry.",
         "claims": [
+          {
+            "text": "The Peppermint Chip Milkshake is topped with a cherry.",
+            "source": "passage:chickfila/page_1/1"
+          },
           {
             "text": "The Peppermint Chip Milkshake is made with real peppermint bark.",
             "source": "passage:chickfila/page_1/1"
@@ -71,32 +79,32 @@
       {
         "seconds": 4,
         "image_id": "image:chickfila/page_1/003.png",
-        "on_screen_text": "Iced coffee and cold brew, merry and minty",
-        "voiceover": "Or sip a Peppermint Iced Coffee or Peppermint Cream Cold Brew.",
+        "on_screen_text": "Peppermint Iced Coffee and cold brew",
+        "voiceover": "Peppermint Iced Coffee, served over ice.",
         "claims": [
           {
-            "text": "Peppermint Iced Coffee is a cold-brewed coffee with 2% milk and peppermint syrup, served over ice.",
+            "text": "The Peppermint Iced Coffee is served over ice.",
             "source": "passage:chickfila/page_1/10"
-          },
-          {
-            "text": "Peppermint Cream Cold Brew is cold-brewed coffee with a sweet cream blend and peppermint syrup, served over ice.",
-            "source": "passage:chickfila/page_1/2"
           }
         ]
       },
       {
         "seconds": 3,
-        "image_id": "image:chickfila/page_1/001.png",
-        "on_screen_text": "Available through January 2, 2027",
-        "voiceover": "Through January 2, 2027, at participating restaurants while supplies last.",
+        "image_id": "image:chickfila/page_1/006.jpg",
+        "on_screen_text": "Order on the Chick-fil-A App today",
+        "voiceover": "Limited time only. Order on the Chick-fil-A App.",
         "claims": [
           {
-            "text": "Peppermint seasonal beverages are available at participating U.S. restaurants from November 16, 2026, through January 2, 2027, while supplies last.",
-            "source": "passage:chickfila/page_1/10"
+            "text": "The Peppermint drinks and treats are available for a limited time.",
+            "source": "passage:chickfila/page_1/1"
+          },
+          {
+            "text": "The Peppermint Chip Milkshake and Peppermint seasonal beverages are available for dine-in, pickup and delivery on the Chick-fil-A App or online.",
+            "source": "passage:chickfila/page_1/8"
           }
         ]
       }
     ],
-    "cta": "Order on the Chick-fil-A App"
+    "cta": "Order on the Chick-fil-A App today"
   }
 }
