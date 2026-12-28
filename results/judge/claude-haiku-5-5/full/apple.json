@@ -1,0 +1,11 @@
+{
+  "id": "apple",
+  "variant": "full",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 979,
+  "output_tokens": 176,
+  "homepage_feature_match": true,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "Same iPhone lineup promotion and same consumer device/services business; tone shares confident and friendly, with polished and concise close to sleek and minimal."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "apple",
+  "variant": "text",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 972,
+  "output_tokens": 195,
+  "homepage_feature_match": true,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The homepage feature is the same iPhone lineup headline. The summary describes the same consumer-tech business with no contradictions. The tone shares \"confident\" and \"minimal\", and \"playful\" is close to \"friendly\"."
+}

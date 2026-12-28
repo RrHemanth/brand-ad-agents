@@ -1,0 +1,11 @@
+{
+  "id": "lego",
+  "variant": "memory",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 930,
+  "output_tokens": 228,
+  "homepage_feature_match": false,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The prediction guesses a holiday gifting promotion and admits it is an estimate, while the reference is a sale event on gift sets, so the homepage feature is not a confirmed match. The summary describes the same LEGO building-set business without contradicting the reference. The tone words (playful, creative) overlap with the reference."
+}

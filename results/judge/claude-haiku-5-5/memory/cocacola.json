@@ -1,0 +1,11 @@
+{
+  "id": "cocacola",
+  "variant": "memory",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 990,
+  "output_tokens": 233,
+  "homepage_feature_match": false,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The prediction gives no specific promotion, only a guess at a generic holiday campaign, so it misses the Holiday Wheel/Alaska sweepstakes. The summary is a generic but compatible description of a global beverage brand, and the tone words (joyful, friendly, optimistic) broadly fit festive and upbeat."
+}

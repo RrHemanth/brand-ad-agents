@@ -1,0 +1,11 @@
+{
+  "id": "dominos",
+  "variant": "memory",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 968,
+  "output_tokens": 211,
+  "homepage_feature_match": false,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The homepage feature is a generic guess and doesn't name the $6.99 mix-and-match deal or the new personal pizza. The summary describes the same business with no contradictions. The tone words (confident, casual, approachable) roughly agree with bold and friendly."
+}

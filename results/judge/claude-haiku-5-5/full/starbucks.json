@@ -1,0 +1,11 @@
+{
+  "id": "starbucks",
+  "variant": "full",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 918,
+  "output_tokens": 188,
+  "homepage_feature_match": true,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The prediction names the same holiday gift card (eGift) promotion, describes the same coffeehouse business with no contradictions, and its tone words (festive, warm, inviting) match the reference."
+}

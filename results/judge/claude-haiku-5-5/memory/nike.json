@@ -1,0 +1,11 @@
+{
+  "id": "nike",
+  "variant": "memory",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 925,
+  "output_tokens": 205,
+  "homepage_feature_match": false,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The prediction only guesses at a generic seasonal promotion and does not identify the winter running feature. The summary describes the same athletic footwear and apparel business without contradicting the reference. The tone words (bold, motivational) overlap with the reference."
+}

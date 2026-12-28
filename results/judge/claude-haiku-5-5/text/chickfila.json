@@ -1,0 +1,11 @@
+{
+  "id": "chickfila",
+  "variant": "text",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 1022,
+  "output_tokens": 212,
+  "homepage_feature_match": true,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The prediction names the same Spicy Chick-fil-A Sauce and Chick-n-Strips promotion. It leaves out the holiday message, but that's minor. The summary describes the same chicken restaurant business, and the tones overlap on friendly and festive."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "crocs",
+  "variant": "text",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 948,
+  "output_tokens": 204,
+  "homepage_feature_match": false,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The homepage promotion differs: the prediction names a Doctor Doom collection, while the reference names a New Year trends campaign with metallics and sparkle. The summary describes the same footwear business, and the tones overlap on playful and trendy."
+}

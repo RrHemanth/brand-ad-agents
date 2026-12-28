@@ -1,0 +1,11 @@
+{
+  "id": "chipotle",
+  "variant": "memory",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 974,
+  "output_tokens": 207,
+  "homepage_feature_match": false,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The prediction guesses at generic promotions and never names the $0 delivery fee NEWYEAR offer; the summary describes the same fast-casual Mexican chain without contradiction; and the tone shares \"bold\" and has a similar friendly feel."
+}

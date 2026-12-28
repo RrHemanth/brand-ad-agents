@@ -1,0 +1,11 @@
+{
+  "id": "crocs",
+  "variant": "memory",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 962,
+  "output_tokens": 223,
+  "homepage_feature_match": false,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The homepage feature is a vague guess at a holiday gifting promo, not the New Year trend campaign with metallics and sparkle. The summary is a broadly consistent generic description of Crocs. The tone shares \"playful\" and \"comfortable\" roughly matches \"cozy\", with no contradiction."
+}

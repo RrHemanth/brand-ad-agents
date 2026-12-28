@@ -1,0 +1,11 @@
+{
+  "id": "dyson",
+  "variant": "full",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 958,
+  "output_tokens": 221,
+  "homepage_feature_match": true,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The homepage promotion is the same (up to $150 off hair care, Plum and copper collection, free accessories). The summary describes the same direct-to-consumer Dyson.com business and leaves out only robot and wet cleaners. The tone shares \"premium\" and nothing contradicts the reference."
+}

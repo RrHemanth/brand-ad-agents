@@ -1,0 +1,11 @@
+{
+  "id": "nike",
+  "variant": "full",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 935,
+  "output_tokens": 208,
+  "homepage_feature_match": true,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "Both name the Winter Running Picks promotion for cold-weather running gear. Both describe Nike as an athletic footwear, apparel and equipment seller. The tone words overlap on bold and athletic, and \"inspirational\" is close to \"motivational\"."
+}

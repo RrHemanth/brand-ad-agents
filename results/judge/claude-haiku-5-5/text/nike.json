@@ -1,0 +1,11 @@
+{
+  "id": "nike",
+  "variant": "text",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 935,
+  "output_tokens": 190,
+  "homepage_feature_match": true,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "Both name the Winter Running Picks promotion. Both describe Nike as an athletic footwear, apparel and accessories seller, and the predicted tone shares \"energetic\" and fits the rest."
+}

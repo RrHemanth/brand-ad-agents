@@ -1,0 +1,11 @@
+{
+  "id": "wendys",
+  "variant": "full",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 990,
+  "output_tokens": 180,
+  "homepage_feature_match": true,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The prediction has the same $7.99 Dave's Single combo, the same fast-food burger chain with combos, Frosty and kids' meals, and identical tone words."
+}

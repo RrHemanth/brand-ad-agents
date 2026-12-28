@@ -1,0 +1,11 @@
+{
+  "id": "krispykreme",
+  "variant": "text",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 1037,
+  "output_tokens": 182,
+  "homepage_feature_match": true,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The prediction features the same holiday doughnut lineup, describes the same doughnut and coffee business with gift cards, fundraising and rewards, and uses the same tone words."
+}

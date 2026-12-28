@@ -1,0 +1,11 @@
+{
+  "id": "redbull",
+  "variant": "memory",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 995,
+  "output_tokens": 190,
+  "homepage_feature_match": false,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The prediction guesses a generic sports/events feature rather than the Sleigh holiday game promotion, so the homepage feature is a mismatch. The summary and tone broadly agree with the reference."
+}

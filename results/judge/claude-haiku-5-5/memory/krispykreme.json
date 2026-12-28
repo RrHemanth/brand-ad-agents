@@ -1,0 +1,11 @@
+{
+  "id": "krispykreme",
+  "variant": "memory",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 1012,
+  "output_tokens": 208,
+  "homepage_feature_match": false,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The prediction admits it is a guess and names no specific homepage promotion, so the feature doesn't match the holiday doughnuts carousel. The summary describes the same doughnut and coffee business without contradiction. The tone overlaps on playful and warm."
+}

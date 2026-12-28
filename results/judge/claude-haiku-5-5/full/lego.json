@@ -1,0 +1,11 @@
+{
+  "id": "lego",
+  "variant": "full",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 921,
+  "output_tokens": 189,
+  "homepage_feature_match": true,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The prediction describes the same sale on creative sets as gifts for every age. The summary matches the LEGO sets and gifts business without contradicting the reference. The tone words are shared or synonymous."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ikea",
+  "variant": "memory",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 954,
+  "output_tokens": 203,
+  "homepage_feature_match": false,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The prediction doesn't identify the Winter Sale and only guesses at a promotion. The summary describes the same furniture and home furnishings business without contradicting the reference. The tone words \"friendly\" and \"practical\" overlap with the reference."
+}

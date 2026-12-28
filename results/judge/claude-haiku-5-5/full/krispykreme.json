@@ -1,0 +1,11 @@
+{
+  "id": "krispykreme",
+  "variant": "full",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 1017,
+  "output_tokens": 194,
+  "homepage_feature_match": true,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The prediction names the same holiday doughnut carousel with the same four doughnuts. Its summary describes the same doughnut and coffee business with catering, fundraising and rewards, and its tone words match the reference."
+}

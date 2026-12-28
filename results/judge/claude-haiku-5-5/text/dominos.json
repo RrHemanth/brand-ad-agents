@@ -1,0 +1,11 @@
+{
+  "id": "dominos",
+  "variant": "text",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 983,
+  "output_tokens": 180,
+  "homepage_feature_match": false,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The prediction's homepage feature is a St. Jude donation campaign, not the $6.99 mix-and-match deal. The summary and tone both agree with the reference."
+}

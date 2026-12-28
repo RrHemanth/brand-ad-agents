@@ -1,0 +1,11 @@
+{
+  "id": "apple",
+  "variant": "memory",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 981,
+  "output_tokens": 200,
+  "homepage_feature_match": true,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The prediction's hero is the newest iPhone, which fits the iPhone lineup promotion, though it is hedged with \"likely\". The summary covers the same business and products. The tones share \"minimal\" and \"confident\", and none contradict."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "dyson",
+  "variant": "memory",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 970,
+  "output_tokens": 180,
+  "homepage_feature_match": false,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The prediction guesses at the homepage promotion and doesn't identify the hair care sale. Its summary fits the same business, and \"Premium\" matches the reference tone."
+}

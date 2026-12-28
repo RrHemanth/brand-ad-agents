@@ -1,0 +1,11 @@
+{
+  "id": "redbull",
+  "variant": "text",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 978,
+  "output_tokens": 208,
+  "homepage_feature_match": true,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The prediction describes the same Sleigh the season gift-sorting game with a VIP Cliff Diving prize. It describes the same energy drink and sports content business, and its tone words (energetic, bold, playful) overlap the reference without contradicting it."
+}

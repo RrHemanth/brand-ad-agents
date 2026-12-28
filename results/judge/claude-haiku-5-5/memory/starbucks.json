@@ -1,0 +1,11 @@
+{
+  "id": "starbucks",
+  "variant": "memory",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 914,
+  "output_tokens": 226,
+  "homepage_feature_match": false,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The reference homepage promotion is holiday gift cards (eGift), but the prediction names a holiday beverage menu promotion with gift cards only as a secondary item, so the main promotion differs. The summary describes the same coffeehouse business without contradiction, and the tone words (warm, inviting) overlap."
+}

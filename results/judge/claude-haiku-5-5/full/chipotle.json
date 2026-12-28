@@ -1,0 +1,11 @@
+{
+  "id": "chipotle",
+  "variant": "full",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 996,
+  "output_tokens": 201,
+  "homepage_feature_match": true,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "Same $0 delivery fee NEWYEAR promo on entrées and Family Meals; same Mexican fast-casual business with catering and rewards; tone words (friendly/warm, straightforward/direct) broadly agree."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "chipotle",
+  "variant": "text",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 985,
+  "output_tokens": 205,
+  "homepage_feature_match": true,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "Same NEWYEAR $0 delivery promo on entrées and Family Meals; same fast-casual Mexican business with gift cards, catering and rewards; tone words overlap (friendly, direct/straightforward) with none contradictory."
+}

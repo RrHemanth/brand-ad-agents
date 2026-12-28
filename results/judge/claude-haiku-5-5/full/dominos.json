@@ -1,0 +1,11 @@
+{
+  "id": "dominos",
+  "variant": "full",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 971,
+  "output_tokens": 235,
+  "homepage_feature_match": true,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The prediction includes the same Mix and Match $6.99 deal with the new personal pizza, and adds a banner that doesn't contradict it. The summary describes the same delivery and carryout pizza business. The tone shares \"bold\", and \"playful\" and \"promotional\" fit the reference's friendly, value-driven tone without contradicting it."
+}

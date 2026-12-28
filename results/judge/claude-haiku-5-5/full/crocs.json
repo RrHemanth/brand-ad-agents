@@ -1,0 +1,11 @@
+{
+  "id": "crocs",
+  "variant": "full",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 951,
+  "output_tokens": 211,
+  "homepage_feature_match": true,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The prediction names the same \"New Year. New Trends.\" metallic and sparkle campaign. Its summary describes the same footwear and Jibbitz business without contradicting the reference. The tone words (playful, trend-driven) overlap with the reference and none conflict."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "cocacola",
+  "variant": "text",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 980,
+  "output_tokens": 227,
+  "homepage_feature_match": false,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The prediction names the Holiday Caravan tour, but the reference promotion is the Holiday Wheel instant-win game and Alaska sweepstakes, so the features differ. The summary describes the same US beverage brand with promotions and experiences. The tone words largely overlap: festive, playful and upbeat."
+}

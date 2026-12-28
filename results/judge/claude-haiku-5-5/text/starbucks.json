@@ -1,0 +1,11 @@
+{
+  "id": "starbucks",
+  "variant": "text",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 926,
+  "output_tokens": 557,
+  "homepage_feature_match": true,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The prediction includes the holiday gift card promotion (\"Perfect for every stocking\") alongside an order banner. The summary describes the same coffeehouse business, and the tone words match with \"indulgent\" added."
+}

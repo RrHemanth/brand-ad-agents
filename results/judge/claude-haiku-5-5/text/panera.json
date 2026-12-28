@@ -1,0 +1,11 @@
+{
+  "id": "panera",
+  "variant": "text",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 1008,
+  "output_tokens": 218,
+  "homepage_feature_match": true,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The prediction names the same Wake-Up BLT Asiago Everything Bagel Stack promotion, though it frames it with Rapid Pick-Up. It describes the same bakery-café business without contradicting the reference, and its tone words (playful, warm) overlap with the reference."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ikea",
+  "variant": "text",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 962,
+  "output_tokens": 210,
+  "homepage_feature_match": true,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "Both describe the IKEA Winter Sale with up to 50% off hundreds of items. The prediction's summary is a less detailed description of the same affordable home furnishings retailer and contradicts nothing in the reference. The tone words are shared or synonymous."
+}

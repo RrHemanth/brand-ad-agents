@@ -1,0 +1,11 @@
+{
+  "id": "wendys",
+  "variant": "text",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 991,
+  "output_tokens": 184,
+  "homepage_feature_match": true,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "Same $7.99 Dave's Single combo; the summary describes the same burger chain with no contradictions; tone shares playful and bold, and irreverent is close to cheeky."
+}

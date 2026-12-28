@@ -1,0 +1,11 @@
+{
+  "id": "chickfila",
+  "variant": "full",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 1023,
+  "output_tokens": 193,
+  "homepage_feature_match": false,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The prediction misses the main Spicy Chick-fil-A Sauce and Chick-n-Strips promotion and covers only the ordering options and a different headline. The summary and tone both agree with the reference."
+}

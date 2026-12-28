@@ -1,0 +1,11 @@
+{
+  "id": "ikea",
+  "variant": "full",
+  "judge": "claude-sonnet-5-5",
+  "input_tokens": 969,
+  "output_tokens": 238,
+  "homepage_feature_match": true,
+  "summary_consistent": true,
+  "tone_match": true,
+  "reason": "The prediction describes the same IKEA Winter Sale (up to 50% off hundreds of items) and the same home-furnishings retailer, selling online and in-store. Its tone words (affordable, friendly, practical, value-focused) match the reference. It leaves out the membership program and the restaurant, but that omission doesn't contradict the reference."
+}
