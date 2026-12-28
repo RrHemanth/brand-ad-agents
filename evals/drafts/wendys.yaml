@@ -1,0 +1,28 @@
+id: wendys
+snapshot_date: '2026-12-28'
+summary: Fast-food burger chain selling combos, hamburgers, chicken, salads, Frosty
+  desserts and kids' meals, plus seasonal treats, deals and merchandise
+slogan: null
+colors:
+- '#CE0323'
+- '#FFFFFF'
+- '#123653'
+tone:
+- playful
+- bold
+- value-focused
+- cheeky
+products:
+- Dave’s Single®
+- Dave's Double® Small Combo
+- Peppermint Frosty Swirl®
+- Peppermint Brownie Frosty Fusion®
+- Frosty® Key Tag
+- Biggie Bag®
+homepage_feature: $7.99 Dave's Single combo deal (Dave's Single, small Fry and small
+  Soft Drink)
+brief: promote the holiday Frosty treats and key tag
+brief_should_mention:
+- Peppermint Frosty Swirl®
+- Peppermint Brownie Frosty Fusion®
+- $3 Frosty® Key Tag

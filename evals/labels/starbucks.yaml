@@ -1,0 +1,16 @@
+id: starbucks
+snapshot_date: '2026-12-28'
+
+# identity (stable)
+summary: Coffeehouse chain selling coffee drinks, food, gift cards and merchandise
+slogan: It's a great day for coffee
+colors: ["#006242", "#FFFFFF", "#F5F1EB"]
+tone: [warm, festive, inviting]
+
+# campaign content (what the snapshot shows)
+products: [Merry Berry Frappuccino, Sugar Plum Cheese Danish, Snowman Cookie, Cranberry Bliss Bar, Starbucks gift cards]
+homepage_feature: holiday gift cards (eGift)
+
+# the "with brief" test case
+brief: promote the holiday bakery treats
+brief_should_mention: [Sugar Plum Cheese Danish, Snowman Cookie, Cranberry Bliss Bar]

@@ -1,0 +1,28 @@
+id: redbull
+snapshot_date: '2026-12-28'
+summary: Energy drink brand selling Red Bull cans in several varieties and flavors,
+  plus sports, music and culture stories, events, athletes and Red Bull TV content.
+slogan: Red Bull gives you wiiings
+colors:
+- '#00162B'
+- '#FFFFFF'
+- '#025480'
+tone:
+- energetic
+- bold
+- adventurous
+- playful
+products:
+- Red Bull Energy Drink
+- Red Bull Zero
+- Red Bull Sugarfree
+- Red Bull Winter Edition
+- Red Bull Winter Edition Sugarfree
+homepage_feature: Sleigh the season holiday gift-sorting game with a chance to win
+  a VIP experience at Red Bull Cliff Diving
+brief: promote the new seasonal Winter Edition flavor, Pistachio & Berries, with and
+  without sugar
+brief_should_mention:
+- Red Bull Winter Edition
+- Pistachio & Berries
+- Red Bull Winter Edition Sugarfree

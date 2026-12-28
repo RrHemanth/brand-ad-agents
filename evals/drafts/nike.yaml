@@ -1,0 +1,27 @@
+id: nike
+snapshot_date: '2026-12-28'
+summary: Athletic footwear, apparel and accessories retailer selling running, training,
+  Jordan, sportswear and lifestyle products for men, women and kids
+slogan: null
+colors:
+- '#FFFFFF'
+- '#111111'
+- '#F3F3F3'
+tone:
+- bold
+- athletic
+- energetic
+- motivational
+products:
+- Nike Vapor Edge Kobe 6
+- ACG MISERY RIDGE GORE-TEX
+- Air Jordan 4 "Pink Thunder"
+- Air Jordan 10 Retro "Sacramento"
+- Air Jordan 1 Retro High OG "Metal"
+homepage_feature: 'Winter running picks: shoes, clothing and accessories for winter
+  running'
+brief: promote the Top Picks from Jordan sneakers
+brief_should_mention:
+- Air Jordan 4 "Pink Thunder"
+- Air Jordan 10 Retro "Sacramento"
+- Air Jordan 1 Retro High OG "Metal"
