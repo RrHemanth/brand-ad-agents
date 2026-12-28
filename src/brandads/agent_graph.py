@@ -24,8 +24,8 @@ class AdState(TypedDict, total=False):
     history: list[dict]
 
 
-def make_graph(client: anthropic.Anthropic):
-    def write(state: AdState) -> dict:
+def make_nodes(client: anthropic.Anthropic):
+    def write(state: dict) -> dict:
         note = ""
         if state.get("feedback") and state.get("script"):
             note = ("\n\nYour previous draft:\n" + json.dumps(state["script"], ensure_ascii=False)
@@ -39,7 +39,7 @@ def make_graph(client: anthropic.Anthropic):
                                                     "rule_errors": errors, **usage}],
         }
 
-    def critique(state: AdState) -> dict:
+    def critique(state: dict) -> dict:
         s = state["script"]
         if s is None:
             fb = ["The draft broke the format rules. Write a complete script that follows every rule."]
@@ -70,13 +70,19 @@ def make_graph(client: anthropic.Anthropic):
             "step": "critique", "words": words, "unsupported": unsupported, "missing": missing, "feedback": fb,
             "input_tokens": tokens_in, "output_tokens": tokens_out}]}
 
-    def route(state: AdState) -> str:
-        return "revise" if state["feedback"] and state.get("revisions", 0) < MAX_REVISIONS else "done"
+    def needs_revision(state: dict) -> bool:
+        return bool(state["feedback"]) and state.get("revisions", 0) < MAX_REVISIONS
 
+    return write, critique, needs_revision
+
+
+def make_graph(client: anthropic.Anthropic):
+    write, critique, needs_revision = make_nodes(client)
     g = StateGraph(AdState)
     g.add_node("write", write)
     g.add_node("critique", critique)
     g.add_edge(START, "write")
     g.add_edge("write", "critique")
-    g.add_conditional_edges("critique", route, {"revise": "write", "done": END})
+    g.add_conditional_edges("critique", lambda s: "revise" if needs_revision(s) else "done",
+                            {"revise": "write", "done": END})
     return g.compile()
